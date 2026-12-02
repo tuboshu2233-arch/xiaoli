@@ -17,9 +17,7 @@ function updateTrack(offset) {
 if (!motion.matches) {
   gsap.timeline({ defaults: { ease: 'power3.out' } })
     .from('.js-title-line', { yPercent: 112, duration: 1.05, stagger: 0.08 })
-    .from('.js-subtitle', { opacity: 0, y: 14, duration: 0.55 }, '-=0.55')
-    .from('.gallery-card', { opacity: 0, y: 44, rotate: 0, duration: 0.9, stagger: 0.055 }, '-=0.32')
-    .from('.js-footer', { opacity: 0, y: 12, duration: 0.55 }, '-=0.45');
+    .from('.gallery-card', { opacity: 0, y: 44, rotate: 0, duration: 0.9, stagger: 0.055 }, '-=0.32');
 }
 
 updateTrack(0);
