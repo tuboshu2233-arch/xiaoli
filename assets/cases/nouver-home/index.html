@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>时尚影像首页 · Nouver</title>
+<link rel="stylesheet" href="styles.css">
+<script src="demo.js" defer></script>
+</head>
+<body>
+<div class="site" id="site">
+
+  <header class="nav">
+    <a class="brand" href="#" aria-label="Nouver 首页">
+      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+        <rect x="1" y="2" width="24" height="4.4" rx="1.2"/>
+        <path d="M2.4 18.6c0-4.6 4.9-8 10.6-8s10.6 3.4 10.6 8" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <rect x="1" y="20.4" width="24" height="4.4" rx="1.2"/>
+      </svg>
+      <span class="brand-word">Nouver</span>
+    </a>
+    <nav class="nav-actions" aria-label="主导航">
+      <button type="button" class="pill light nav-link">Join In</button>
+      <button type="button" class="pill accent nav-link">Begin the Work</button>
+      <button type="button" class="pill menu" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="hero">
+
+    <div class="band" id="band" aria-hidden="true">
+      <div class="band-track" id="band-track"></div>
+    </div>
+
+    <h1 class="headline">
+      <span class="line">Reveal any <span class="word" id="word" aria-live="polite">website</span> you imagine</span>
+    </h1>
+
+    <div class="lede">
+      <p class="lede-strong">AI studio for timeless work.</p>
+      <p class="lede-body">Build your singular vision and collaborate with AI agents until<br>the scenes, films, and audio feel exactly as you pictured.</p>
+    </div>
+
+    <form class="prompt" id="prompt" autocomplete="off">
+      <span class="prompt-icon" aria-hidden="true">
+        <svg viewBox="0 0 44 24"><path d="M11 6c-4 0-6 2.6-6 6s2 6 6 6c5 0 7-6 11-6 4 0 6 6 11 6 4 0 6-2.6 6-6s-2-6-6-6c-5 0-7 6-11 6-4-6-11-6Z" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+      </span>
+      <label class="prompt-field">
+        <span class="sr-only">描述你想生成的画面</span>
+        <span class="prompt-text" id="promptText" aria-hidden="true"></span>
+        <input class="prompt-input" id="promptInput" type="text" spellcheck="false" aria-label="描述你想生成的画面" placeholder="Frameboard a 30-second fragrance film">
+      </label>
+      <button class="send" type="button" aria-label="开始生成">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5.5 18.5 12 12 18.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </form>
+  </main>
+
+  <footer class="brands">
+    <p class="brands-label">Adopted by designers from</p>
+    <div class="marquee">
+      <div class="marquee-track" id="marqueeTrack">
+        <span class="mark velvet">velvetroom</span>
+        <span class="mark sable">Sable</span>
+        <span class="mark maison">Maison</span>
+        <span class="mark auria">Auria</span>
+        <span class="mark veil">THE VEIL</span>
+        <span class="mark lumen">lumen.com</span>
+        <span class="mark noctis">Noctis</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

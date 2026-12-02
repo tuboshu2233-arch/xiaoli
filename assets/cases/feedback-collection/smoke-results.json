@@ -1,0 +1,44 @@
+[
+  {
+    "key": "empty",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "key": "popover",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "key": "menu",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "key": "tabs",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "key": "notification",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "key": "message",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "key": "tour",
+    "pass": true,
+    "errors": [],
+    "warnings": []
+  }
+]

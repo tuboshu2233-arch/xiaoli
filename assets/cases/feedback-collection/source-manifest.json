@@ -1,0 +1,58 @@
+{
+  "library": "Ant Design",
+  "revision": "6.7.2",
+  "license": "MIT",
+  "verifiedOn": "2026-12-02",
+  "files": [
+    {
+      "path": "sources/empty-config-provider.tsx",
+      "url": "https://github.com/ant-design/ant-design/blob/6.7.2/components/empty/demo/config-provider.tsx",
+      "rawUrl": "https://raw.githubusercontent.com/ant-design/ant-design/6.7.2/components/empty/demo/config-provider.tsx",
+      "sha256": "5a2366e599f451f2d8f9b172647db55389d1e23887b955c1059b43cc2736e995"
+    },
+    {
+      "path": "sources/popover-triggerType.tsx",
+      "url": "https://github.com/ant-design/ant-design/blob/6.7.2/components/popover/demo/triggerType.tsx",
+      "rawUrl": "https://raw.githubusercontent.com/ant-design/ant-design/6.7.2/components/popover/demo/triggerType.tsx",
+      "sha256": "7633bf8f0b70685ea2d5fd984aebe1d81aadfa989984bad8bd1956fef9c20d8d"
+    },
+    {
+      "path": "sources/menu-inline-collapsed.tsx",
+      "url": "https://github.com/ant-design/ant-design/blob/6.7.2/components/menu/demo/inline-collapsed.tsx",
+      "rawUrl": "https://raw.githubusercontent.com/ant-design/ant-design/6.7.2/components/menu/demo/inline-collapsed.tsx",
+      "sha256": "685e797536960f11bcc5cfecf6dfd45ad229b28e44fb9fd70ed5202eda03fd2e"
+    },
+    {
+      "path": "sources/tabs-editable-card.tsx",
+      "url": "https://github.com/ant-design/ant-design/blob/6.7.2/components/tabs/demo/editable-card.tsx",
+      "rawUrl": "https://raw.githubusercontent.com/ant-design/ant-design/6.7.2/components/tabs/demo/editable-card.tsx",
+      "sha256": "59ff25efc82b28f03f34b5eb630231aeaf7ef63af3aaccb223b65b5c29e248ce"
+    },
+    {
+      "path": "sources/notification-show-with-progress.tsx",
+      "url": "https://github.com/ant-design/ant-design/blob/6.7.2/components/notification/demo/show-with-progress.tsx",
+      "rawUrl": "https://raw.githubusercontent.com/ant-design/ant-design/6.7.2/components/notification/demo/show-with-progress.tsx",
+      "sha256": "86cc4acbcc619fa1481f80fb349c58fa195d57fb62500267fae7a2aba7dea185"
+    },
+    {
+      "path": "sources/message-thenable.tsx",
+      "url": "https://github.com/ant-design/ant-design/blob/6.7.2/components/message/demo/thenable.tsx",
+      "rawUrl": "https://raw.githubusercontent.com/ant-design/ant-design/6.7.2/components/message/demo/thenable.tsx",
+      "sha256": "41617fd665b3217601539e4bbd01b512385e607677e8d75582891eac1dccc3c2"
+    },
+    {
+      "path": "sources/tour-basic.tsx",
+      "url": "https://github.com/ant-design/ant-design/blob/6.7.2/components/tour/demo/basic.tsx",
+      "rawUrl": "https://raw.githubusercontent.com/ant-design/ant-design/6.7.2/components/tour/demo/basic.tsx",
+      "sha256": "ac3fd7fe92424197cda8e60c4f9f1aacdecc5bba0906adeb518bfdf84d06c82d"
+    }
+  ],
+  "assetAdaptation": "The Tour example source is saved unchanged. During bundling, its single cover image URL is replaced by ./media/tour.png; all other demo code is preserved.",
+  "media": [
+    {
+      "path": "media/tour.png",
+      "url": "https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png",
+      "sha256": "b933060cf1907c859c9b9b9794545a2c9b2d7f58b8c0ca5c6ac0bc9f87f35410"
+    }
+  ]
+}

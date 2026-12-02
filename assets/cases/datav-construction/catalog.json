@@ -1,0 +1,18 @@
+[
+  {
+    "id": "datav-construction-official",
+    "title": "施工养护综合数据 · DataV 整页示例",
+    "category": "可视化",
+    "kind": "embed",
+    "asset": "assets/cases/datav-construction/index.html?v=1",
+    "url": "assets/cases/datav-construction/index.html?v=1",
+    "previewLayout": "dashboard",
+    "animated": true,
+    "source": "DataV-Team 官方开源演示",
+    "collectionType": "官方整页示例",
+    "caption": "数值翻动 · 排名轮播 · 玫瑰图 · 水位图 · 滚动表格",
+    "note": "DataV-Team 官方施工养护数据大屏的完整开源示例，保留原有页面布局、图表组件、轮播和原始样本数据。\n- 动效：数值翻动、排名看板、玫瑰图、水位图和滚动表格在同一大屏联动展示。\n- 来源：官方文档仓库 demo/construction-data 的原始 Vue 文件，原文与 MIT 许可随案例保存。\n- 适配：只将外层全屏容器适配为 1920×1080 画布等比放入当前预览，原示例组件未重绘；依赖和背景均在本地。\n- 说明：这是官方开源演示，使用样本数据，不代表真实项目的实时经营数据。",
+    "provenance": "https://github.com/DataV-Team/datav.jiaminghi.com/tree/master/demo/construction-data",
+    "verifiedOn": "2026-12-02"
+  }
+]

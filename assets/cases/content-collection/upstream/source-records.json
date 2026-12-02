@@ -1,0 +1,55 @@
+[
+  {
+    "key": "avatar",
+    "version": "4.24.16",
+    "url": "https://github.com/ant-design/ant-design/blob/4.24.16/components/avatar/demo/dynamic.md",
+    "sourceSha256": "e6c4384b2b4017b1b5875bb43eb7f4d7f4a33acd3ee5d4805bac2ca7457b0f98",
+    "adaptations": []
+  },
+  {
+    "key": "badge",
+    "version": "4.24.16",
+    "url": "https://github.com/ant-design/ant-design/blob/4.24.16/components/badge/demo/change.md",
+    "sourceSha256": "064ab997e439451dbf4e29502b13a3da2d49133a0ae28cfe150ee7d37e7af778",
+    "adaptations": []
+  },
+  {
+    "key": "calendar",
+    "version": "4.24.16",
+    "url": "https://github.com/ant-design/ant-design/blob/4.24.16/components/calendar/demo/notice-calendar.md",
+    "sourceSha256": "e6224983763b9339daee9e81e46128580fd8ff7b33eb98eb9c6c766a2691d5c7",
+    "adaptations": []
+  },
+  {
+    "key": "card",
+    "version": "4.24.16",
+    "url": "https://github.com/ant-design/ant-design/blob/4.24.16/components/card/demo/tabs.md",
+    "sourceSha256": "77248eff66948744268f59a2e9661118f31f3766f5fd4ad80b1056c996fedd76",
+    "adaptations": []
+  },
+  {
+    "key": "comment",
+    "version": "4.24.16",
+    "url": "https://github.com/ant-design/ant-design/blob/4.24.16/components/comment/demo/editor.md",
+    "sourceSha256": "589a3068aeddf1ef9831cd47c396b6c770dda11afafca323f60385fa5cad1b24",
+    "adaptations": [
+      "Only remote image URLs are replaced with local assets."
+    ]
+  },
+  {
+    "key": "descriptions",
+    "version": "4.24.16",
+    "url": "https://github.com/ant-design/ant-design/blob/4.24.16/components/descriptions/demo/size.md",
+    "sourceSha256": "77c60c9b0d1a5dba3d2f1098158e139129279932f329986451d2f278fb34e54d",
+    "adaptations": []
+  },
+  {
+    "key": "image",
+    "version": "4.24.16",
+    "url": "https://github.com/ant-design/ant-design/blob/4.24.16/components/image/demo/preview-group.md",
+    "sourceSha256": "d3e6e8d3c1e5bac7d758669c68e0f2574d89a692ef631451f8182de0923ac9a7",
+    "adaptations": [
+      "Only remote image URLs are replaced with local assets."
+    ]
+  }
+]

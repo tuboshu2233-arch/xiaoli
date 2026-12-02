@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "runner": "JSDOM 31.0.1 functional smoke test (not browser visual QA)",
+  "results": [
+    {
+      "key": "avatar",
+      "rendered": true,
+      "interaction": true
+    },
+    {
+      "key": "badge",
+      "rendered": true,
+      "interaction": true
+    },
+    {
+      "key": "calendar",
+      "rendered": true,
+      "interaction": true
+    },
+    {
+      "key": "card",
+      "rendered": true,
+      "interaction": true
+    },
+    {
+      "key": "comment",
+      "rendered": true,
+      "interaction": true
+    },
+    {
+      "key": "descriptions",
+      "rendered": true,
+      "interaction": true
+    },
+    {
+      "key": "image",
+      "rendered": true,
+      "interaction": true
+    }
+  ]
+}

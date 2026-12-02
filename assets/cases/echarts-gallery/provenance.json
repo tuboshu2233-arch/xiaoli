@@ -1,0 +1,62 @@
+{
+  "retrievedOn": "2026-12-02",
+  "examplesRevision": "88ca004030e999073a15303e5fe32462b8fefae2",
+  "runtime": {
+    "name": "echarts",
+    "version": "6.1.0",
+    "distribution": "https://registry.npmjs.org/echarts/-/echarts-6.1.0.tgz",
+    "sha256": "b66b25aeb4df84e33199dc21694014d336d222cbd9deb0e5a7c14bd6aa0d0fd0"
+  },
+  "sources": [
+    {
+      "file": "sources/bar-gradient.ts",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/bar-gradient.ts",
+      "sha256": "d3b49e7e93e78f559fd0879de6c0cd0f252f7b6cd2659ba5e2a19e5df7f596ae"
+    },
+    {
+      "file": "sources/bar-race.ts",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/bar-race.ts",
+      "sha256": "30046495c565fcd20d8cc3f75032747045f2419c769e2b23aa83c39a355f101e"
+    },
+    {
+      "file": "sources/bubble-gradient.ts",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/bubble-gradient.ts",
+      "sha256": "b195a926253d309c18d2d86f9b1f0c3be8528be1d2dea98ba15e60a4561b43d8"
+    },
+    {
+      "file": "sources/line-gradient.ts",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/line-gradient.ts",
+      "sha256": "93583793094f36ebc99f38e4fb83c5161e7c881c44f84e186f1f0253e05226e0"
+    },
+    {
+      "file": "sources/line-race.ts",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/line-race.ts",
+      "sha256": "b8f08098ee58494aa3bca663ddd997ebda8e3316b8f8e40f4d94177f8165fb19"
+    },
+    {
+      "file": "sources/radar.ts",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/radar.ts",
+      "sha256": "103790b046a947b04fbd0827ad7e0a496ecdf1812ba232db23252c2fafd3d224"
+    },
+    {
+      "file": "sources/sankey-energy.ts",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/sankey-energy.ts",
+      "sha256": "f90c66860ecc12f371414e29826260be5e2350c0de6ac361f042e3804bfeb8c2"
+    },
+    {
+      "file": "sources/scatter-effect.ts",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/scatter-effect.ts",
+      "sha256": "93de65bac66b797bf85919fb4475fa52e0299753dd70b0db6b3ead07358daf54"
+    },
+    {
+      "file": "data/energy.json",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/data/asset/data/energy.json",
+      "sha256": "cfe7b772fa282df7e14749f055294be1c7ee7eb8f6bf5a29526a35ee03108e68"
+    },
+    {
+      "file": "data/life-expectancy-table.json",
+      "url": "https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/data/asset/data/life-expectancy-table.json",
+      "sha256": "b206dd0a9ce3e2802fe0628dc1707c53b47aa3b03bb77c0fd844c403acda76e9"
+    }
+  ]
+}
