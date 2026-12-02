@@ -1,0 +1,56 @@
+{
+  "checkedOn": "2026-12-02",
+  "testType": "jsdom DOM events and deterministic geometry; not browser rendering",
+  "passed": 12,
+  "checks": [
+    {
+      "name": "14 semantic poster buttons with valid local image paths",
+      "status": "passed"
+    },
+    {
+      "name": "continuous orbit, finite transforms, front/back stacking exchange",
+      "status": "passed"
+    },
+    {
+      "name": "hover lifts the actual card, raises stacking and reveals cursor hint",
+      "status": "passed"
+    },
+    {
+      "name": "wheel changes orbit and prevents vertical page scrolling in scene",
+      "status": "passed"
+    },
+    {
+      "name": "drag changes orbit and suppresses accidental card opening",
+      "status": "passed"
+    },
+    {
+      "name": "reset, directional navigation and stage keyboard shortcut",
+      "status": "passed"
+    },
+    {
+      "name": "viewer navigation does not race orbit interpolation; close restores focus",
+      "status": "passed"
+    },
+    {
+      "name": "a real poster click opens matching local artwork and closes",
+      "status": "passed"
+    },
+    {
+      "name": "arrow navigation on focused posters moves focus together with selection",
+      "status": "passed"
+    },
+    {
+      "name": "reduced motion applies preference and can be toggled",
+      "status": "passed"
+    },
+    {
+      "name": "responsive geometry stays finite at phone/tablet/desktop widths",
+      "status": "passed"
+    },
+    {
+      "name": "catalog is standalone, honest about local implementation, and contains no private source paths",
+      "status": "passed"
+    }
+  ],
+  "visualQA": "blocked: native browser connection unavailable; no substitute browser automation used"
+}

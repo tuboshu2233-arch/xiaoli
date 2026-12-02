@@ -2392,5 +2392,53 @@
     "note": "易知微公开图表交互思路参考 · 本地实现。官方“散点图”文档明确支持数据变化动画、图例点击筛选及悬停点位显示 X/Y 提示。点击更新点位可观察两组散点过渡，图例控制系列显隐。 使用示例数据，底色与配色沿用本站样式，可在本地运行。",
     "provenance": "https://easyv.cloud/help/docs/svg6ct1098r4nzi4.html",
     "verifiedOn": "2026-12-02"
+  },
+  {
+    "id": "portfolio-orbit-home",
+    "title": "弧形卡包 · 展开聚焦",
+    "category": "首页",
+    "kind": "embed",
+    "asset": "assets/cases/portfolio-orbit/index.html?v=20261202-fan-2",
+    "url": "assets/cases/portfolio-orbit/index.html?v=20261202-fan-2",
+    "previewLayout": "website",
+    "animated": true,
+    "source": "用户视频与截图参考 · 本地交互实现",
+    "collectionType": "本地交互案例",
+    "caption": "封面触发展开 · 分类卡空间弧形 · 聚焦预览 · 离开收起",
+    "note": "以用户视频中 2026 封面展开分类卡片的片段与截图为视觉参考，重新制作的可操作首页案例，不是原网站源码。\n- 主交互：初始是一张 2026 作品集封面；悬停、键盘聚焦或点击封面，四张分类卡从封面背后向上展开为空间弧形；离开整个卡组后收起。手机可点击开合。\n- 操作：分类卡悬停或聚焦时抬起，点击打开本地作品预览；支持方向键选择、Escape 收起/关闭、重置与单次重播。\n- 素材：分类封面复用本站已有高清 AI 摄影/生成图片，原生 HTML/CSS 负责封面标题和类别排版。未将用户原视频、截图或作者个人信息复制到公开目录。\n- 实现：原生 JavaScript/CSS，全部依赖与图片在本地；适配移动端与减少动态效果设置。\n- 验证：DOM 事件与卡包展开算法已检查；浏览器视觉检查须在可用浏览器环境中继续。",
+    "provenance": "用户提供的私有视频/截图作为视觉参考；本地原创交互实现，非原站源码。",
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "id": "portfolio-depth-home",
+    "title": "Website · 纵深海报首页",
+    "category": "首页",
+    "kind": "embed",
+    "asset": "assets/cases/portfolio-depth/index.html?v=20261202-1",
+    "previewLayout": "website",
+    "animated": true,
+    "source": "用户视频参考 · 本地实现",
+    "collectionType": "用户视频视觉参考 · 本地交互实现",
+    "caption": "海报前后层次 · 悬停前移 · 拖动 / 滚轮穿梭",
+    "note": "简介：参考用户视频约 3.5–5 秒的深色首页、实心加描边标题和前后海报群，使用通用 Website / Home Style 内容本地实现。\n- 动效：海报沿连续空间环路横向穿梭，大小、亮度与遮挡层级随深度交换；悬停时单张平滑抬升、放大，其他海报略微后退，附原点式光标。\n- 交互：拖动、触屏横滑或滚轮浏览；点击海报打开本地放大查看，可前后切图；支持重置及减少动态。\n- 按键：左右方向键切换，Home 复位；聚焦海报空间后 Enter / 空格查看；放大后左右键切图、Esc 关闭。\n- 实现：原生 HTML / CSS / JavaScript，高清 AI 摄影素材与可编辑封面文字均在本地，不含视频截图。视频能观察到前后层海报横向位移；悬停、拖动/滚轮操作方式、放大和键盘为本地补充交互，不声称完整复现原站行为或源码。",
+    "provenance": "用户提供的视频与截图（仅视觉参考；不分发原始私人文件）",
+    "verifiedOn": "2026-12-02",
+    "url": "assets/cases/portfolio-depth/index.html?v=20261202-1"
+  },
+  {
+    "id": "portfolio-book-home",
+    "title": "书页首页 · Design Stories",
+    "category": "首页",
+    "kind": "embed",
+    "asset": "assets/cases/portfolio-book/index.html?v=20261202-book-1",
+    "url": "assets/cases/portfolio-book/index.html?v=20261202-book-1",
+    "previewLayout": "website",
+    "animated": true,
+    "source": "用户视频 / 截图参考 · 本地实现",
+    "collectionType": "本地交互案例",
+    "caption": "实体跨页书 · 连续拖动弯曲 · 双面纸页 · 目录跳转",
+    "note": "根据用户视频及截图中的深炭底、大标题与实体书本构图制作的交互首页。采用通用 DESIGN NOTES 文案和本地制作的字体排印、配色与版式；此案例为参考重建，并非原站源码。\n\n- 动效：28 段双面纸页连续弯曲，半途可见背页；纸张层叠、封皮、装订中缝与动态投影。\n- 交互：拖动左右纸页实时控制翻页进度，松手完成或回弹；箭头、目录、页码跳转及重播，支持触屏。\n- 按键：← / → 翻页，Home / End 首末跨页，Esc 关闭目录或取消拖动。\n- 参数：5 个跨页、10 页内容；拖动距离对应纸页进度，首末边界限制；按视口缩放，适配 prefers-reduced-motion。\n- 实现：原生 HTML / CSS / JavaScript；28 段纸面保持弧长的切线旋转，无 WebGL 或外部运行时；离开页面清理动画、事件及 ResizeObserver。未将原视频、截图、原作者身份或品牌信息用作生产素材。",
+    "provenance": "用户提供的视频 / 截图仅作为视觉与动作参考；页面排版及代码为本地原创重建。",
+    "verifiedOn": "2026-12-02"
   }
 ]

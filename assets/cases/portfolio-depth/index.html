@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Website · Home Style</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <main class="homepage" id="homepage">
+    <header class="masthead">
+      <a class="wordmark" href="#" id="homeLink" aria-label="回到初始位置">WEBSITE / HOME STYLE</a>
+      <span class="nav-note">INDEPENDENT VISUAL COLLECTION</span>
+      <div class="nav-actions">
+        <button type="button" id="motionToggle" aria-pressed="false">减少动态</button>
+        <button type="button" id="reset">重置 ↗</button>
+      </div>
+    </header>
+
+    <div class="title-block">
+      <p class="eyebrow">SELECTED WORKS — 2026</p>
+      <h1><span>WEBSITE</span><span class="outline">HOME STYLE</span></h1>
+      <p class="title-caption">A COLLECTION OF DIFFERENT PERSPECTIVES<br><span>在画面之间，发现新的视角</span></p>
+    </div>
+
+    <section class="depth-scene" id="scene" tabindex="0" aria-label="海报空间。拖动或滚轮穿梭，左右方向键切换，Enter 查看当前作品，Home 复位。" aria-describedby="sceneHelp">
+      <div class="posters" id="posters"></div>
+      <div class="scene-cursor" id="sceneCursor" aria-hidden="true"><span></span><b>VIEW</b></div>
+    </section>
+
+    <footer class="scene-footer">
+      <p id="sceneHelp">拖动 / 滚轮穿梭 <span>·</span> 点击查看</p>
+      <div class="work-label"><span class="work-index" id="workIndex">01 / 14</span><span id="workName">NIGHT STUDY</span></div>
+      <div class="direction-controls" aria-label="作品切换">
+        <button type="button" id="previous" aria-label="上一张作品">←</button>
+        <button type="button" id="next" aria-label="下一张作品">→</button>
+      </div>
+    </footer>
+    <p class="sr-only" id="announcement" role="status" aria-live="polite"></p>
+  </main>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="viewerTitle">
+    <div class="viewer-heading"><p>SELECTED WORK / <span id="viewerNumber"></span></p><button type="button" id="closeViewer" aria-label="关闭作品">关闭 ×</button></div>
+    <div class="viewer-body"><button type="button" class="viewer-arrow" id="viewerPrevious" aria-label="查看上一张">←</button><div class="viewer-art" id="viewerArt"></div><button type="button" class="viewer-arrow" id="viewerNext" aria-label="查看下一张">→</button></div>
+    <div class="viewer-caption"><h2 id="viewerTitle"></h2><p id="viewerDescription"></p></div>
+  </dialog>
+</body>
+</html>

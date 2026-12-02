@@ -1,0 +1,62 @@
+{
+  "total": 140,
+  "seed": 140,
+  "newHomeCatalogs": [],
+  "reviewedOverrides": 113,
+  "structuredOriginal": 47,
+  "labels": {
+    "动效": 136,
+    "交互": 137,
+    "实现": 140,
+    "注意": 17,
+    "结构": 3,
+    "参数": 28,
+    "按键": 8,
+    "范围": 1,
+    "内容": 1,
+    "底图": 1,
+    "素材": 1,
+    "验证": 1,
+    "视角": 1,
+    "材质": 2,
+    "相机": 2
+  },
+  "anomalies": [
+    {
+      "id": "echarts-bar-race",
+      "missing": [
+        "交互"
+      ]
+    },
+    {
+      "id": "echarts-scatter-effect",
+      "missing": [
+        "交互"
+      ]
+    },
+    {
+      "id": "antd-calendar-events",
+      "missing": [
+        "动效"
+      ]
+    },
+    {
+      "id": "antd-descriptions-density",
+      "missing": [
+        "动效"
+      ]
+    },
+    {
+      "id": "ant-empty-states",
+      "missing": [
+        "动效"
+      ]
+    },
+    {
+      "id": "datav-construction-official",
+      "missing": [
+        "交互"
+      ]
+    }
+  ]
+}

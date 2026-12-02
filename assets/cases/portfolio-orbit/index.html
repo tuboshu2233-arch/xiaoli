@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Portfolio · 弧形卡包展开</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="orbit.js" defer></script>
+</head>
+<body>
+  <main class="portfolio" id="portfolio">
+    <header class="masthead">
+      <div class="identity"><span class="identity-line">WEBSITE / HOME STYLE</span><span>AN INDEPENDENT<br>DESIGN COLLECTION</span></div>
+      <h1>Portfolio</h1>
+      <div class="edition"><span>SELECTED WORKS / 2026</span><span class="edition-cross" aria-hidden="true"></span><span>DESIGN<br>IN EVERY<br>DIRECTION.</span></div>
+    </header>
+
+    <section class="stage" id="stage" aria-label="弧形作品卡包。悬停或聚焦封面展开分类；点击分类卡查看详情。">
+      <div class="axis axis-one" aria-hidden="true"></div>
+      <div class="axis axis-two" aria-hidden="true"></div>
+      <div class="orbit-line orbit-one" aria-hidden="true"></div>
+      <div class="orbit-line orbit-two" aria-hidden="true"></div>
+      <div class="orbit-line orbit-three" aria-hidden="true"></div>
+      <div class="coordinate coordinate-left" aria-hidden="true">20<br>26</div>
+      <div class="coordinate coordinate-right" aria-hidden="true">+<br>35° / N</div>
+
+      <div class="card-pack" id="cardPack">
+      <div class="cover-sheets" id="coverSheets" aria-hidden="true"></div>
+      <button class="work-card year-card" type="button" data-index="0" data-angle="0" aria-label="2026 作品集封面，展开分类卡片" aria-expanded="false">
+        <span class="year-top">A COLLECTION OF THOUGHTFUL DESIGN</span>
+        <span class="red-seal"><span>SELECTED</span><strong>作品集</strong><span>PORTFOLIO</span></span>
+        <span class="year-bottom"><strong>2026</strong><span>VISUAL IDEAS<br>DIGITAL EXPERIENCES<br>AND EVERYTHING BETWEEN</span></span>
+        <span class="year-baseline"><span>EXPLORE IN EVERY DIRECTION</span><span>VOL. 01 — 05</span></span>
+      </button>
+
+      <button class="work-card category-card" type="button" data-index="1" data-angle="80" aria-label="其他设计，打开作品预览" tabindex="-1" aria-hidden="true" disabled>
+        <span class="card-index"><span>04</span><span>2026</span></span>
+        <span class="card-art art-play"><img src="../../generated/carousel-hd/blue.webp" alt="蓝紫背景中的薄荷绿色游戏手柄" draggable="false"><span class="play-type">PLAY<br>NEXT.</span><span class="art-note">EXPERIMENTS / 3D / MOTION</span></span>
+        <span class="card-copy"><span class="eyebrow">BEYOND THE ORDINARY</span><strong>其他设计</strong><span class="card-english">OTHER EXPLORATIONS</span><span class="card-rule"></span><span class="card-meta">自由探索，让想法拥有更多可能。</span><span class="card-bottom"><span>EXPERIMENTAL DESIGN</span><span>04 / 05</span></span></span>
+      </button>
+
+      <button class="work-card category-card" type="button" data-index="2" data-angle="160" aria-label="电商设计，打开作品预览" tabindex="-1" aria-hidden="true" disabled>
+        <span class="card-index"><span>03</span><span>2026</span></span>
+        <span class="card-art art-aura"><img src="../nouver-home/images/amber-perfume.jpg" alt="暖琥珀色香水瓶与金色光影" draggable="false"><span class="aura-type">AURA</span><span class="art-note">A MOMENT, BOTTLED.</span></span>
+        <span class="card-copy"><span class="eyebrow">OBJECTS WITH A STORY</span><strong>电商设计</strong><span class="card-english">COMMERCE & CAMPAIGNS</span><span class="card-rule"></span><span class="card-meta">用画面，讲述产品背后的故事。</span><span class="card-bottom"><span>CAMPAIGN / ART DIRECTION</span><span>03 / 05</span></span></span>
+      </button>
+
+      <button class="work-card category-card" type="button" data-index="3" data-angle="200" aria-label="平面设计，打开作品预览" tabindex="-1" aria-hidden="true" disabled>
+        <span class="card-index"><span>02</span><span>2026</span></span>
+        <span class="card-art art-form"><img src="../nouver-home/images/velvet-portrait.jpg" alt="烛光下穿着酒红丝绒服装的人像" draggable="false"><span class="form-type">FORM<br>&<br>FEEL.</span><span class="form-label">VISUAL<br>STUDIES<br>NO. 026</span></span>
+        <span class="card-copy"><span class="eyebrow">TYPE, COLOUR, COMPOSITION</span><strong>平面设计</strong><span class="card-english">GRAPHIC & IDENTITY</span><span class="card-rule"></span><span class="card-meta">在秩序与直觉之间，建立视觉语言。</span><span class="card-bottom"><span>BRANDING / EDITORIAL</span><span>02 / 05</span></span></span>
+      </button>
+
+      <button class="work-card category-card" type="button" data-index="4" data-angle="280" aria-label="UI 设计，打开作品预览" tabindex="-1" aria-hidden="true" disabled>
+        <span class="card-index"><span>01</span><span>2026</span></span>
+        <span class="card-art art-space"><span class="space-heading">SPACE<span>®</span></span><img src="../../generated/carousel-hd/home.webp" alt="奶油色空间中的蓝色沙发床与橙色房屋轮廓" draggable="false"><span class="space-interface"><span>Make room<br>for good living.</span><span class="space-pill">DISCOVER THE COLLECTION ↗</span></span></span>
+        <span class="card-copy"><span class="eyebrow">DESIGNED FOR EVERYDAY</span><strong>UI 设计</strong><span class="card-english">DIGITAL EXPERIENCES</span><span class="card-rule"></span><span class="card-meta">为日常交互，创造清晰而温暖的体验。</span><span class="card-bottom"><span>INTERFACE / WEB DESIGN</span><span>01 / 05</span></span></span>
+      </button>
+      </div>
+    </section>
+
+    <footer class="folio-footer">
+      <div class="footer-caption"><span class="tiny-label">THE SELECTED COLLECTION</span><span id="selectionLabel">2026 / 点击封面展开</span></div>
+      <div class="orbit-controls"><button class="view-work" type="button" id="togglePack" aria-expanded="false">展开作品 <span aria-hidden="true">↗</span></button><button type="button" id="replay" aria-label="重播卡包展开与收起">↺</button></div>
+      <div class="footer-instruction"><span>HOVER THE COVER / EXPLORE THE COLLECTION</span><button id="reset" type="button">重置 / 收起 <span aria-hidden="true">↙</span></button></div>
+    </footer>
+    <p class="interaction-hint" id="status" role="status" aria-live="polite">悬停或点击封面展开 · 点击分类查看作品</p>
+  </main>
+
+  <dialog id="workDialog" class="work-dialog" aria-labelledby="dialogTitle">
+    <button type="button" class="dialog-close" id="closeDialog" aria-label="关闭作品详情">×</button>
+    <div id="dialogArt" class="dialog-art"></div>
+    <div class="dialog-copy"><span class="tiny-label" id="dialogEyebrow"></span><h2 id="dialogTitle"></h2><p id="dialogDescription"></p><div class="dialog-tags" id="dialogTags"></div><button type="button" id="returnToOrbit">返回作品卡包 <span aria-hidden="true">↗</span></button></div>
+  </dialog>
+</body>
+</html>

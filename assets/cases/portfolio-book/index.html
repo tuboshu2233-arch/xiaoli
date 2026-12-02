@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Design Stories · 可交互书页首页</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="book-geometry.js" defer></script>
+  <script src="book.js" defer></script>
+</head>
+<body>
+  <main class="site">
+    <header class="masthead">
+      <div><p class="eyebrow">AN INDEPENDENT COLLECTION / VOL. 01</p><h1>DESIGN STORIES</h1></div>
+      <div class="masthead-note"><span>IDEAS BECOME PAGES.<br>PAGES BECOME POSSIBILITIES.</span><p>WEBSITE / HOME STYLE — 2026</p></div>
+    </header>
+
+    <section class="stage" aria-label="Design Stories 互动设计书">
+      <button type="button" class="turn-control previous" aria-label="上一跨页" title="上一跨页 · ←"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+      <div class="book-size" id="bookSize">
+        <div class="book-ground" aria-hidden="true"></div>
+        <div class="book" id="book" tabindex="0" aria-label="可拖动翻页的书本，使用左右方向键翻页" data-progress="0">
+          <div class="book-cover" aria-hidden="true"></div>
+          <div class="paper-stack stack-left" aria-hidden="true"></div><div class="paper-stack stack-right" aria-hidden="true"></div>
+          <div class="static-leaf static-left" id="leftPage"></div><div class="static-leaf static-right" id="rightPage"></div>
+          <div class="page-shadow shadow-left" id="shadowLeft" aria-hidden="true"></div><div class="page-shadow shadow-right" id="shadowRight" aria-hidden="true"></div>
+          <div class="binding" aria-hidden="true"></div>
+          <div class="turn-root" id="turnRoot" aria-hidden="true" hidden></div>
+        </div>
+      </div>
+      <button type="button" class="turn-control next" aria-label="下一跨页" title="下一跨页 · →"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+    </section>
+
+    <footer class="reader-bar">
+      <button type="button" id="contentsToggle" class="text-button contents-toggle" aria-expanded="false" aria-controls="contentsPanel"><span class="menu-icon" aria-hidden="true">☰</span> CONTENTS <span class="mini-label">目录</span></button>
+      <nav class="page-navigation" id="pageNavigation" aria-label="跳转跨页"></nav>
+      <div class="reader-actions"><span class="drag-hint">DRAG A PAGE TO EXPLORE</span><button type="button" id="replay" class="text-button replay" aria-label="从目录重播翻页"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 6a6 6 0 1 1-1 7M4 2v5h5"/></svg><span>REPLAY</span></button></div>
+    </footer>
+    <aside class="contents-panel" id="contentsPanel" aria-label="书本目录" hidden><p>DESIGN STORIES <span>INDEX / 01—05</span></p><div id="chapterLinks"></div></aside>
+    <p class="sr-only" id="pageStatus" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

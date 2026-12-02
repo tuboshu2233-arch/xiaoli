@@ -226,3 +226,10 @@ Checked paused view, drag to a second angle, double-click reset, mobile resize, 
 ## Larger corners — 2026-11-12
 
 User requested larger cube corner radii. Increased radius from 0.11 to 0.28 and rounding segments from 5 to 8. Geometry and optical SDF now share shape constants through uniforms, so the refraction exit boundary matches the visible mesh. Verified the 960 × 707 paused browser view (`qa/glass-home/rounded-desktop.png`): noticeably rounder silhouette and smooth bevel reflections, existing typography/layout unchanged. v14 console contained no warnings/errors; bundled JS syntax check passed. Collection restored to automatic playback and viewport override reset. Result: passed for the requested corner adjustment.
+
+
+## Video homepage examples and structured descriptions — 2026-12-02
+
+final result: blocked
+
+Added three locally implemented homepage interactions from the supplied video, bringing the catalog to 140 and homepage category to 8. Structured descriptions now render one summary and labeled bullet list for every built-in example. DOM integration, source-fact preservation, local assets and deterministic interaction/geometry checks passed. Native browser connection timed out, so no current prototype screenshots, visual comparison or CSS 3D compositing acceptance could be completed. This status supersedes no earlier case-specific result and applies to the current three examples and description presentation. See `verification/home-video-20261202/design-qa.md` for the current scope and evidence.

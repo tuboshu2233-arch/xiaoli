@@ -1,0 +1,18 @@
+[
+  {
+    "id": "portfolio-book-home",
+    "title": "书页首页 · Design Stories",
+    "category": "首页",
+    "kind": "embed",
+    "asset": "assets/cases/portfolio-book/index.html?v=20261202-book-1",
+    "url": "assets/cases/portfolio-book/index.html?v=20261202-book-1",
+    "previewLayout": "website",
+    "animated": true,
+    "source": "用户视频 / 截图参考 · 本地实现",
+    "collectionType": "本地交互案例",
+    "caption": "实体跨页书 · 连续拖动弯曲 · 双面纸页 · 目录跳转",
+    "note": "根据用户视频及截图中的深炭底、大标题与实体书本构图制作的交互首页。采用通用 DESIGN NOTES 文案和本地制作的字体排印、配色与版式；此案例为参考重建，并非原站源码。\n\n- 动效：28 段双面纸页连续弯曲，半途可见背页；纸张层叠、封皮、装订中缝与动态投影。\n- 交互：拖动左右纸页实时控制翻页进度，松手完成或回弹；箭头、目录、页码跳转及重播，支持触屏。\n- 按键：← / → 翻页，Home / End 首末跨页，Esc 关闭目录或取消拖动。\n- 参数：5 个跨页、10 页内容；拖动距离对应纸页进度，首末边界限制；按视口缩放，适配 prefers-reduced-motion。\n- 实现：原生 HTML / CSS / JavaScript；28 段纸面保持弧长的切线旋转，无 WebGL 或外部运行时；离开页面清理动画、事件及 ResizeObserver。未将原视频、截图、原作者身份或品牌信息用作生产素材。",
+    "provenance": "用户提供的视频 / 截图仅作为视觉与动作参考；页面排版及代码为本地原创重建。",
+    "verifiedOn": "2026-12-02"
+  }
+]

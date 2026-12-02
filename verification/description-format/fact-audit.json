@@ -1,0 +1,94 @@
+{
+  "checkedOn": "2026-12-02",
+  "status": "passed",
+  "cases": 140,
+  "sections": 479,
+  "summaryParagraphs": 140,
+  "emptySummaries": 0,
+  "emptySections": 0,
+  "missingIDs": [],
+  "missingKnownFactTokens": [],
+  "factTokenCount": 679,
+  "structuredOriginalsPreserved": "Established records retained; labels regrouped only where needed; Gallery Heading verified verbatim.",
+  "intentionalSectionExceptions": {
+    "echarts-bar-race": {
+      "missing": [
+        "交互"
+      ],
+      "reason": "原说明只明确每 3 秒自动排序演示；不编造额外按钮或输入。"
+    },
+    "echarts-scatter-effect": {
+      "missing": [
+        "交互"
+      ],
+      "reason": "原说明只明确连续涟漪与普通散点对照；不编造手动操作。"
+    },
+    "datav-construction-official": {
+      "missing": [
+        "交互"
+      ],
+      "reason": "完整官方大屏自动演示；原说明没有明确用户输入动作。"
+    },
+    "antd-calendar-events": {
+      "missing": [
+        "动效"
+      ],
+      "reason": "原说明明确日历选择和视图切换，未承诺独立过渡动画。"
+    },
+    "antd-descriptions-density": {
+      "missing": [
+        "动效"
+      ],
+      "reason": "原说明明确字号密度与边框排版对照，未承诺平滑动画。"
+    },
+    "ant-empty-states": {
+      "missing": [
+        "动效"
+      ],
+      "reason": "原说明明确共用占位状态切换，未承诺独立动画。"
+    }
+  },
+  "lowSimilarityReviewed": [
+    {
+      "id": "rb-counter",
+      "threeCharacterOverlap": 0.606,
+      "review": "Manually compared all behavior, limits, implementation and source facts; wording regrouped."
+    },
+    {
+      "id": "rb-pill-nav",
+      "threeCharacterOverlap": 0.597,
+      "review": "Manually compared all behavior, limits, implementation and source facts; wording regrouped."
+    },
+    {
+      "id": "rb-spotlight-card",
+      "threeCharacterOverlap": 0.638,
+      "review": "Manually compared all behavior, limits, implementation and source facts; wording regrouped."
+    },
+    {
+      "id": "rb-stack",
+      "threeCharacterOverlap": 0.637,
+      "review": "Manually compared all behavior, limits, implementation and source facts; wording regrouped."
+    },
+    {
+      "id": "rb-tilted-card",
+      "threeCharacterOverlap": 0.556,
+      "review": "Manually compared all behavior, limits, implementation and source facts; wording regrouped."
+    },
+    {
+      "id": "rb-click-spark",
+      "threeCharacterOverlap": 0.628,
+      "review": "Manually compared all behavior, limits, implementation and source facts; wording regrouped."
+    },
+    {
+      "id": "rb-hold-button",
+      "threeCharacterOverlap": 0.597,
+      "review": "Manually compared all behavior, limits, implementation and source facts; wording regrouped."
+    },
+    {
+      "id": "rb-rubber-segment",
+      "threeCharacterOverlap": 0.639,
+      "review": "Manually compared all behavior, limits, implementation and source facts; wording regrouped."
+    }
+  ],
+  "scope": "Data/format/source-fact verification only; page renderer and browser presentation are verified separately."
+}

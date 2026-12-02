@@ -1,0 +1,115 @@
+{
+  "base": "http://127.0.0.1:4317/",
+  "checked": 27,
+  "results": [
+    {
+      "resource": "index.html",
+      "status": 200
+    },
+    {
+      "resource": "app.js",
+      "status": 200
+    },
+    {
+      "resource": "assets/case-explanations.js",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/nouver-home/images/amber-perfume.jpg",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/nouver-home/images/feather-gown.jpg",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/nouver-home/images/lace-portrait.jpg",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/nouver-home/images/night-coat.jpg",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/nouver-home/images/rain-lip.jpg",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/nouver-home/images/satin-chain.jpg",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/nouver-home/images/velvet-portrait.jpg",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/nouver-home/images/white-gown.jpg",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-book/book-geometry.js",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-book/book.js",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-book/index.html",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-book/styles.css",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-depth/demo.js",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-depth/index.html",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-depth/style.css",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-orbit/index.html",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-orbit/orbit.js",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/portfolio-orbit/style.css",
+      "status": 200
+    },
+    {
+      "resource": "assets/cases/sources.json",
+      "status": 200
+    },
+    {
+      "resource": "assets/generated/carousel-hd/blue.webp",
+      "status": 200
+    },
+    {
+      "resource": "assets/generated/carousel-hd/clouds.webp",
+      "status": 200
+    },
+    {
+      "resource": "assets/generated/carousel-hd/home.webp",
+      "status": 200
+    },
+    {
+      "resource": "assets/generated/carousel-hd/sky.webp",
+      "status": 200
+    },
+    {
+      "resource": "assets/generated/carousel-hd/snow.webp",
+      "status": 200
+    }
+  ],
+  "inlineSVGFragment": "url(%23n) is a fragment inside the embedded SVG filter, not an HTTP resource."
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-02",
+  "reference": {
+    "filename": "610b994b500a4ad38f0fb31fe316679e.mp4",
+    "sha256": "aad332ddf187592e18a67fe91d38bc3c68ad41b4165969b4bab320ce71e31829",
+    "durationSeconds": 46.92710884353742,
+    "width": 960,
+    "height": 432,
+    "role": "private visual/motion reference; not published"
+  },
+  "analysis": {
+    "decoder": "Apple AVFoundation AVAssetImageGenerator",
+    "exactSampling": "requestedTimeToleranceBefore/After = zero",
+    "intervalSeconds": 0.25,
+    "sampleWindowsSeconds": [
+      [
+        0,
+        5
+      ],
+      [
+        22,
+        31
+      ]
+    ],
+    "frameStorage": "temporary analysis files only, not in site/repository"
+  },
+  "cases": [
+    {
+      "id": "portfolio-orbit-home",
+      "referenceWindowSeconds": [
+        2,
+        3.05
+      ],
+      "observed": [
+        "single cover",
+        "four category cards unfold upwards into an arc",
+        "cards fold behind cover"
+      ],
+      "localAdditions": [
+        "keyboard navigation",
+        "category detail previews",
+        "replay/reset",
+        "touch click toggle"
+      ]
+    },
+    {
+      "id": "portfolio-depth-home",
+      "referenceWindowSeconds": [
+        3.25,
+        5.25
+      ],
+      "observed": [
+        "solid and outline headline",
+        "foreground/background poster layers",
+        "horizontal poster displacement and front/back exchange"
+      ],
+      "localAdditions": [
+        "drag/wheel/touch browsing",
+        "keyboard navigation",
+        "hover lift",
+        "local enlarged poster view",
+        "reduced motion toggle"
+      ]
+    },
+    {
+      "id": "portfolio-book-home",
+      "referenceWindowSeconds": [
+        23.75,
+        27.25
+      ],
+      "observed": [
+        "two-page physical book composition",
+        "page curl with reverse side",
+        "contents spread",
+        "multiple turns with spine and shadows"
+      ],
+      "localAdditions": [
+        "drag driven progress",
+        "keyboard navigation",
+        "directory/page jumps",
+        "replay/reset"
+      ]
+    }
+  ],
+  "content": "Generic original editorial text and existing local AI media; no source author identity, video frame, or screenshot used as production media."
+}
