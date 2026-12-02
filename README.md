@@ -26,7 +26,7 @@
 
 无案例的二级分类仍可选择并显示空状态。当前案例所在的一级分组默认展开；搜索支持一级分组名、二级分类的中英文名称。收藏表单按一级分类分组展示选项，原有案例 ID、收藏与链接继续沿用。
 
-当前内置 131 个案例，包含首页交互、图表、图片轮播、列表、图标、加载及支付状态反馈等，具体列表与分类以 `app.js` 的 `seed` 数组为准。
+当前内置 137 个案例，包含首页交互、图表、图片轮播、列表、图标、加载及支付状态反馈等，具体列表与分类以 `app.js` 的 `seed` 数组为准。
 
 当前组件案例以「本地效果」形式接入；四个 PPT 轮播的当前实现共用 `assets/cases/ppt-local/demo.js` 和 `style.css`，其余多数独立案例结构如下：`assets/cases/<id>/` 下的独立页面，包含 `index.html`、`src/style.css`、`src/demo.js`，通过 iframe 隔离样式。四个 PPT 轮播已重建为可操作的本地组件，`assets/ppt/image23.webp` 至 `image26.webp` 仅供右上角原始动图对照；其他原始 GIF、视频与静态封面保留作为素材参考。
 
@@ -61,7 +61,6 @@
 ### 原作案例与视觉参考
 
 - [Analythical / Stephen Tracy · PowerPoint 饼图动画](https://analythical.com/blog/how-to-animate-pie-charts-in-powerpoint)
-- [Flip Counter / Federico Vaccarezza](https://dribbble.com/shots/1815379-Flip-Counter)
 - [表格密度 / Markiyan Vaskiv、Ralabs Design](https://dribbble.com/shots/11523666-Xchange-Table-Density-for-Crypto-Platform)
 - [表格固定列与批量操作 / Gregory Muryn-Mukha](https://dribbble.com/shots/3779204-Basic-UX-tricks-for-big-data-tables-Part-2)
 - [表格详情侧栏 / Gregory Muryn-Mukha](https://dribbble.com/shots/3804579-Basic-UX-tricks-for-big-data-tables-Part-3)
@@ -174,3 +173,9 @@ icon交互已扁平为「点击切换」「悬停」两个二级分类；菜单�
 | MotionSites / Uiverse | 9 | MotionSites 免费条目对应的原作者 MIT 原稿，保留原源与署名 |
 
 每组目录的 catalog、inventory 和 source-manifest 记录收录项目、取舍和来源。React Bits 仅作为网站应用使用，不提供独立组件下载包；其原始注册源与组件缓存位于忽略的 `.cache/`，构建时按官方 URL 和 SHA-256 重新取得。其他开源或动画来源保留各自允许的原文件及许可证。验证范围见 `verification/free-collection-20261202.md`。
+
+## 本轮反馈修订 · 2026-12-02
+
+移除旧「Flip Counter · 数字翻牌」案例，数值显示分类保留其余4例；旧链接会回退到该分类首例。地图点位改为青绿色／黄色扁平圆点、白细边及轻薄外圈，SVG和PNG导出同步，原8个街镇的边界、标签、坐标保留。
+
+新增7个以「EasyV ·」开头的图表案例：环形旋转轮播、折线轴提示轮播、柱状逐条显示、排名条翻页轮播、仪表指针动画、水位波浪与预警、散点数据过渡。它们按具体官方文档的交互说明做成本地参考实现，沿用本站深蓝主题；原8个EasyV数字／表格／联动案例保留。项目现共137个案例，首页仍为原有5个。

@@ -1,0 +1,62 @@
+{
+  "checkedOn": "2026-12-02",
+  "method": "Actual delivered HTML and scripts in JSDOM; ECharts is not stubbed. Canvas text measurement approximated for headless SVG only.",
+  "results": [
+    {
+      "id": "easyv-chart-rotate",
+      "passed": true,
+      "runtime": "real local ECharts 6.1.0 / SVG",
+      "svgPaths": 15,
+      "controls": 3,
+      "warnings": []
+    },
+    {
+      "id": "easyv-chart-line",
+      "passed": true,
+      "runtime": "real local ECharts 6.1.0 / SVG",
+      "svgPaths": 32,
+      "controls": 4,
+      "warnings": []
+    },
+    {
+      "id": "easyv-chart-reveal",
+      "passed": true,
+      "runtime": "real local ECharts 6.1.0 / SVG",
+      "svgPaths": 19,
+      "controls": 4,
+      "warnings": []
+    },
+    {
+      "id": "easyv-chart-rank",
+      "passed": true,
+      "runtime": "real local ECharts 6.1.0 / SVG",
+      "svgPaths": 8,
+      "controls": 4,
+      "warnings": []
+    },
+    {
+      "id": "easyv-chart-gauge",
+      "passed": true,
+      "runtime": "real local ECharts 6.1.0 / SVG",
+      "svgPaths": 37,
+      "controls": 5,
+      "warnings": []
+    },
+    {
+      "id": "easyv-chart-liquid",
+      "passed": true,
+      "runtime": "native SVG with requestAnimationFrame",
+      "svgPaths": 4,
+      "controls": 5,
+      "warnings": []
+    },
+    {
+      "id": "easyv-chart-scatter",
+      "passed": true,
+      "runtime": "real local ECharts 6.1.0 / SVG",
+      "svgPaths": 35,
+      "controls": 3,
+      "warnings": []
+    }
+  ]
+}

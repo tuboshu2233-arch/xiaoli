@@ -1,0 +1,40 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {JSDOM,VirtualConsole}=require('/tmp/content-example-check/node_modules/jsdom/lib/api.js');
+const root=__dirname,delay=ms=>new Promise(r=>setTimeout(r,ms));
+(async()=>{
+ const results=[];
+ for(const key of ['rotate','line','reveal','rank','gauge','liquid','scatter']){
+  const errors=[],warnings=[],vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(e.message));vc.on('error',e=>errors.push(String(e)));vc.on('warn',e=>warnings.push(String(e)));
+  const dom=await JSDOM.fromFile(path.join(root,'index.html'),{url:'file://'+path.join(root,'index.html')+'#'+key,resources:'usable',runScripts:'dangerously',pretendToBeVisual:true,virtualConsole:vc,beforeParse(w){w.matchMedia=()=>({matches:false});w.HTMLCanvasElement.prototype.getContext=()=>({measureText:t=>({width:String(t).length*7})})}});
+  const w=dom.window,d=w.document,$=s=>d.querySelector(s);
+  for(let i=0;i<100&&!w.__easyvCharts;i++)await delay(15);
+  assert(w.__easyvCharts,'mounted '+key);const demo=w.__easyvCharts,state=demo.view.state,chart=demo.charts[0];assert.equal(demo.key,key);assert.equal(w.echarts.version,'6.1.0');assert($('.chart-stage svg'),'actual SVG '+key);assert.equal(errors.length,0,errors.join('\n'));
+  const change=(id,value,type='change')=>{d.getElementById(id).value=value;d.getElementById(id).dispatchEvent(new w.Event(type,{bubbles:true}))};
+  if(key==='rotate'){
+   await delay(760);const first=$('.chart-stage svg').outerHTML;$('#next').click();assert.equal(state.index,1);assert.equal(chart.getOption().title[0].text,'28%');assert.equal(chart.getOption().series[0].startAngle,270);await delay(180);const mid=$('.chart-stage svg').outerHTML;await delay(600);const end=$('.chart-stage svg').outerHTML;assert.notEqual(first,mid,'rotation changed rendered frame');assert.notEqual(mid,end,'rotation has intermediate frames');chart.trigger('click',{componentType:'series',dataIndex:3});assert.equal(state.index,3);assert($('#readout').textContent.includes('其他任务'));$('#auto').checked=false;$('#auto').dispatchEvent(new w.Event('change'));assert(!state.auto);$('#reset').click();assert.equal(state.index,0);assert(state.auto);
+   Object.defineProperty(demo.ctx.stage,'clientWidth',{configurable:true,value:280});Object.defineProperty(demo.ctx.stage,'clientHeight',{configurable:true,value:310});w.dispatchEvent(new w.Event('resize'));assert.equal(chart.getWidth(),280);assert.equal(chart.getOption().legend[0].orient,'horizontal');assert.equal(chart.getOption().series[0].center[0],'50%');await delay(760);fs.writeFileSync(path.join(root,'qa','rotate-narrow.svg'),$('.chart-stage svg').outerHTML);Object.defineProperty(demo.ctx.stage,'clientWidth',{configurable:true,value:720});Object.defineProperty(demo.ctx.stage,'clientHeight',{configurable:true,value:338});w.dispatchEvent(new w.Event('resize'));assert.equal(chart.getOption().legend[0].orient,'vertical');assert.equal(chart.getOption().series[0].center[0],'35%');
+  }
+  if(key==='line'){
+   $('#auto').checked=false;$('#auto').dispatchEvent(new w.Event('change'));$('#next').click();assert.equal(state.index,1);assert($('#readout').textContent.includes('周二'));chart.dispatchAction({type:'legendToggleSelect',name:'服务 A'});assert.equal(state.selected['服务 A'],false);$('#update').click();assert.equal(state.revision,1);assert.equal(chart.getOption().series[0].data[0],39);chart.trigger('mouseover',{componentType:'series',seriesIndex:1,dataIndex:3});assert.equal(state.index,3);assert(state.hovering);$('#reset').click();assert.equal(state.index,0);assert.equal(state.revision,0);assert(state.selected['服务 A']);
+  }
+  if(key==='reveal'){
+   $('#play').click();assert(!state.playing);assert.equal(state.count,1);$('#next').click();assert.equal(state.count,2);assert.equal(chart.getOption().series[0].data.filter(v=>v!==null).length,2);chart.trigger('click',{componentType:'series',dataIndex:1});assert.equal(state.selected,1);$('#all').click();assert.equal(state.count,6);assert(!state.playing);$('#reset').click();assert.equal(state.count,1);await delay(710);assert.equal(state.count,2,'timed reveal adds a real bar');$('#all').click();
+  }
+  if(key==='rank'){
+   $('#auto').checked=false;$('#auto').dispatchEvent(new w.Event('change'));$('#next').click();assert.equal(state.page,1);assert.equal(chart.getOption().yAxis[0].data[0],'05  嘉兴');assert.equal(chart.getOption().series[0].data[0].value,83);chart.trigger('click',{componentType:'series',dataIndex:1});assert.equal(state.selected,5);$('#prev').click();assert.equal(state.page,0);$('#reset').click();assert.equal(state.page,0);assert(state.auto);
+  }
+  if(key==='gauge'){
+   await delay(900);const first=$('.chart-stage svg').outerHTML;$('[data-gauge-value="92"]').click();assert.equal(state.value,92);assert.equal(state.zone,'高负载');assert.equal(chart.getOption().series[0].data[0].value,92);await delay(180);const middle=$('.chart-stage svg').outerHTML;await delay(650);const final=$('.chart-stage svg').outerHTML;assert.notEqual(first,middle);assert.notEqual(middle,final,'actual gauge pointer interpolation');change('easyv-gauge-value','35','input');assert.equal(state.value,35);$('#reset').click();assert.equal(state.value,64);assert.equal($('#easyv-gauge-value').value,'64');
+  }
+  if(key==='liquid'){
+   await delay(800);const first=$('[data-liquid-front]').getAttribute('d');await delay(80);assert.notEqual(first,$('[data-liquid-front]').getAttribute('d'),'wave path moves over time');$('#easyv-liquid-fill').click();assert.equal(state.value,77);$('#easyv-liquid-drain').click();assert.equal(state.value,62);change('easyv-liquid-value','92','input');assert.equal(state.zone,'警戒');await delay(800);assert.equal(state.displayValue,92);assert.equal($('[data-liquid-front]').getAttribute('fill'),'#f16b7d');$('#easyv-liquid-pause').click();const paused=$('[data-liquid-front]').getAttribute('d');await delay(80);assert.equal(paused,$('[data-liquid-front]').getAttribute('d'));$('#reset').click();assert.equal(state.value,62);assert(!state.paused);
+  }
+  if(key==='scatter'){
+   await delay(760);const first=$('.chart-stage svg').outerHTML;$('#update').click();assert.equal(state.revision,1);assert.deepEqual(Array.from(chart.getOption().series[0].data[0]),[15,19]);await delay(170);const mid=$('.chart-stage svg').outerHTML;await delay(600);const end=$('.chart-stage svg').outerHTML;assert.notEqual(first,mid);assert.notEqual(mid,end,'point coordinates interpolate');chart.dispatchAction({type:'legendToggleSelect',name:'服务 B'});assert.equal(state.visible['服务 B'],false);chart.trigger('click',{componentType:'series',seriesIndex:0,dataIndex:2});assert.deepEqual(Array.from(state.selected),[0,2]);$('#all').click();assert(state.visible['服务 B']);$('#reset').click();assert.equal(state.revision,0);
+  }
+  await delay(950);if(key==='reveal')$('#all').click();if(key==='line'){ $('#auto').checked=false;$('#auto').dispatchEvent(new w.Event('change')); }if(key==='rotate'){$('#auto').checked=false;$('#auto').dispatchEvent(new w.Event('change'));}
+  assert.equal(errors.length,0,errors.join('\n'));fs.writeFileSync(path.join(root,'qa',key+'.svg'),$('.chart-stage svg').outerHTML);
+  results.push({id:'easyv-chart-'+key,passed:true,runtime:key==='liquid'?'native SVG with requestAnimationFrame':'real local ECharts '+w.echarts.version+' / SVG',svgPaths:d.querySelectorAll('.chart-stage path').length,controls:d.querySelectorAll('button,input').length,warnings});w.dispatchEvent(new w.Event('pagehide'));assert(demo.charts.every(c=>c.isDisposed()),'charts disposed '+key);w.close();
+ }
+ fs.writeFileSync(path.join(root,'smoke-results.json'),JSON.stringify({checkedOn:'2026-12-02',method:'Actual delivered HTML and scripts in JSDOM; ECharts is not stubbed. Canvas text measurement approximated for headless SVG only.',results},null,2)+'\n');console.log('7 EasyV chart cases passed: real SVG output, interpolated frames, DOM controls, ECharts actions, timers, reset and disposal.');
+})().catch(e=>{console.error(e);process.exitCode=1});

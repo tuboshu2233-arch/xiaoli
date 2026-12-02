@@ -1,0 +1,12 @@
+{
+  "library": "Apache ECharts",
+  "version": "6.1.0",
+  "file": "../echarts-gallery/vendor/echarts.min.js",
+  "sha256": "b66b25aeb4df84e33199dc21694014d336d222cbd9deb0e5a7c14bd6aa0d0fd0",
+  "license": "Apache-2.0",
+  "licenseFile": "../echarts-gallery/ECHARTS-LICENSE.txt",
+  "noticeFile": "../echarts-gallery/ECHARTS-NOTICE.txt",
+  "upstream": "https://github.com/apache/echarts/tree/6.1.0",
+  "mode": "SVG renderer; local file, no runtime CDN",
+  "nativeSVGCase": "liquid"
+}

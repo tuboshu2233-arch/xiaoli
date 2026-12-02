@@ -1,0 +1,183 @@
+[
+  {
+    "id": "easyv-chart-rotate",
+    "title": "EasyV · 环形旋转轮播",
+    "officialComponent": "旋转轮播饼图",
+    "sourceUrl": "https://easyv.cloud/help/docs/ofkycxarux3hk3fi.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "officialDocumentId": 201519473,
+    "officialUpdatedAt": "2025-09-11T03:19:50.000Z",
+    "verifiedOn": "2026-12-02",
+    "implementationType": "易知微公开图表交互思路参考 · 本地实现；非原专有源码",
+    "officialBehaviors": [
+      "旋转轮播",
+      "当前系列突出弧宽",
+      "中心类目/占比/真实值",
+      "点击扇区旋转至对应位置",
+      "悬停提示"
+    ],
+    "localAdditions": [
+      "重播按钮",
+      "悬停时暂缓轮播",
+      "本地示例数据和蓝青皮肤"
+    ],
+    "summaryFile": "references/rotate.txt",
+    "summarySha256": "1915fc162267622a56d88fb94ef26e4a292b6b47460bd72160a46961ebb65f7a",
+    "runtime": "本地 Apache ECharts 6.1.0 SVG renderer",
+    "originalProductSourceCopied": false
+  },
+  {
+    "id": "easyv-chart-line",
+    "title": "EasyV · 折线轴提示轮播",
+    "officialComponent": "基本折线图",
+    "sourceUrl": "https://easyv.cloud/help/docs/cw1e4r02nlaggsn4.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "officialDocumentId": 201519464,
+    "officialUpdatedAt": "2025-09-11T03:18:50.000Z",
+    "verifiedOn": "2026-12-02",
+    "implementationType": "易知微公开图表交互思路参考 · 本地实现；非原专有源码",
+    "officialBehaviors": [
+      "轴标签提示框横向轮播",
+      "图例点击显隐系列",
+      "首次加载及数据变化动画",
+      "数据点悬停提示"
+    ],
+    "localAdditions": [
+      "下一标签与更新样例按钮",
+      "重播控件",
+      "悬停时暂缓轮播"
+    ],
+    "summaryFile": "references/line.txt",
+    "summarySha256": "5610dc3b660ddc457d415cfdf2b03d6f4c30f7901ac971140b3b7b8975cd2d65",
+    "runtime": "本地 Apache ECharts 6.1.0 SVG renderer",
+    "originalProductSourceCopied": false
+  },
+  {
+    "id": "easyv-chart-reveal",
+    "title": "EasyV · 柱状逐条显示",
+    "officialComponent": "柱状图逐条显示",
+    "sourceUrl": "https://easyv.cloud/help/docs/qoginkhmrss2eng0.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "officialDocumentId": 201519700,
+    "officialUpdatedAt": "2025-10-29T02:07:29.000Z",
+    "verifiedOn": "2026-12-02",
+    "implementationType": "易知微公开图表交互思路参考 · 本地实现；非原专有源码",
+    "officialBehaviors": [
+      "通过轮播回调逐条筛选柱形数据",
+      "柱状图形逐条显示"
+    ],
+    "localAdditions": [
+      "本地定时器替代选项卡回调链",
+      "播放/暂停/单步/全部显示/重播",
+      "点击突出与悬停读值"
+    ],
+    "summaryFile": "references/reveal.txt",
+    "summarySha256": "52e1bf7fb1a75876df77202b9bc307147e8ee762a54bf79ddf0d4b0cc7b850ea",
+    "runtime": "本地 Apache ECharts 6.1.0 SVG renderer",
+    "originalProductSourceCopied": false
+  },
+  {
+    "id": "easyv-chart-rank",
+    "title": "EasyV · 排名条翻页轮播",
+    "officialComponent": "轮播排行条形图",
+    "sourceUrl": "https://easyv.cloud/help/docs/ga6xx10wmu6bmblg.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "officialDocumentId": 201519445,
+    "officialUpdatedAt": "2025-09-11T03:17:04.000Z",
+    "verifiedOn": "2026-12-02",
+    "implementationType": "易知微公开图表交互思路参考 · 本地实现；非原专有源码",
+    "officialBehaviors": [
+      "排序及显示行数",
+      "翻页轮播",
+      "水平切换轮播",
+      "可配置持续和间隔时间"
+    ],
+    "localAdditions": [
+      "本地分页数据",
+      "上一页/下一页/重播控件",
+      "点击排名条读值"
+    ],
+    "summaryFile": "references/rank.txt",
+    "summarySha256": "8d8af3799fe6f25fb28ef4099f1f1ceaed59fbbbe6a58e7ae19e484907b73ad1",
+    "runtime": "本地 Apache ECharts 6.1.0 SVG renderer",
+    "originalProductSourceCopied": false
+  },
+  {
+    "id": "easyv-chart-gauge",
+    "title": "EasyV · 仪表指针动画",
+    "officialComponent": "仪表盘",
+    "sourceUrl": "https://easyv.cloud/help/docs/eni063an61no8ln8.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "officialDocumentId": 201519535,
+    "officialUpdatedAt": "2025-09-11T03:29:38.000Z",
+    "verifiedOn": "2026-12-02",
+    "implementationType": "易知微公开图表交互思路参考 · 本地实现；非原专有源码",
+    "officialBehaviors": [
+      "实时指标值更新",
+      "指针长度/颜色及表盘刻度",
+      "可设置动画时长",
+      "圆环分段区间色"
+    ],
+    "localAdditions": [
+      "0–100负载样例",
+      "低/常规/高负载按钮",
+      "重播/重置控件"
+    ],
+    "summaryFile": "references/gauge.txt",
+    "summarySha256": "efa931403542b41c6925547a3e0d2354bdc2e0a5fbcc9dca5361f582390340e8",
+    "runtime": "本地 Apache ECharts 6.1.0 SVG renderer",
+    "originalProductSourceCopied": false
+  },
+  {
+    "id": "easyv-chart-liquid",
+    "title": "EasyV · 水位波浪与预警",
+    "officialComponent": "基本水位图",
+    "sourceUrl": "https://easyv.cloud/help/docs/pv3xs1z070ad1z2x.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "officialDocumentId": 201519532,
+    "officialUpdatedAt": "2025-09-11T03:29:28.000Z",
+    "verifiedOn": "2026-12-02",
+    "implementationType": "易知微公开图表交互思路参考 · 本地实现；非原专有源码",
+    "officialBehaviors": [
+      "波浪和外框",
+      "百分比或实际值显示",
+      "数值区间决定状态",
+      "水位超限报警场景"
+    ],
+    "localAdditions": [
+      "双层正弦波算法",
+      "720ms液面补间",
+      "80%样例阈值",
+      "补水/排水/波浪暂停/重播控件"
+    ],
+    "summaryFile": "references/liquid.txt",
+    "summarySha256": "392f61bd02403530c0282e7d94bc07b0b5aaa5da3a83f08ba3a14dbc98399b87",
+    "runtime": "原生 SVG / JS",
+    "originalProductSourceCopied": false
+  },
+  {
+    "id": "easyv-chart-scatter",
+    "title": "EasyV · 散点数据过渡",
+    "officialComponent": "散点图",
+    "sourceUrl": "https://easyv.cloud/help/docs/svg6ct1098r4nzi4.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "officialDocumentId": 201519474,
+    "officialUpdatedAt": "2025-09-11T03:20:03.000Z",
+    "verifiedOn": "2026-12-02",
+    "implementationType": "易知微公开图表交互思路参考 · 本地实现；非原专有源码",
+    "officialBehaviors": [
+      "首次加载及数据变化动画",
+      "图例点击显隐系列",
+      "悬停显示X/Y数据"
+    ],
+    "localAdditions": [
+      "样例点位切换按钮",
+      "点击保留当前点突出",
+      "恢复全部与重播控件"
+    ],
+    "summaryFile": "references/scatter.txt",
+    "summarySha256": "9bb8dbb05e8172e3df15f02c9d4ae3e98f974aa6898def1d01140b56a14546ac",
+    "runtime": "本地 Apache ECharts 6.1.0 SVG renderer",
+    "originalProductSourceCopied": false
+  }
+]
