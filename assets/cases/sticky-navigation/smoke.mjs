@@ -10,7 +10,7 @@ for (const mode of ['top', 'bottom']) {
   const errors = [];
   const console = new VirtualConsole();
   console.on('jsdomError', error => errors.push(error.message));
-  const dom = new JSDOM(html.replace('<link rel="stylesheet" href="style.css?v=20261202-sticky-1">', `<style>${css}</style>`), {url: `http://localhost/?position=${mode}`, runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: console});
+  const dom = new JSDOM(html.replace(/<link rel="stylesheet" href="style\.css\?v=[^"]+">/, `<style>${css}</style>`), {url: `http://localhost/?position=${mode}`, runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: console});
   const {window} = dom, document = window.document, viewport = document.getElementById('viewport');
   window.matchMedia = () => ({matches: false});
   window.requestAnimationFrame = fn => {fn(); return 1;};
@@ -18,6 +18,8 @@ for (const mode of ['top', 'bottom']) {
   window.HTMLDialogElement.prototype.close = function () {this.removeAttribute('open');};
   Object.defineProperties(viewport, {scrollHeight: {value: 3100}, clientHeight: {value: 500}});
   Object.defineProperty(document.getElementById('nav-origin'), 'offsetTop', {value: 42});
+  let contentRect = {left: 48, width: 800};
+  document.getElementById('about').getBoundingClientRect = () => contentRect;
   for (const [id, top] of [['home', 0], ['about', 600], ['projects', 1400], ['contact', 2200]]) Object.defineProperty(document.getElementById(id), 'offsetTop', {value: top});
   viewport.scrollTo = options => {viewport.scrollTop = options.top; viewport.dispatchEvent(new window.Event('scroll'));};
   window.eval(js);
@@ -25,6 +27,11 @@ for (const mode of ['top', 'bottom']) {
   assert.equal(shell.dataset.position, mode);
   assert.equal(window.getComputedStyle(shell).position, mode === 'top' ? 'sticky' : 'fixed');
   assert.equal(shell.dataset.floating, String(mode === 'bottom'));
+  if (mode === 'bottom') {
+    assert.equal(shell.style.left, '48px'); assert.equal(shell.style.width, '800px'); assert.equal(shell.style.transform, 'none');
+    contentRect = {left: 30, width: 620}; window.dispatchEvent(new window.Event('resize'));
+    assert.equal(shell.style.left, '30px'); assert.equal(shell.style.width, '620px');
+  }
   viewport.scrollTo({top: 1300});
   assert.equal(shell.dataset.floating, 'true');
   assert.equal(document.getElementById('read-progress').textContent, '50%');

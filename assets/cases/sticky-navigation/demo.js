@@ -12,6 +12,21 @@
   document.getElementById('demo-title').textContent = mode === 'top' ? '吸顶悬浮 · Sticky Header' : '吸底悬浮 · Floating Dock';
   document.getElementById('hint').textContent = mode === 'top' ? '在预览内向下滚动，体验吸顶悬浮' : '在预览内向下滚动，底部导航始终保持可见';
   if (mode === 'bottom') document.getElementById('page').append(shell);
+  // Fixed positioning uses the iframe viewport. Measure the content column to
+  // account for both frame padding and the scrollport's native scrollbar.
+  function alignDock() {
+    if (mode !== 'bottom') return;
+    const {left, width} = document.getElementById('about').getBoundingClientRect();
+    if (width <= 0) return;
+    if (Math.abs(parseFloat(shell.style.left) - left) > .1 || !shell.style.left) shell.style.left = left + 'px';
+    if (Math.abs(parseFloat(shell.style.width) - width) > .1 || !shell.style.width) shell.style.width = width + 'px';
+    if (shell.style.transform !== 'none') shell.style.transform = 'none';
+  }
+  alignDock();
+  const layoutObserver = mode === 'bottom' && typeof ResizeObserver !== 'undefined' ? new ResizeObserver(alignDock) : null;
+  layoutObserver?.observe(viewport);
+  layoutObserver?.observe(document.getElementById('about'));
+  window.addEventListener('pagehide', () => layoutObserver?.disconnect(), {once: true});
   function setMenu(open, returnFocus = false) {
     menu.hidden = !open;
     shell.classList.toggle('menu-open', open);
@@ -42,7 +57,7 @@
     queued = true;
     requestAnimationFrame(() => {queued = false; update();});
   }, {passive: true});
-  window.addEventListener('resize', update);
+  window.addEventListener('resize', () => {alignDock(); update();});
   toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
   document.querySelectorAll('[data-target]').forEach(button => button.addEventListener('click', () => goTo(button.dataset.target)));
   document.getElementById('reset').addEventListener('click', () => goTo('home'));
