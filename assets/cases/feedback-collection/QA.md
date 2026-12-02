@@ -13,3 +13,5 @@
 - Tour：首步出现本地封面，下一步从 Upload File 切换到 Save。
 
 7 项全部通过，未捕获到运行时错误或警告。结果保存在 `smoke-results.json`。测试使用 ResizeObserver、视口和布局尺寸模拟，仅验证 DOM 渲染与状态切换，不代替真实浏览器视觉检查；没有调用浏览器、Playwright 或 CUA。
+
+深蓝主题检查：7 项 smoke 增加真实组件／浮层背景颜色断言，Empty／Menu／Tabs 为 rgb(7, 26, 43)，Popover／Notification／Message 成功阶段／Tour 为 rgb(11, 34, 53)。包括独立静态 Message 根的主题继承。

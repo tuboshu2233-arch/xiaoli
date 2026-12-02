@@ -2,42 +2,49 @@
   {
     "key": "empty",
     "pass": true,
+    "themeSurface": "rgb(7, 26, 43)",
     "errors": [],
     "warnings": []
   },
   {
     "key": "popover",
     "pass": true,
+    "themeSurface": "rgb(11, 34, 53)",
     "errors": [],
     "warnings": []
   },
   {
     "key": "menu",
     "pass": true,
+    "themeSurface": "rgb(7, 26, 43)",
     "errors": [],
     "warnings": []
   },
   {
     "key": "tabs",
     "pass": true,
+    "themeSurface": "rgb(7, 26, 43)",
     "errors": [],
     "warnings": []
   },
   {
     "key": "notification",
     "pass": true,
+    "themeSurface": "rgb(11, 34, 53)",
     "errors": [],
     "warnings": []
   },
   {
     "key": "message",
     "pass": true,
+    "themeSurface": "rgb(11, 34, 53)",
     "errors": [],
     "warnings": []
   },
   {
     "key": "tour",
     "pass": true,
+    "themeSurface": "rgb(11, 34, 53)",
     "errors": [],
     "warnings": []
   }

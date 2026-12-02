@@ -1,0 +1,11 @@
+/* Shared skin from the original chart previews. */
+:root {
+  --preview-bg: radial-gradient(120% 70% at 50% 0%, #082033 0%, #031020 58%, #020b14 100%);
+  --preview-ink: #e2edf4;
+  --preview-muted: #7f98ad;
+  --preview-border: rgba(148, 188, 213, .18);
+  --preview-panel: #071b2b;
+  --preview-blue: #326fff;
+  --preview-cyan: #19d9cf;
+  color-scheme: dark;
+}

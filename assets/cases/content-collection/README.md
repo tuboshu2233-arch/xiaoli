@@ -10,6 +10,7 @@
 - Comment 保留官方一秒模拟提交，数据只在页面内存中，不做真实发送。原远程随机头像改为本地 Ant Design `UserOutlined` 图形。
 - Image 的两张原始 SVG 图下载自官方文档所引用的 Alipay 资源域，保持原字节；图片组预览、缩放、旋转由 Ant Design 原组件提供。
 - 中文标题、说明、重置与外层布局是收藏网站的接入包装。内部原始示例文字保留，ConfigProvider 提供中文组件文案。
+- 2026-12-02：预览包装统一使用收藏站点原有深蓝渐变画布，控件使用 Ant Design 4.24.16 官方 `antd.dark.min.css`，再对字色、边线及卡片/日历/表单表面做深蓝主题覆盖。`../preview-theme.css` 提供共用颜色令牌，CSS 也保留独立打开时的同色回退。仅调整主题，官方上游源码和本地交互组件未改。
 
 构建：`npm ci && npm run build`。React 18.3.1、Ant Design 4.24.16、Moment 2.31.0 均独立锁定并本地打包；加载时不需要 CDN 或 JSON fetch。根网站不需要改现有构建。
 

@@ -32,7 +32,12 @@ for(const key of ['empty','popover','menu','tabs','notification','message','tour
   if(key==='notification'){x.click(x.button('Pause on hover'));await pause(180);assert.ok(d.querySelector('.ant-notification-notice'));assert.match(d.body.textContent,/Notification Title/);assert.ok(d.querySelector('.ant-notification-notice-progress'));}
   if(key==='message'){x.click(x.button('Display sequential messages'));await pause(150);assert.match(d.body.textContent,/Action in progress/);await pause(2800);assert.match(d.body.textContent,/Loading finished/);}
   if(key==='tour'){x.click(x.button('Begin Tour'));await pause(300);assert.ok(d.querySelector('.ant-tour'));assert.match(d.querySelector('.ant-tour-title').textContent,/Upload File/);assert.equal(d.querySelector('.ant-tour img').getAttribute('src'),'./media/tour.png');x.click(d.querySelector('.ant-tour .ant-btn-primary'));await pause(180);assert.match(d.querySelector('.ant-tour-title').textContent,/Save/);}
-  results.push({key,pass:true,errors:x.errors,warnings:x.warnings});
+  const selectors={empty:'.ant-select',popover:'.ant-popover-container',menu:'.ant-menu-root',tabs:'.ant-tabs-tab-active',notification:'.ant-notification-notice',message:'.ant-message-notice-success',tour:'.ant-tour-section'};
+  const surface=d.querySelector(selectors[key]);assert.ok(surface,'themed component surface exists');
+  const background=x.w.getComputedStyle(surface).backgroundColor;
+  const expected=['empty','menu','tabs'].includes(key)?'rgb(7, 26, 43)':'rgb(11, 34, 53)';
+  assert.equal(background,expected,'deep-blue component/popup background');
+  results.push({key,pass:true,themeSurface:background,errors:x.errors,warnings:x.warnings});
  }catch(e){results.push({key,pass:false,error:e.message,errors:x.errors,warnings:x.warnings});}
  x.dom.window.close();
 }
