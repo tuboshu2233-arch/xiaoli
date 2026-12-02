@@ -1,0 +1,1009 @@
+{
+  "auditedOn": "2026-12-02",
+  "scope": "Supplied six public MotionSites section candidate link lists; exact selected originals were read in full. Non-selected candidates are a scope decision, not a full-source quality verdict.",
+  "selected": 9,
+  "candidates": 143,
+  "items": [
+    {
+      "section": "tooltips",
+      "slug": "mamyapro123-evil-falcon-91",
+      "url": "https://motionsites.org/prompts/mamyapro123-evil-falcon-91",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "brian-pob-proud-dodo-60",
+      "url": "https://motionsites.org/prompts/brian-pob-proud-dodo-60",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "saritha-7555-calm-panda-22",
+      "url": "https://motionsites.org/prompts/saritha-7555-calm-panda-22",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "roroland-average-horse-2",
+      "url": "https://motionsites.org/prompts/roroland-average-horse-2",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "csemszepp-ordinary-owl-54",
+      "url": "https://motionsites.org/prompts/csemszepp-ordinary-owl-54",
+      "decision": "included",
+      "reason": "源码动作简洁、可独立复用，已保留完整 MIT 原作。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "vinodjangid07-gentle-penguin-44",
+      "url": "https://motionsites.org/prompts/vinodjangid07-gentle-penguin-44",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "lvloper-modern-ladybug-94",
+      "url": "https://motionsites.org/prompts/lvloper-modern-ladybug-94",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "priyanshugupta28-dry-mole-12",
+      "url": "https://motionsites.org/prompts/priyanshugupta28-dry-mole-12",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "tsiangana-thin-cougar-23",
+      "url": "https://motionsites.org/prompts/tsiangana-thin-cougar-23",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "gouthamnetha02-strong-zebra-90",
+      "url": "https://motionsites.org/prompts/gouthamnetha02-strong-zebra-90",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "souravbandyopadhyay-rare-sloth-65",
+      "url": "https://motionsites.org/prompts/souravbandyopadhyay-rare-sloth-65",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "akshat-patel28-smooth-bat-92",
+      "url": "https://motionsites.org/prompts/akshat-patel28-smooth-bat-92",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "pinparker-hard-zebra-2",
+      "url": "https://motionsites.org/prompts/pinparker-hard-zebra-2",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "uwutastisch-smart-eel-70",
+      "url": "https://motionsites.org/prompts/uwutastisch-smart-eel-70",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "shubh0408-spotty-impala-3",
+      "url": "https://motionsites.org/prompts/shubh0408-spotty-impala-3",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "ratue1256-fluffy-turtle-76",
+      "url": "https://motionsites.org/prompts/ratue1256-fluffy-turtle-76",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "mamyapro123-brown-penguin-49",
+      "url": "https://motionsites.org/prompts/mamyapro123-brown-penguin-49",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "dovatgabriel-dry-turtle-84",
+      "url": "https://motionsites.org/prompts/dovatgabriel-dry-turtle-84",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "mihocsaszilard-nice-dodo-30",
+      "url": "https://motionsites.org/prompts/mihocsaszilard-nice-dodo-30",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "lakshay-art-sour-dragon-56",
+      "url": "https://motionsites.org/prompts/lakshay-art-sour-dragon-56",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "vassod-tidy-dragon-72",
+      "url": "https://motionsites.org/prompts/vassod-tidy-dragon-72",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "quezaquo-bitter-wolverine-27",
+      "url": "https://motionsites.org/prompts/quezaquo-bitter-wolverine-27",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "mrez321-nice-stingray-21",
+      "url": "https://motionsites.org/prompts/mrez321-nice-stingray-21",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "tooltips",
+      "slug": "vnuny-stale-mouse-74",
+      "url": "https://motionsites.org/prompts/vnuny-stale-mouse-74",
+      "decision": "included",
+      "reason": "源码动作简洁、可独立复用，已保留完整 MIT 原作。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "catraco-moody-mole-16",
+      "url": "https://motionsites.org/prompts/catraco-moody-mole-16",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "catraco-strange-impala-53",
+      "url": "https://motionsites.org/prompts/catraco-strange-impala-53",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "naufal-3198-cold-moose-88",
+      "url": "https://motionsites.org/prompts/naufal-3198-cold-moose-88",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "vinodjangid07-sour-rabbit-84",
+      "url": "https://motionsites.org/prompts/vinodjangid07-sour-rabbit-84",
+      "decision": "included",
+      "reason": "源码动作简洁、可独立复用，已保留完整 MIT 原作。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "praashoo7-cuddly-bat-26",
+      "url": "https://motionsites.org/prompts/praashoo7-cuddly-bat-26",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "jaydipprajapati1910-soft-moose-59",
+      "url": "https://motionsites.org/prompts/jaydipprajapati1910-soft-moose-59",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "kennyotsu-monochromia-tender-lizard-64",
+      "url": "https://motionsites.org/prompts/kennyotsu-monochromia-tender-lizard-64",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "della11-brave-bulldog-67",
+      "url": "https://motionsites.org/prompts/della11-brave-bulldog-67",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "smit-prajapati-popular-wasp-54",
+      "url": "https://motionsites.org/prompts/smit-prajapati-popular-wasp-54",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "mrhyddenn-slippery-bear-64",
+      "url": "https://motionsites.org/prompts/mrhyddenn-slippery-bear-64",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "andrew-demchenk0-nasty-frog-73",
+      "url": "https://motionsites.org/prompts/andrew-demchenk0-nasty-frog-73",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "ahmed150up-dull-owl-87",
+      "url": "https://motionsites.org/prompts/ahmed150up-dull-owl-87",
+      "decision": "included",
+      "reason": "源码动作简洁、可独立复用，已保留完整 MIT 原作。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "safir-3014-tame-moth-74",
+      "url": "https://motionsites.org/prompts/safir-3014-tame-moth-74",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "andrew-demchenk0-light-lionfish-40",
+      "url": "https://motionsites.org/prompts/andrew-demchenk0-light-lionfish-40",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "talhabangyal-horrible-squid-21",
+      "url": "https://motionsites.org/prompts/talhabangyal-horrible-squid-21",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "saeedx302-giant-quail-71",
+      "url": "https://motionsites.org/prompts/saeedx302-giant-quail-71",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "tcdesign-dev-slimy-impala-48",
+      "url": "https://motionsites.org/prompts/tcdesign-dev-slimy-impala-48",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "jaydipprajapati1910-hungry-catfish-66",
+      "url": "https://motionsites.org/prompts/jaydipprajapati1910-hungry-catfish-66",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "alaner-xs-white-parrot-57",
+      "url": "https://motionsites.org/prompts/alaner-xs-white-parrot-57",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "aatreyushau-little-dingo-13",
+      "url": "https://motionsites.org/prompts/aatreyushau-little-dingo-13",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "hadjer-1061-tidy-panda-41",
+      "url": "https://motionsites.org/prompts/hadjer-1061-tidy-panda-41",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "kelvyn-8843-big-cheetah-20",
+      "url": "https://motionsites.org/prompts/kelvyn-8843-big-cheetah-20",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "praashoo7-tough-skunk-14",
+      "url": "https://motionsites.org/prompts/praashoo7-tough-skunk-14",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "checkboxes",
+      "slug": "gharsh11032000-young-baboon-42",
+      "url": "https://motionsites.org/prompts/gharsh11032000-young-baboon-42",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "3bdel3ziz-t-kind-sloth-77",
+      "url": "https://motionsites.org/prompts/3bdel3ziz-t-kind-sloth-77",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "li-deheng-stupid-jellyfish-61",
+      "url": "https://motionsites.org/prompts/li-deheng-stupid-jellyfish-61",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "chase2k25-white-lionfish-44",
+      "url": "https://motionsites.org/prompts/chase2k25-white-lionfish-44",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "pankaj-meharchandani-silent-bulldog-29",
+      "url": "https://motionsites.org/prompts/pankaj-meharchandani-silent-bulldog-29",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "duck-5906-quick-octopus-84",
+      "url": "https://motionsites.org/prompts/duck-5906-quick-octopus-84",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "arush221617-fresh-bear-10",
+      "url": "https://motionsites.org/prompts/arush221617-fresh-bear-10",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "satwinder04-pink-bat-77",
+      "url": "https://motionsites.org/prompts/satwinder04-pink-bat-77",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "xbeat-5120-mean-grasshopper-67",
+      "url": "https://motionsites.org/prompts/xbeat-5120-mean-grasshopper-67",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "novaxlo-brown-chipmunk-49",
+      "url": "https://motionsites.org/prompts/novaxlo-brown-chipmunk-49",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "jamik-dev-shaggy-cheetah-22",
+      "url": "https://motionsites.org/prompts/jamik-dev-shaggy-cheetah-22",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "priyanshugupta28-bitter-bulldog-63",
+      "url": "https://motionsites.org/prompts/priyanshugupta28-bitter-bulldog-63",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "mrbishtji-purple-lionfish-7",
+      "url": "https://motionsites.org/prompts/mrbishtji-purple-lionfish-7",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "yaseen549-average-firefox-86",
+      "url": "https://motionsites.org/prompts/yaseen549-average-firefox-86",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "cobp-serious-mule-50",
+      "url": "https://motionsites.org/prompts/cobp-serious-mule-50",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "mijailvillegas-grumpy-horse-85",
+      "url": "https://motionsites.org/prompts/mijailvillegas-grumpy-horse-85",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "selfmadesystem-moody-panda-30",
+      "url": "https://motionsites.org/prompts/selfmadesystem-moody-panda-30",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "galahhad-happy-dodo-17",
+      "url": "https://motionsites.org/prompts/galahhad-happy-dodo-17",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "christardev-fat-donkey-71",
+      "url": "https://motionsites.org/prompts/christardev-fat-donkey-71",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "julian-3504-gentle-ladybug-19",
+      "url": "https://motionsites.org/prompts/julian-3504-gentle-ladybug-19",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "cksunandh-giant-octopus-2",
+      "url": "https://motionsites.org/prompts/cksunandh-giant-octopus-2",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "arafatrahat94-massive-dolphin-84",
+      "url": "https://motionsites.org/prompts/arafatrahat94-massive-dolphin-84",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "alaner-xs-chatty-snake-44",
+      "url": "https://motionsites.org/prompts/alaner-xs-chatty-snake-44",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "pharmacist-sabot-rude-cobra-30",
+      "url": "https://motionsites.org/prompts/pharmacist-sabot-rude-cobra-30",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "inputs",
+      "slug": "vnuny-moody-swan-60",
+      "url": "https://motionsites.org/prompts/vnuny-moody-swan-60",
+      "decision": "included",
+      "reason": "源码动作简洁、可独立复用，已保留完整 MIT 原作。"
+    },
+    {
+      "section": "notifications",
+      "slug": "tursynbek-gentle-kangaroo-69",
+      "url": "https://motionsites.org/prompts/tursynbek-gentle-kangaroo-69",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "m4nt-tiny-mayfly-20",
+      "url": "https://motionsites.org/prompts/m4nt-tiny-mayfly-20",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "mazonthemoon-curvy-mole-83",
+      "url": "https://motionsites.org/prompts/mazonthemoon-curvy-mole-83",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "yaya12085-smooth-seahorse-63",
+      "url": "https://motionsites.org/prompts/yaya12085-smooth-seahorse-63",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "activeicedigital-fuzzy-fly-47",
+      "url": "https://motionsites.org/prompts/activeicedigital-fuzzy-fly-47",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "newbiners-warm-deer-90",
+      "url": "https://motionsites.org/prompts/newbiners-warm-deer-90",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "ahmed150up-terrible-shrimp-45",
+      "url": "https://motionsites.org/prompts/ahmed150up-terrible-shrimp-45",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "stealthworm-weak-rattlesnake-4",
+      "url": "https://motionsites.org/prompts/stealthworm-weak-rattlesnake-4",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "mijailvillegas-swift-fireant-79",
+      "url": "https://motionsites.org/prompts/mijailvillegas-swift-fireant-79",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "andrew-demchenk0-quiet-liger-31",
+      "url": "https://motionsites.org/prompts/andrew-demchenk0-quiet-liger-31",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "yaroslavas2001-stupid-shrimp-89",
+      "url": "https://motionsites.org/prompts/yaroslavas2001-stupid-shrimp-89",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "alexruix-gentle-octopus-87",
+      "url": "https://motionsites.org/prompts/alexruix-gentle-octopus-87",
+      "decision": "included",
+      "reason": "源码动作简洁、可独立复用，已保留完整 MIT 原作。"
+    },
+    {
+      "section": "notifications",
+      "slug": "fujitawa-slimy-vampirebat-16",
+      "url": "https://motionsites.org/prompts/fujitawa-slimy-vampirebat-16",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "gianluks90-funny-impala-78",
+      "url": "https://motionsites.org/prompts/gianluks90-funny-impala-78",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "jkhuger-tasty-ape-73",
+      "url": "https://motionsites.org/prompts/jkhuger-tasty-ape-73",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "sameer2244-white-eagle-79",
+      "url": "https://motionsites.org/prompts/sameer2244-white-eagle-79",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "guilhermeyohan-white-cat-52",
+      "url": "https://motionsites.org/prompts/guilhermeyohan-white-cat-52",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "devsleonardo-red-goat-27",
+      "url": "https://motionsites.org/prompts/devsleonardo-red-goat-27",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "john-cfo-quiet-puma-22",
+      "url": "https://motionsites.org/prompts/john-cfo-quiet-puma-22",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "jyefu013-unlucky-bird-53",
+      "url": "https://motionsites.org/prompts/jyefu013-unlucky-bird-53",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "wittyhydra-nervous-zebra-0",
+      "url": "https://motionsites.org/prompts/wittyhydra-nervous-zebra-0",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "praashoo7-ugly-walrus-48",
+      "url": "https://motionsites.org/prompts/praashoo7-ugly-walrus-48",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "notifications",
+      "slug": "santaval-massive-dingo-46",
+      "url": "https://motionsites.org/prompts/santaval-massive-dingo-46",
+      "decision": "excluded",
+      "reason": "只保留一种通知进入动作；其余为静态、持续弹跳/脉冲、粒子或重复风格。"
+    },
+    {
+      "section": "switches",
+      "slug": "prikshit-1236-soft-puma-51",
+      "url": "https://motionsites.org/prompts/prikshit-1236-soft-puma-51",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "ashif-6672-silent-pug-58",
+      "url": "https://motionsites.org/prompts/ashif-6672-silent-pug-58",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "radwakhalil22-afraid-donkey-40",
+      "url": "https://motionsites.org/prompts/radwakhalil22-afraid-donkey-40",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "sreenath-9297-lucky-panther-31",
+      "url": "https://motionsites.org/prompts/sreenath-9297-lucky-panther-31",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "wrongcodeu-brave-mule-53",
+      "url": "https://motionsites.org/prompts/wrongcodeu-brave-mule-53",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "sabin-koju-spicy-robin-42",
+      "url": "https://motionsites.org/prompts/sabin-koju-spicy-robin-42",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "emil190313-dull-robin-39",
+      "url": "https://motionsites.org/prompts/emil190313-dull-robin-39",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "snydetreves-giant-ladybug-95",
+      "url": "https://motionsites.org/prompts/snydetreves-giant-ladybug-95",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "barisdogansutcu-fresh-gecko-10",
+      "url": "https://motionsites.org/prompts/barisdogansutcu-fresh-gecko-10",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "ibrahimif-clever-cheetah-96",
+      "url": "https://motionsites.org/prompts/ibrahimif-clever-cheetah-96",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "sayborduu-odd-mule-90",
+      "url": "https://motionsites.org/prompts/sayborduu-odd-mule-90",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "r1sh4bh81-hungry-panda-36",
+      "url": "https://motionsites.org/prompts/r1sh4bh81-hungry-panda-36",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "javierrocadev-splendid-insect-57",
+      "url": "https://motionsites.org/prompts/javierrocadev-splendid-insect-57",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "aasisodiya-sour-horse-29",
+      "url": "https://motionsites.org/prompts/aasisodiya-sour-horse-29",
+      "decision": "included",
+      "reason": "源码动作简洁、可独立复用，已保留完整 MIT 原作。"
+    },
+    {
+      "section": "switches",
+      "slug": "vikramsinghnegi-sharp-cheetah-12",
+      "url": "https://motionsites.org/prompts/vikramsinghnegi-sharp-cheetah-12",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "galahhad-happy-warthog-87",
+      "url": "https://motionsites.org/prompts/galahhad-happy-warthog-87",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "hadjer-1061-hard-newt-32",
+      "url": "https://motionsites.org/prompts/hadjer-1061-hard-newt-32",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "ratinax-lucky-puma-4",
+      "url": "https://motionsites.org/prompts/ratinax-lucky-puma-4",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "r7chardgh-dry-rabbit-69",
+      "url": "https://motionsites.org/prompts/r7chardgh-dry-rabbit-69",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "yaya12085-lovely-firefox-94",
+      "url": "https://motionsites.org/prompts/yaya12085-lovely-firefox-94",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "ksaplay-yellow-bulldog-92",
+      "url": "https://motionsites.org/prompts/ksaplay-yellow-bulldog-92",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "prashantj510-tricky-fox-33",
+      "url": "https://motionsites.org/prompts/prashantj510-tricky-fox-33",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "adir-sl-warm-falcon-58",
+      "url": "https://motionsites.org/prompts/adir-sl-warm-falcon-58",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "switches",
+      "slug": "vinodjangid07-rare-duck-10",
+      "url": "https://motionsites.org/prompts/vinodjangid07-rare-duck-10",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "halftone-design-trends-swipe-carousel",
+      "url": "https://motionsites.org/prompts/halftone-design-trends-swipe-carousel",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "colourway-swap-hoodie-shorts-drop-card",
+      "url": "https://motionsites.org/prompts/colourway-swap-hoodie-shorts-drop-card",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "engraved-certificate",
+      "url": "https://motionsites.org/prompts/engraved-certificate",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "spark-badge",
+      "url": "https://motionsites.org/prompts/spark-badge",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "mirbasit01-hard-cheetah-46",
+      "url": "https://motionsites.org/prompts/mirbasit01-hard-cheetah-46",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "alisattorov06-pretty-fireant-78",
+      "url": "https://motionsites.org/prompts/alisattorov06-pretty-fireant-78",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "mamyapro123-curvy-snake-6",
+      "url": "https://motionsites.org/prompts/mamyapro123-curvy-snake-6",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "rmdhnkhsn-strong-quail-100",
+      "url": "https://motionsites.org/prompts/rmdhnkhsn-strong-quail-100",
+      "decision": "included",
+      "reason": "源码动作简洁、可独立复用，已保留完整 MIT 原作。"
+    },
+    {
+      "section": "cards",
+      "slug": "chase2k25-nice-quail-87",
+      "url": "https://motionsites.org/prompts/chase2k25-nice-quail-87",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "elsombrero2-orange-newt-83",
+      "url": "https://motionsites.org/prompts/elsombrero2-orange-newt-83",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "itskrish01-nasty-otter-93",
+      "url": "https://motionsites.org/prompts/itskrish01-nasty-otter-93",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "dhananjoy43-pretty-earwig-32",
+      "url": "https://motionsites.org/prompts/dhananjoy43-pretty-earwig-32",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "7754-rare-dingo-87",
+      "url": "https://motionsites.org/prompts/7754-rare-dingo-87",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "javierbarroso-pink-bear-65",
+      "url": "https://motionsites.org/prompts/javierbarroso-pink-bear-65",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "juanes200122-yellow-dog-17",
+      "url": "https://motionsites.org/prompts/juanes200122-yellow-dog-17",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "nk2552003-moody-deer-74",
+      "url": "https://motionsites.org/prompts/nk2552003-moody-deer-74",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "yaya12085-jolly-bulldog-80",
+      "url": "https://motionsites.org/prompts/yaya12085-jolly-bulldog-80",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "angek-dev-hard-ladybug-72",
+      "url": "https://motionsites.org/prompts/angek-dev-hard-ladybug-72",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "david-mohseni-witty-kangaroo-75",
+      "url": "https://motionsites.org/prompts/david-mohseni-witty-kangaroo-75",
+      "decision": "included",
+      "reason": "源码动作简洁、可独立复用，已保留完整 MIT 原作。"
+    },
+    {
+      "section": "cards",
+      "slug": "bocikond-serious-robin-34",
+      "url": "https://motionsites.org/prompts/bocikond-serious-robin-34",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "dylanharriscameron-stupid-mole-90",
+      "url": "https://motionsites.org/prompts/dylanharriscameron-stupid-mole-90",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "cornerstone-04-moody-treefrog-55",
+      "url": "https://motionsites.org/prompts/cornerstone-04-moody-treefrog-55",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "admin12121-ugly-sheep-18",
+      "url": "https://motionsites.org/prompts/admin12121-ugly-sheep-18",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    },
+    {
+      "section": "cards",
+      "slug": "codem7710-horrible-ape-80",
+      "url": "https://motionsites.org/prompts/codem7710-horrible-ape-80",
+      "decision": "not-selected",
+      "reason": "本批仅挑选与已选动作不同的简单组件；其余候选未进入实现，不以同一动作的多皮肤扩充数量。"
+    }
+  ]
+}

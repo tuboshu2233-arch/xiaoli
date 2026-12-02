@@ -1,0 +1,165 @@
+{
+  "testedOn": "2026-12-02",
+  "environment": "JSDOM; real React/Motion bundle; mocked dimensions and IntersectionObserver. CSS visual states require human browser review.",
+  "results": [
+    {
+      "key": "avatars",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "hover-icons",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "flip-card",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "comment",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "fluid-tabs",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "shift-tabs",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "toggle",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "follow",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "status",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "swipe",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "ripple",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "slide-arrow",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "press",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "disclose",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "images-reveal",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "spinner",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "counter",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "timeline",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "shopping",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "calendar",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "speed-dial",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "progress",
+      "pass": true,
+      "domInteraction": true,
+      "reset": true,
+      "errors": []
+    }
+  ],
+  "sourceHashesVerified": 74,
+  "localImageRuntime": true,
+  "allowedCategories": true,
+  "passed": 22,
+  "total": 22
+}

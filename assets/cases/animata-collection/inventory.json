@@ -1,0 +1,2458 @@
+{
+  "auditedOn": "2026-12-02",
+  "upstreamCommit": "0634d50a6ed464f7e4e41c2dc48e68858e5b115e",
+  "scope": "All component documents under the 21 official taxonomy directories; includes unpublished docs so exclusions remain reviewable.",
+  "components": [
+    {
+      "slug": "button/ai-button",
+      "title": "AI Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/ai-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/ai-button",
+      "decision": "excluded",
+      "reason": "光泽/闪光装饰或与已收录按钮的填充/位移/按压动作重复，避免一效多皮肤。"
+    },
+    {
+      "slug": "button/algolia-blue-button",
+      "title": "Algolia Blue Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/algolia-blue-button.css",
+        "animata/button/algolia-blue-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/algolia-blue-button",
+      "decision": "excluded",
+      "reason": "光泽/闪光装饰或与已收录按钮的填充/位移/按压动作重复，避免一效多皮肤。"
+    },
+    {
+      "slug": "button/algolia-white-button",
+      "title": "Algolia White Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/algolia-white-button.css",
+        "animata/button/algolia-white-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/algolia-white-button",
+      "decision": "excluded",
+      "reason": "光泽/闪光装饰或与已收录按钮的填充/位移/按压动作重复，避免一效多皮肤。"
+    },
+    {
+      "slug": "button/animated-follow-button",
+      "title": "Animated Follow Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/animated-follow-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/animated-follow-button",
+      "decision": "included",
+      "catalogId": "animata-follow",
+      "category": "点击切换",
+      "reason": "已发布；动作简洁且与已收录案例不同。点击 · 关注 / 已关注。"
+    },
+    {
+      "slug": "button/duolingo",
+      "title": "Duolingo",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/duolingo.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/duolingo",
+      "decision": "included",
+      "catalogId": "animata-press",
+      "category": "交互",
+      "reason": "已发布；动作简洁且与已收录案例不同。按住 · 边框深度压平。"
+    },
+    {
+      "slug": "button/external-link-button",
+      "title": "External Link Button",
+      "published": false,
+      "sourcePaths": [
+        "animata/button/external-link-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/external-link-button",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "button/get-started-button",
+      "title": "Get started button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/get-started-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/get-started-button",
+      "decision": "excluded",
+      "reason": "光泽/闪光装饰或与已收录按钮的填充/位移/按压动作重复，避免一效多皮肤。"
+    },
+    {
+      "slug": "button/hover-interaction",
+      "title": "Hover Interaction",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/hover-interaction.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/hover-interaction",
+      "decision": "included",
+      "catalogId": "animata-hover-icons",
+      "category": "悬停",
+      "reason": "已发布；动作简洁且与已收录案例不同。悬停文字 · 图标旋转弹入。"
+    },
+    {
+      "slug": "button/icon-ripple",
+      "title": "Icon Ripple",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/icon-ripple.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/icon-ripple",
+      "decision": "excluded",
+      "reason": "光泽/闪光装饰或与已收录按钮的填充/位移/按压动作重复，避免一效多皮肤。"
+    },
+    {
+      "slug": "button/ripple-button",
+      "title": "Ripple Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/ripple-button.css",
+        "animata/button/ripple-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/ripple-button",
+      "decision": "included",
+      "catalogId": "animata-ripple",
+      "category": "悬停",
+      "reason": "已发布；动作简洁且与已收录案例不同。移动指针 · 波纹跟随。"
+    },
+    {
+      "slug": "button/shining-button",
+      "title": "Shining Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/shining-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/shining-button",
+      "decision": "excluded",
+      "reason": "光泽/闪光装饰或与已收录按钮的填充/位移/按压动作重复，避免一效多皮肤。"
+    },
+    {
+      "slug": "button/slide-arrow-button",
+      "title": "Slide Arrow Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/slide-arrow-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/slide-arrow-button",
+      "decision": "included",
+      "catalogId": "animata-slide-arrow",
+      "category": "悬停",
+      "reason": "已发布；动作简洁且与已收录案例不同。悬停或聚焦 · 箭头区域扩展。"
+    },
+    {
+      "slug": "button/status-button",
+      "title": "Status Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/status-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/status-button",
+      "decision": "included",
+      "catalogId": "animata-status",
+      "category": "状态反馈",
+      "reason": "已发布；动作简洁且与已收录案例不同。点击 · 加载 / 成功 / 复位。"
+    },
+    {
+      "slug": "button/work-button",
+      "title": "Work Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/button/work-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/button/work-button",
+      "decision": "excluded",
+      "reason": "光泽/闪光装饰或与已收录按钮的填充/位移/按压动作重复，避免一效多皮肤。"
+    },
+    {
+      "slug": "inputs/swipe-button",
+      "title": "Swipe Button",
+      "published": true,
+      "sourcePaths": [
+        "animata/inputs/swipe-button.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/inputs/swipe-button",
+      "decision": "included",
+      "catalogId": "animata-swipe",
+      "category": "悬停",
+      "reason": "已发布；动作简洁且与已收录案例不同。悬停或聚焦 · 文字上滑。"
+    },
+    {
+      "slug": "inputs/toggle-switch",
+      "title": "Toggle Switch",
+      "published": true,
+      "sourcePaths": [
+        "animata/inputs/toggle-switch.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/inputs/toggle-switch",
+      "decision": "included",
+      "catalogId": "animata-toggle",
+      "category": "点击切换",
+      "reason": "已发布；动作简洁且与已收录案例不同。点击开关 · 滑块位移。"
+    },
+    {
+      "slug": "card/blur-stack-card",
+      "title": "Blur Stack Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/card/blur-stack-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/blur-stack-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "card/card-comment",
+      "title": "Card Comment",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/card-comment.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/card-comment",
+      "decision": "included",
+      "catalogId": "animata-comment",
+      "category": "评论",
+      "reason": "已发布；动作简洁且与已收录案例不同。悬停 · 评论上移 / 回复进入。"
+    },
+    {
+      "slug": "card/card-spread",
+      "title": "Card Spread",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/card-spread.css",
+        "animata/card/card-spread.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/card-spread",
+      "decision": "excluded",
+      "reason": "发光/斜切/大幅散开等装饰动作，或内容业务较重；本批选双面翻转与评论回复两个明确动作。"
+    },
+    {
+      "slug": "card/card-stack",
+      "title": "Card Stack",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/card-stack.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/card-stack",
+      "decision": "excluded",
+      "reason": "发光/斜切/大幅散开等装饰动作，或内容业务较重；本批选双面翻转与评论回复两个明确动作。"
+    },
+    {
+      "slug": "card/case-study-card",
+      "title": "Case Study Card",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/case-study-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/case-study-card",
+      "decision": "excluded",
+      "reason": "发光/斜切/大幅散开等装饰动作，或内容业务较重；本批选双面翻转与评论回复两个明确动作。"
+    },
+    {
+      "slug": "card/collab-card",
+      "title": "Collab Card",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/collab-card.css",
+        "animata/card/collab-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/collab-card",
+      "decision": "excluded",
+      "reason": "发光/斜切/大幅散开等装饰动作，或内容业务较重；本批选双面翻转与评论回复两个明确动作。"
+    },
+    {
+      "slug": "card/comment-reply-card",
+      "title": "Comment Reply Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/card/comment-reply-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/comment-reply-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "card/email-feature-card",
+      "title": "Email Feature Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/card/email-feature-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/email-feature-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "card/flip-card",
+      "title": "Flip Card",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/flip-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/flip-card",
+      "decision": "included",
+      "catalogId": "animata-flip-card",
+      "category": "卡片",
+      "reason": "已发布；动作简洁且与已收录案例不同。悬停或点击 · Y 轴翻面。"
+    },
+    {
+      "slug": "card/github-card-shiny",
+      "title": "GitHub Card - Shiny",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/github-card-shiny.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/github-card-shiny",
+      "decision": "excluded",
+      "reason": "发光/斜切/大幅散开等装饰动作，或内容业务较重；本批选双面翻转与评论回复两个明确动作。"
+    },
+    {
+      "slug": "card/github-card-skew",
+      "title": "GitHub Card - Skew",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/github-card-skew.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/github-card-skew",
+      "decision": "excluded",
+      "reason": "发光/斜切/大幅散开等装饰动作，或内容业务较重；本批选双面翻转与评论回复两个明确动作。"
+    },
+    {
+      "slug": "card/glowing-card",
+      "title": "Glowing Card",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/glowing-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/glowing-card",
+      "decision": "excluded",
+      "reason": "发光/斜切/大幅散开等装饰动作，或内容业务较重；本批选双面翻转与评论回复两个明确动作。"
+    },
+    {
+      "slug": "card/integration-pills",
+      "title": "Integration pills",
+      "published": false,
+      "sourcePaths": [
+        "animata/card/integration-pills.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/integration-pills",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "card/led-board",
+      "title": "Led Board",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/led-board.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/led-board",
+      "decision": "excluded",
+      "reason": "发光/斜切/大幅散开等装饰动作，或内容业务较重；本批选双面翻转与评论回复两个明确动作。"
+    },
+    {
+      "slug": "card/notice-card",
+      "title": "Notice Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/card/notice-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/notice-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "card/notification-card",
+      "title": "Notification Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/card/notification-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/notification-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "card/staggered-card",
+      "title": "Staggered Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/card/staggered-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/staggered-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "card/swap-text-card",
+      "title": "Swap Text Card",
+      "published": true,
+      "sourcePaths": [
+        "animata/card/swap-text-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/swap-text-card",
+      "decision": "excluded",
+      "reason": "发光/斜切/大幅散开等装饰动作，或内容业务较重；本批选双面翻转与评论回复两个明确动作。"
+    },
+    {
+      "slug": "card/webhooks-card",
+      "title": "Web Hooks",
+      "published": false,
+      "sourcePaths": [
+        "animata/card/WebHooks-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/card/webhooks-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "widget/alarm-clock",
+      "title": "Alarm Clock",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/alarm-clock.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/alarm-clock",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/battery-level",
+      "title": "Battery Level",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/battery-level.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/battery-level",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/battery",
+      "title": "Battery",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/battery.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/battery",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/calendar-event",
+      "title": "Calendar event",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/calendar-event.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/calendar-event",
+      "decision": "included",
+      "catalogId": "animata-calendar",
+      "category": "日历",
+      "reason": "已发布；动作简洁且与已收录案例不同。切换日期 · 事件错峰进入。"
+    },
+    {
+      "slug": "widget/calendar-widget",
+      "title": "Calendar Widget",
+      "published": false,
+      "sourcePaths": [
+        "animata/widget/calendar-widget.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/calendar-widget",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "widget/calorie-counter",
+      "title": "Calorie Counter",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/calorie-counter.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/calorie-counter",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/clock-with-photo",
+      "title": "Clock With Photo",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/clock-with-photo.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/clock-with-photo",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/cycling",
+      "title": "Cycling",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/cycling.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/cycling",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/delivery-card",
+      "title": "Delivery Card",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/delivery-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/delivery-card",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/direction-card",
+      "title": "Direction Card",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/direction-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/direction-card",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/expense-tracker",
+      "title": "Expense Tracker",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/expense-tracker.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/expense-tracker",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/flight-widget",
+      "title": "Flight widget",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/flight-widget.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/flight-widget",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/fund-widget",
+      "title": "Fund Widget",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/fund-widget.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/fund-widget",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/live-score",
+      "title": "Live score",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/live-score.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/live-score",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/mobile-detail",
+      "title": "Mobile Detail",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/mobile-detail.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/mobile-detail",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/music-stack-interaction",
+      "title": "Music Stack Interaction",
+      "published": false,
+      "sourcePaths": [
+        "animata/widget/music-stack-interaction.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/music-stack-interaction",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "widget/music-widget",
+      "title": "Music Widget",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/music-widget.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/music-widget",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/notes",
+      "title": "Notes",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/notes.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/notes",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/profile",
+      "title": "Profile",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/profile.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/profile",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/reminder-widget",
+      "title": "Reminder Widget",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/reminder-widget.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/reminder-widget",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/reminder",
+      "title": "Reminder",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/reminder.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/reminder",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/score-board",
+      "title": "Score Board",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/score-board.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/score-board",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/security-alert",
+      "title": "Security Alert",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/security-alert.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/security-alert",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/shopping-list",
+      "title": "Shopping List",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/shopping-list.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/shopping-list",
+      "decision": "included",
+      "catalogId": "animata-shopping",
+      "category": "列表",
+      "reason": "已发布；动作简洁且与已收录案例不同。点击条目 · 勾选 / 划线。"
+    },
+    {
+      "slug": "widget/sleep-tracker",
+      "title": "Sleep Tracker",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/sleep-tracker.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/sleep-tracker",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/storage-status",
+      "title": "Storage Status",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/storage-status.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/storage-status",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/storage-widget",
+      "title": "Storage Widget",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/storage-widget.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/storage-widget",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/study-timer",
+      "title": "Study Timer",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/study-timer.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/study-timer",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/team-clock",
+      "title": "Team Clock",
+      "published": false,
+      "sourcePaths": [
+        "animata/widget/team-clock.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/team-clock",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "widget/video-chat",
+      "title": "Video Chat",
+      "published": false,
+      "sourcePaths": [
+        "animata/widget/video-chat.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/video-chat",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "widget/vpn-widget",
+      "title": "VPN Connection",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/vpn-widget.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/vpn-widget",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/water-tracker",
+      "title": "Water Tracker",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/water-tracker.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/water-tracker",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/weather-card",
+      "title": "Weather Card",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/weather-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/weather-card",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "widget/weekly-progress",
+      "title": "Weekly progress",
+      "published": true,
+      "sourcePaths": [
+        "animata/widget/weekly-progress.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/widget/weekly-progress",
+      "decision": "excluded",
+      "reason": "静态信息小部件或复杂业务场景；本批保留含真实勾选和序列入场的清单、日历两个可复用动作。"
+    },
+    {
+      "slug": "graphs/bar-chart",
+      "title": "Bar Chart",
+      "published": true,
+      "sourcePaths": [
+        "animata/graphs/bar-chart.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/graphs/bar-chart",
+      "decision": "excluded",
+      "reason": "图表类已有专门收藏；仅收录条段级联进度作为状态反馈。"
+    },
+    {
+      "slug": "graphs/commit-graph",
+      "title": "Commit Graph",
+      "published": false,
+      "sourcePaths": [
+        "animata/graphs/commit-graph.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/graphs/commit-graph",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "graphs/donut-chart",
+      "title": "Donut Chart",
+      "published": true,
+      "sourcePaths": [
+        "animata/graphs/donut-chart.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/graphs/donut-chart",
+      "decision": "excluded",
+      "reason": "图表类已有专门收藏；仅收录条段级联进度作为状态反馈。"
+    },
+    {
+      "slug": "graphs/gauge-chart",
+      "title": "Gauge Chart",
+      "published": true,
+      "sourcePaths": [
+        "animata/graphs/gauge-chart.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/graphs/gauge-chart",
+      "decision": "excluded",
+      "reason": "图表类已有专门收藏；仅收录条段级联进度作为状态反馈。"
+    },
+    {
+      "slug": "graphs/progress",
+      "title": "Progress",
+      "published": true,
+      "sourcePaths": [
+        "animata/graphs/progress.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/graphs/progress",
+      "decision": "included",
+      "catalogId": "animata-progress",
+      "category": "状态反馈",
+      "reason": "已发布；动作简洁且与已收录案例不同。点击推进 · 条段逐格点亮。"
+    },
+    {
+      "slug": "graphs/ring-chart",
+      "title": "Ring Chart",
+      "published": true,
+      "sourcePaths": [
+        "animata/graphs/ring-chart.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/graphs/ring-chart",
+      "decision": "excluded",
+      "reason": "图表类已有专门收藏；仅收录条段级联进度作为状态反馈。"
+    },
+    {
+      "slug": "list/animatedtimeline",
+      "title": "Animated Timeline",
+      "published": true,
+      "sourcePaths": [
+        "animata/list/animatedtimeline.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/list/animatedtimeline",
+      "decision": "included",
+      "catalogId": "animata-timeline",
+      "category": "列表",
+      "reason": "已发布；动作简洁且与已收录案例不同。悬停或聚焦 · 连接线级联。"
+    },
+    {
+      "slug": "list/avatar-list",
+      "title": "Avatar List",
+      "published": true,
+      "sourcePaths": [
+        "animata/list/avatar-list.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/list/avatar-list",
+      "decision": "included",
+      "catalogId": "animata-avatars",
+      "category": "头像",
+      "reason": "已发布；动作简洁且与已收录案例不同。悬停头像 · 浮层上移。"
+    },
+    {
+      "slug": "list/flipping-cards",
+      "title": "Flipping cards",
+      "published": true,
+      "sourcePaths": [
+        "animata/list/flipping-cards.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/list/flipping-cards",
+      "decision": "excluded",
+      "reason": "3D 轨道、翻牌、图片弹出较强，或完整业务演示含未接动作；本批保留头像与时间线。"
+    },
+    {
+      "slug": "list/menu-animation",
+      "title": "Menu list",
+      "published": true,
+      "sourcePaths": [
+        "animata/list/menu-animation.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/list/menu-animation",
+      "decision": "excluded",
+      "reason": "3D 轨道、翻牌、图片弹出较强，或完整业务演示含未接动作；本批保留头像与时间线。"
+    },
+    {
+      "slug": "list/orbiting-items-3-d",
+      "title": "Orbiting Items 3D",
+      "published": true,
+      "sourcePaths": [
+        "animata/list/orbiting-items-3-d.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/list/orbiting-items-3-d",
+      "decision": "excluded",
+      "reason": "3D 轨道、翻牌、图片弹出较强，或完整业务演示含未接动作；本批保留头像与时间线。"
+    },
+    {
+      "slug": "list/orbiting-items",
+      "title": "Orbiting Items",
+      "published": true,
+      "sourcePaths": [
+        "animata/list/orbiting-items.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/list/orbiting-items",
+      "decision": "excluded",
+      "reason": "3D 轨道、翻牌、图片弹出较强，或完整业务演示含未接动作；本批保留头像与时间线。"
+    },
+    {
+      "slug": "list/reveal-image",
+      "title": "Reveal images",
+      "published": true,
+      "sourcePaths": [
+        "animata/list/reveal-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/list/reveal-image",
+      "decision": "excluded",
+      "reason": "3D 轨道、翻牌、图片弹出较强，或完整业务演示含未接动作；本批保留头像与时间线。"
+    },
+    {
+      "slug": "list/transaction-list",
+      "title": "Transaction List",
+      "published": true,
+      "sourcePaths": [
+        "animata/list/transaction-list.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/list/transaction-list",
+      "decision": "excluded",
+      "reason": "3D 轨道、翻牌、图片弹出较强，或完整业务演示含未接动作；本批保留头像与时间线。"
+    },
+    {
+      "slug": "list/transition-list",
+      "title": "Transition List",
+      "published": false,
+      "sourcePaths": [
+        "animata/list/transition-list.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/list/transition-list",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "navigation/animated-dock",
+      "title": "Animated Dock",
+      "published": false,
+      "sourcePaths": [
+        "animata/navigation/animated-dock.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/navigation/animated-dock",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "navigation/flower-menu",
+      "title": "Flower Menu",
+      "published": true,
+      "sourcePaths": [
+        "animata/navigation/flower-menu.css",
+        "animata/navigation/flower-menu.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/navigation/flower-menu",
+      "decision": "excluded",
+      "reason": "与标签切换或快捷操作相近，或 gooey/花瓣/放大动作较强；本批保留 Fluid、Shift、Speed Dial 三种动作。"
+    },
+    {
+      "slug": "navigation/fluid-tabs",
+      "title": "Fluid Tabs",
+      "published": true,
+      "sourcePaths": [
+        "animata/navigation/shared.ts",
+        "animata/navigation/fluid-tabs.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/navigation/fluid-tabs",
+      "decision": "included",
+      "catalogId": "animata-fluid-tabs",
+      "category": "导航",
+      "reason": "已发布；动作简洁且与已收录案例不同。点击或键盘 · 弹簧滑块。"
+    },
+    {
+      "slug": "navigation/gooey-tabs",
+      "title": "Gooey Tabs",
+      "published": true,
+      "sourcePaths": [
+        "animata/navigation/shared.ts",
+        "animata/navigation/gooey-tabs.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/navigation/gooey-tabs",
+      "decision": "excluded",
+      "reason": "与标签切换或快捷操作相近，或 gooey/花瓣/放大动作较强；本批保留 Fluid、Shift、Speed Dial 三种动作。"
+    },
+    {
+      "slug": "navigation/nav-tabs",
+      "title": "Nav Tabs",
+      "published": false,
+      "sourcePaths": [
+        "animata/navigation/nav-tabs.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/navigation/nav-tabs",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "navigation/shift-tabs",
+      "title": "Shift Tabs",
+      "published": true,
+      "sourcePaths": [
+        "animata/navigation/shared.ts",
+        "animata/navigation/shift-tabs.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/navigation/shift-tabs",
+      "decision": "included",
+      "catalogId": "animata-shift-tabs",
+      "category": "导航",
+      "reason": "已发布；动作简洁且与已收录案例不同。悬停倾斜 · 点击选择。"
+    },
+    {
+      "slug": "navigation/sibling-focus-nav",
+      "title": "Sibling Focus Nav",
+      "published": true,
+      "sourcePaths": [
+        "animata/navigation/sibling-focus-nav.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/navigation/sibling-focus-nav",
+      "decision": "excluded",
+      "reason": "与标签切换或快捷操作相近，或 gooey/花瓣/放大动作较强；本批保留 Fluid、Shift、Speed Dial 三种动作。"
+    },
+    {
+      "slug": "navigation/speed-dial",
+      "title": "Speed Dial",
+      "published": true,
+      "sourcePaths": [
+        "animata/navigation/speed-dial.css",
+        "animata/navigation/speed-dial.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/navigation/speed-dial",
+      "decision": "included",
+      "catalogId": "animata-speed-dial",
+      "category": "导航",
+      "reason": "已发布；动作简洁且与已收录案例不同。点击展开 · 键盘选择 / 退出。"
+    },
+    {
+      "slug": "overlay/modal",
+      "title": "Modal",
+      "published": true,
+      "sourcePaths": [
+        "animata/overlay/modal.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/overlay/modal",
+      "decision": "excluded",
+      "reason": "官方 Modal 是对话框，不属于当前给定目录的抽屉，避免错分。"
+    },
+    {
+      "slug": "loading/code",
+      "title": "Code",
+      "published": true,
+      "sourcePaths": [
+        "animata/loading/code.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/loading/code",
+      "decision": "excluded",
+      "reason": "骨架屏为持续装饰或全屏预加载转场；本批保留可暂停的基础 Spinner。"
+    },
+    {
+      "slug": "loading/cookie-banner",
+      "title": "Cookie Banner",
+      "published": true,
+      "sourcePaths": [
+        "animata/loading/cookie-banner.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/loading/cookie-banner",
+      "decision": "excluded",
+      "reason": "骨架屏为持续装饰或全屏预加载转场；本批保留可暂停的基础 Spinner。"
+    },
+    {
+      "slug": "loading/list",
+      "title": "List",
+      "published": true,
+      "sourcePaths": [
+        "animata/loading/list.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/loading/list",
+      "decision": "excluded",
+      "reason": "骨架屏为持续装饰或全屏预加载转场；本批保留可暂停的基础 Spinner。"
+    },
+    {
+      "slug": "loading/receipt",
+      "title": "Receipt",
+      "published": true,
+      "sourcePaths": [
+        "animata/loading/receipt.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/loading/receipt",
+      "decision": "excluded",
+      "reason": "骨架屏为持续装饰或全屏预加载转场；本批保留可暂停的基础 Spinner。"
+    },
+    {
+      "slug": "loading/report",
+      "title": "Report",
+      "published": true,
+      "sourcePaths": [
+        "animata/loading/report.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/loading/report",
+      "decision": "excluded",
+      "reason": "骨架屏为持续装饰或全屏预加载转场；本批保留可暂停的基础 Spinner。"
+    },
+    {
+      "slug": "loading/spinner",
+      "title": "Spinner",
+      "published": true,
+      "sourcePaths": [
+        "animata/loading/spinner.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/loading/spinner",
+      "decision": "included",
+      "catalogId": "animata-spinner",
+      "category": "加载",
+      "reason": "已发布；动作简洁且与已收录案例不同。连续旋转 · 暂停 / 继续。"
+    },
+    {
+      "slug": "loading/split-reveal",
+      "title": "Split Reveal",
+      "published": true,
+      "sourcePaths": [
+        "animata/loading/split-reveal.css",
+        "animata/loading/split-reveal.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/loading/split-reveal",
+      "decision": "excluded",
+      "reason": "骨架屏为持续装饰或全屏预加载转场；本批保留可暂停的基础 Spinner。"
+    },
+    {
+      "slug": "loading/vertical-tiles",
+      "title": "Vertical Tiles",
+      "published": true,
+      "sourcePaths": [
+        "animata/loading/vertical-tiles.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/loading/vertical-tiles",
+      "decision": "excluded",
+      "reason": "骨架屏为持续装饰或全屏预加载转场；本批保留可暂停的基础 Spinner。"
+    },
+    {
+      "slug": "loading/wide-card",
+      "title": "Wide Card",
+      "published": true,
+      "sourcePaths": [
+        "animata/loading/wide-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/loading/wide-card",
+      "decision": "excluded",
+      "reason": "骨架屏为持续装饰或全屏预加载转场；本批保留可暂停的基础 Spinner。"
+    },
+    {
+      "slug": "carousel/expandable",
+      "title": "Expandable",
+      "published": false,
+      "sourcePaths": [
+        "animata/carousel/expandable.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/carousel/expandable",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "carousel/image-carousel",
+      "title": "Image Carousel",
+      "published": false,
+      "sourcePaths": [
+        "animata/carousel/image-carousel.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/carousel/image-carousel",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "text/animated-gradient-text",
+      "title": "Animated Gradient Text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/animated-gradient-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/animated-gradient-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/blur-out-up",
+      "title": "Blur Out Up",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/blur-out-up.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/blur-out-up",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/bold-copy",
+      "title": "Bold Copy",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/bold-copy.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/bold-copy",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/bottom-up-letters",
+      "title": "Bottom-Up Letters",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/bottom-up-letters.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/bottom-up-letters",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/circular-text",
+      "title": "Circular Text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/circular-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/circular-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/counter",
+      "title": "Counter",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/counter.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/counter",
+      "decision": "included",
+      "catalogId": "animata-counter",
+      "category": "数值显示",
+      "reason": "已发布；动作简洁且与已收录案例不同。点击增加 · 数值缓动。"
+    },
+    {
+      "slug": "text/cycle-text",
+      "title": "Cycle Text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/cycle-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/cycle-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/double-underline",
+      "title": "Double Underline",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/double-underline.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/double-underline",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/fade-through",
+      "title": "Fade Through",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/fade-through.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/fade-through",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/focus-blur-resolve",
+      "title": "Focus Blur Resolve",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/focus-blur-resolve.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/focus-blur-resolve",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/gibberish-text",
+      "title": "Gibberish Text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/gibberish-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/gibberish-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/glitch-text",
+      "title": "Glitch text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/glitch-text.css",
+        "animata/text/glitch-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/glitch-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/jitter-text",
+      "title": "Jitter Text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/jitter-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/jitter-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/jumping-text-instagram",
+      "title": "Jumping Text (Instagram)",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/jumping-text-instagram.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/jumping-text-instagram",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/kinetic-center-build",
+      "title": "Kinetic Center Build",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/kinetic-center-build.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/kinetic-center-build",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/light-burst",
+      "title": "Light Burst",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/text/light-burst.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/light-burst",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/line-by-line-slide",
+      "title": "Line-by-Line Slide",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/line-by-line-slide.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/line-by-line-slide",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/mask-reveal-up",
+      "title": "Mask Reveal Up",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/mask-reveal-up.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/mask-reveal-up",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/mask-text",
+      "title": "Mask Text",
+      "published": false,
+      "sourcePaths": [
+        "animata/text/mask-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/mask-text",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "text/metis-text",
+      "title": "Metis text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/metis-text.css",
+        "animata/text/metis-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/metis-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/micro-scale-fade",
+      "title": "Micro Scale Fade",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/micro-scale-fade.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/micro-scale-fade",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/mirror-text",
+      "title": "Mirror Text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/mirror-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/mirror-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/per-character-rise",
+      "title": "Per-Character Rise",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/per-character-rise.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/per-character-rise",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/per-word-crossfade",
+      "title": "Per-Word Crossfade",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/per-word-crossfade.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/per-word-crossfade",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/roll-text",
+      "title": "Roll text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/roll-text.css",
+        "animata/text/roll-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/roll-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/scale-down-fade",
+      "title": "Scale Down Fade",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/scale-down-fade.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/scale-down-fade",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/shared-axis-y",
+      "title": "Shared Axis Y",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/shared-axis-y.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/shared-axis-y",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/shared-axis-z",
+      "title": "Shared Axis Z",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/shared-axis-z.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/shared-axis-z",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/shimmer-sweep",
+      "title": "Shimmer Sweep",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/shimmer-sweep.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/shimmer-sweep",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/short-slide-down",
+      "title": "Short Slide Down",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/short-slide-down.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/short-slide-down",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/short-slide-right",
+      "title": "Short Slide Right",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/short-slide-right.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/short-slide-right",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/soft-blur-in",
+      "title": "Soft Blur In",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/soft-blur-in.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/soft-blur-in",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/split-text",
+      "title": "Split Text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/split-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/split-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/spring-scale-in",
+      "title": "Spring Scale In",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/spring-scale-in.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/spring-scale-in",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/staggered-letter",
+      "title": "Staggered Letter",
+      "published": false,
+      "sourcePaths": [
+        "animata/text/staggered-letter.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/staggered-letter",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "text/swap-text",
+      "title": "Swap Text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/swap-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/swap-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/text-border-animation",
+      "title": "Text Border Animation",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-border-animation.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/text-border-animation",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/text-explode-imessage",
+      "title": "Text Explode (iMessage)",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-explode-imessage.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/text-explode-imessage",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/text-flip",
+      "title": "Text Flip",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-flip.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/text-flip",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/ticker",
+      "title": "Ticker",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/ticker.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/ticker",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/top-down-letters",
+      "title": "Top-Down Letters",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/text-animator.css",
+        "animata/text/text-animator.tsx",
+        "animata/text/top-down-letters.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/top-down-letters",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/typing-text",
+      "title": "Typing Text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/typing-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/typing-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/underline-hover-text",
+      "title": "Underline hover text",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/underline-hover-text.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/underline-hover-text",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "text/wave-reveal",
+      "title": "Wave Reveal",
+      "published": true,
+      "sourcePaths": [
+        "animata/text/wave-reveal.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/text/wave-reveal",
+      "decision": "excluded",
+      "reason": "装饰性文字逐字/模糊/循环变化；本批仅保留适合已有目录的数值计数，避免同动作多皮肤。"
+    },
+    {
+      "slug": "image/ascii-image",
+      "title": "ASCII Image",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/ascii-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/ascii-image",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/crt-screen",
+      "title": "CRT Screen",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/crt-screen.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/crt-screen",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/disclose-image",
+      "title": "Disclose Image",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/disclose-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/disclose-image",
+      "decision": "included",
+      "catalogId": "animata-disclose",
+      "category": "图片",
+      "reason": "已发布；动作简洁且与已收录案例不同。点击重播 · 双门移出。"
+    },
+    {
+      "slug": "image/dither-image",
+      "title": "Dither Image",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/dither-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/dither-image",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/glass-bubble",
+      "title": "Glass Bubble",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/glass-optics.ts",
+        "animata/image/glass-bubble.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/glass-bubble",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/glass-image",
+      "title": "Glass Image",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/glass-optics.ts",
+        "animata/image/glass-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/glass-image",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/halftone-image",
+      "title": "Halftone Image",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/halftone-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/halftone-image",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/image-box-shadow",
+      "title": "Image Box Shadow",
+      "published": false,
+      "sourcePaths": [
+        "animata/image/image-box-shadow.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/image-box-shadow",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "image/images-reveal",
+      "title": "Images Reveal",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/images-reveal.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/images-reveal",
+      "decision": "included",
+      "catalogId": "animata-images-reveal",
+      "category": "图片",
+      "reason": "已发布；动作简洁且与已收录案例不同。重播入场 · 悬停扶正。"
+    },
+    {
+      "slug": "image/photo-booth",
+      "title": "Photo Booth",
+      "published": false,
+      "sourcePaths": [
+        "animata/image/photo-booth.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/photo-booth",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "image/riso-print",
+      "title": "Riso Print",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/riso-print.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/riso-print",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/scatter-image",
+      "title": "Scatter Image",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/scatter-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/scatter-image",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/shattered-glass",
+      "title": "Shattered Glass",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/glass-optics.ts",
+        "animata/image/shattered-glass.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/shattered-glass",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/skew-image",
+      "title": "Skew Image",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/skew-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/skew-image",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/smear-image",
+      "title": "Smear Image",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/smear-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/smear-image",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/tilted-cover",
+      "title": "Tilted Cover",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/tilted-cover.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/tilted-cover",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/vhs-tape",
+      "title": "VHS Tape",
+      "published": true,
+      "sourcePaths": [
+        "animata/image/shader-surface.tsx",
+        "animata/image/vhs-tape.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/vhs-tape",
+      "decision": "excluded",
+      "reason": "倾斜、拖尾或像素/材质特效较强；保留双门揭示和叠图入场两种简洁图像动作。"
+    },
+    {
+      "slug": "image/zoom-image",
+      "title": "Zoom Image",
+      "published": false,
+      "sourcePaths": [
+        "animata/image/zoom-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/image/zoom-image",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "background/animated-beam",
+      "title": "Animated Beam",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/animated-beam.css",
+        "animata/background/animated-beam.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/animated-beam",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "background/blurry-blob",
+      "title": "Blurry blob",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/blurry-blob.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/blurry-blob",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "background/boids-ecosystem",
+      "title": "Boids Ecosystem",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/boids-ecosystem.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/boids-ecosystem",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "background/diagonal-lines",
+      "title": "Diagonal Lines",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/diagonal-lines.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/diagonal-lines",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "background/dot",
+      "title": "Dot",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/dot.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/dot",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "background/grid",
+      "title": "Grid",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/grid.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/grid",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "background/interactive-grid",
+      "title": "Interactive Grid",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/interactive-grid.css",
+        "animata/background/interactive-grid.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/interactive-grid",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "background/moving-gradient",
+      "title": "Moving Gradient",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/moving-gradient.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/moving-gradient",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "background/shooting-stars",
+      "title": "Shooting Stars",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/shooting-stars.css",
+        "animata/background/shooting-stars.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/shooting-stars",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "background/zigzag",
+      "title": "Zigzag",
+      "published": true,
+      "sourcePaths": [
+        "animata/background/zigzag.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/background/zigzag",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "scroll/aperture-reveal",
+      "title": "Aperture Reveal",
+      "published": true,
+      "sourcePaths": [
+        "animata/scroll/aperture-reveal.css",
+        "animata/scroll/aperture-reveal.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/scroll/aperture-reveal",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "scroll/scroll-reveal",
+      "title": "Scroll Reveal",
+      "published": true,
+      "sourcePaths": [
+        "animata/scroll/scroll-reveal.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/scroll/scroll-reveal",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "scroll/stacked-sections",
+      "title": "Stacked Sections",
+      "published": true,
+      "sourcePaths": [
+        "animata/scroll/stacked-sections.css",
+        "animata/scroll/stacked-sections.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/scroll/stacked-sections",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "cursor/cursor-tracker",
+      "title": "Cursor Tracker",
+      "published": true,
+      "sourcePaths": [
+        "animata/cursor/cursor-tracker.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/cursor/cursor-tracker",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "cursor/trailing-image",
+      "title": "Trailing Image",
+      "published": true,
+      "sourcePaths": [
+        "animata/cursor/trailing-image.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/cursor/trailing-image",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "motion/animated-border-trail",
+      "title": "Animated Border Trail",
+      "published": true,
+      "sourcePaths": [
+        "animata/motion/animated-border-trail.css",
+        "animata/motion/animated-border-trail.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/motion/animated-border-trail",
+      "decision": "excluded",
+      "reason": "不属于本批简洁独立组件范围。"
+    },
+    {
+      "slug": "motion/announcement-ribbon",
+      "title": "Announcement Ribbon",
+      "published": true,
+      "sourcePaths": [
+        "animata/motion/announcement-ribbon.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/motion/announcement-ribbon",
+      "decision": "excluded",
+      "reason": "不属于本批简洁独立组件范围。"
+    },
+    {
+      "slug": "motion/fibonacci-lines",
+      "title": "Fibonacci Lines",
+      "published": false,
+      "sourcePaths": [
+        "animata/motion/fibonacci-lines.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/motion/fibonacci-lines",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "motion/marquee",
+      "title": "Marquee",
+      "published": true,
+      "sourcePaths": [
+        "animata/motion/marquee.css",
+        "animata/motion/marquee.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/motion/marquee",
+      "decision": "excluded",
+      "reason": "不属于本批简洁独立组件范围。"
+    },
+    {
+      "slug": "hero/hero-section-text-hover",
+      "title": "Hero Section Text Hover",
+      "published": true,
+      "sourcePaths": [
+        "animata/hero/hero-section-text-hover.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/hero/hero-section-text-hover",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "hero/hero-section",
+      "title": "Hero Section",
+      "published": false,
+      "sourcePaths": [
+        "animata/hero/hero-section.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/hero/hero-section",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "hero/shape-shifter",
+      "title": "Shape Shifter",
+      "published": true,
+      "sourcePaths": [
+        "animata/hero/shape-shifter.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/hero/shape-shifter",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "hero/slack-intro",
+      "title": "Slack's intro screen",
+      "published": true,
+      "sourcePaths": [
+        "animata/hero/slack-intro.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/hero/slack-intro",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "features/confirmation-message",
+      "title": "Confirmation Message",
+      "published": false,
+      "sourcePaths": [
+        "animata/features/confirmation-message.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/confirmation-message",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "features/content-scan",
+      "title": "Content Scan",
+      "published": false,
+      "sourcePaths": [
+        "animata/features/content-scan.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/content-scan",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "features/notify-user-info",
+      "title": "Notify User Info",
+      "published": false,
+      "sourcePaths": [
+        "animata/features/notify-user-info.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/notify-user-info",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "features/product-features",
+      "title": "Product Features",
+      "published": true,
+      "sourcePaths": [
+        "animata/features/product-features.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/product-features",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "features/reminder-scheduler",
+      "title": "Reminder Scheduler",
+      "published": false,
+      "sourcePaths": [
+        "animata/features/reminder-scheduler.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/reminder-scheduler",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "features/score-card",
+      "title": "Score Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/features/score-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/score-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "features/subscribe-card",
+      "title": "Subscribe Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/features/subscribe-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/subscribe-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "features/survey-card",
+      "title": "Survey Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/features/survey-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/survey-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "features/swap-card",
+      "title": "Swap Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/features/swap-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/swap-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "features/tilted-card",
+      "title": "Tilted Card",
+      "published": false,
+      "sourcePaths": [
+        "animata/features/tilted-card.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/features/tilted-card",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "bento-grid/eight",
+      "title": "Eight",
+      "published": true,
+      "sourcePaths": [
+        "animata/bento-grid/eight.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/eight",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "bento-grid/eleven",
+      "title": "Eleven",
+      "published": false,
+      "sourcePaths": [
+        "animata/bento-grid/eleven.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/eleven",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "bento-grid/five",
+      "title": "Five",
+      "published": false,
+      "sourcePaths": [
+        "animata/bento-grid/five.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/five",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "bento-grid/four",
+      "title": "Four",
+      "published": false,
+      "sourcePaths": [
+        "animata/bento-grid/four.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/four",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "bento-grid/gradient",
+      "title": "Gradient",
+      "published": true,
+      "sourcePaths": [
+        "animata/bento-grid/gradient.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/gradient",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "bento-grid/nine",
+      "title": "Nine",
+      "published": false,
+      "sourcePaths": [
+        "animata/bento-grid/nine.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/nine",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "bento-grid/seven",
+      "title": "Seven",
+      "published": false,
+      "sourcePaths": [
+        "animata/bento-grid/seven.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/seven",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "bento-grid/six",
+      "title": "Six",
+      "published": false,
+      "sourcePaths": [
+        "animata/bento-grid/six.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/six",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "bento-grid/ten",
+      "title": "Ten",
+      "published": false,
+      "sourcePaths": [
+        "animata/bento-grid/ten.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/ten",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "bento-grid/three",
+      "title": "Three",
+      "published": true,
+      "sourcePaths": [
+        "animata/bento-grid/three.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/bento-grid/three",
+      "decision": "excluded",
+      "reason": "全页背景、营销区块或跨区滚动/指针装饰，不能直接归入已有的简洁组件目录。"
+    },
+    {
+      "slug": "pricing/pricing",
+      "title": "Pricing",
+      "published": false,
+      "sourcePaths": [
+        "animata/pricing/pricing.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/pricing/pricing",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    },
+    {
+      "slug": "faq/faq",
+      "title": "Faq",
+      "published": false,
+      "sourcePaths": [
+        "animata/faq/faq.tsx"
+      ],
+      "docsUrl": "https://animata.design/docs/faq/faq",
+      "decision": "excluded",
+      "reason": "官方文档标记 published:false；未作为官网正式发布资源收录。"
+    }
+  ],
+  "summary": {
+    "audited": 211,
+    "published": 167,
+    "included": 22,
+    "excluded": 189,
+    "notes": [
+      "审计覆盖官方当前 taxonomy 下 211 篇组件文档（含未发布候选），不是把所有仓库文件都视为官网公开资源。",
+      "FAQ accordion 与 Image Carousel 的文档均 published:false，因此未收录。",
+      "未发现已发布的独立 tooltip、copy button、stepper；头像内置浮层已随原源收录，未虚构组件。",
+      "官网 icon/tabs/progress 等旧路径与仓库当前分类不同，来源以固定 commit 的完整 TSX 为准。"
+    ]
+  }
+}

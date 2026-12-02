@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ms-callout",
+    "sectionUrl": "https://motionsites.org/sections/tooltips",
+    "promptUrl": "https://motionsites.org/prompts/vnuny-stale-mouse-74",
+    "freeBadge": true,
+    "publicCardExcerpt": "spect-ratio:1.333\"><a target=\"_blank\" rel=\"noopener\" class=\"catalog-preview-link relative block size-full\" aria-label=\"View tooltip · simple\" aria-busy=\"false\" href=\"/prompts/vnuny-stale-mouse-74\"><div class=\"absolute inset-0\"><div aria-hidden=\"true\" data-testid=\"uiverse-preview-pending\" class=\"absolute inset-0 bg-[var(--ms-fill)]\"></div></div></a><span class=\"ms-free-badge\">Free</span><div class=\"absolute right-3 top-3 opacity-100 transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100\"><a aria-label=\"Save tooltip · simple\" title=\"Save tooltip · simple\" class=\"inline-grid size-10 place-items-center rounded-[6px] border border-white/30 bg-black/70 text-white hover:bg-black\" href=\"/auth/sign-up?next=%2Fsections%2Ftooltips%3Ftype%3Dsections%26category%3Dtooltips%26group%3Dui\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stro",
+    "sectionPageSha256": "72ab2c23d68b51d762fc763d13efba6f0a33a4d1dd6d2f3f3e0b6805ad2cc25f"
+  },
+  {
+    "id": "ms-icon-label",
+    "sectionUrl": "https://motionsites.org/sections/tooltips",
+    "promptUrl": "https://motionsites.org/prompts/csemszepp-ordinary-owl-54",
+    "freeBadge": true,
+    "publicCardExcerpt": "ct-ratio:1.333\"><a target=\"_blank\" rel=\"noopener\" class=\"catalog-preview-link relative block size-full\" aria-label=\"View tooltip · animation\" aria-busy=\"false\" href=\"/prompts/csemszepp-ordinary-owl-54\"><div class=\"absolute inset-0\"><div aria-hidden=\"true\" data-testid=\"uiverse-preview-pending\" class=\"absolute inset-0 bg-[var(--ms-fill)]\"></div></div></a><span class=\"ms-free-badge\">Free</span><div class=\"absolute right-3 top-3 opacity-100 transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100\"><a aria-label=\"Save tooltip · animation\" title=\"Save tooltip · animation\" class=\"inline-grid size-10 place-items-center rounded-[6px] border border-white/30 bg-black/70 text-white hover:bg-black\" href=\"/auth/sign-up?next=%2Fsections%2Ftooltips%3Ftype%3Dsections%26category%3Dtooltips%26group%3Dui\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-wid",
+    "sectionPageSha256": "72ab2c23d68b51d762fc763d13efba6f0a33a4d1dd6d2f3f3e0b6805ad2cc25f"
+  },
+  {
+    "id": "ms-lock",
+    "sectionUrl": "https://motionsites.org/sections/checkboxes",
+    "promptUrl": "https://motionsites.org/prompts/ahmed150up-dull-owl-87",
+    "freeBadge": true,
+    "publicCardExcerpt": "aspect-ratio:1.333\"><a target=\"_blank\" rel=\"noopener\" class=\"catalog-preview-link relative block size-full\" aria-label=\"View checkbox · lock\" aria-busy=\"false\" href=\"/prompts/ahmed150up-dull-owl-87\"><div class=\"absolute inset-0\"><div aria-hidden=\"true\" data-testid=\"uiverse-preview-pending\" class=\"absolute inset-0 bg-[var(--ms-fill)]\"></div></div></a><span class=\"ms-free-badge\">Free</span><div class=\"absolute right-3 top-3 opacity-100 transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100\"><a aria-label=\"Save checkbox · lock\" title=\"Save checkbox · lock\" class=\"inline-grid size-10 place-items-center rounded-[6px] border border-white/30 bg-black/70 text-white hover:bg-black\" href=\"/auth/sign-up?next=%2Fsections%2Fcheckboxes%3Ftype%3Dsections%26category%3Dcheckboxes%26group%3Dui\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" ",
+    "sectionPageSha256": "1ace303c89dcbf5533f5b8495c5f367abbac71ac12859f545e76ad708f08062c"
+  },
+  {
+    "id": "ms-pin",
+    "sectionUrl": "https://motionsites.org/sections/checkboxes",
+    "promptUrl": "https://motionsites.org/prompts/vinodjangid07-sour-rabbit-84",
+    "freeBadge": true,
+    "publicCardExcerpt": "spect-ratio:1.333\"><a target=\"_blank\" rel=\"noopener\" class=\"catalog-preview-link relative block size-full\" aria-label=\"View checkbox · hover\" aria-busy=\"false\" href=\"/prompts/vinodjangid07-sour-rabbit-84\"><div class=\"absolute inset-0\"><div aria-hidden=\"true\" data-testid=\"uiverse-preview-pending\" class=\"absolute inset-0 bg-[var(--ms-fill)]\"></div></div></a><span class=\"ms-free-badge\">Free</span><div class=\"absolute right-3 top-3 opacity-100 transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100\"><a aria-label=\"Save checkbox · hover\" title=\"Save checkbox · hover\" class=\"inline-grid size-10 place-items-center rounded-[6px] border border-white/30 bg-black/70 text-white hover:bg-black\" href=\"/auth/sign-up?next=%2Fsections%2Fcheckboxes%3Ftype%3Dsections%26category%3Dcheckboxes%26group%3Dui\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-wi",
+    "sectionPageSha256": "1ace303c89dcbf5533f5b8495c5f367abbac71ac12859f545e76ad708f08062c"
+  },
+  {
+    "id": "ms-search",
+    "sectionUrl": "https://motionsites.org/sections/inputs",
+    "promptUrl": "https://motionsites.org/prompts/vnuny-moody-swan-60",
+    "freeBadge": true,
+    "publicCardExcerpt": "\"aspect-ratio:1.333\"><a target=\"_blank\" rel=\"noopener\" class=\"catalog-preview-link relative block size-full\" aria-label=\"View input · search\" aria-busy=\"false\" href=\"/prompts/vnuny-moody-swan-60\"><div class=\"absolute inset-0\"><div aria-hidden=\"true\" data-testid=\"uiverse-preview-pending\" class=\"absolute inset-0 bg-[var(--ms-fill)]\"></div></div></a><span class=\"ms-free-badge\">Free</span><div class=\"absolute right-3 top-3 opacity-100 transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100\"><a aria-label=\"Save input · search\" title=\"Save input · search\" class=\"inline-grid size-10 place-items-center rounded-[6px] border border-white/30 bg-black/70 text-white hover:bg-black\" href=\"/auth/sign-up?next=%2Fsections%2Finputs%3Ftype%3Dsections%26category%3Dinputs%26group%3Dui\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-lineca",
+    "sectionPageSha256": "efed4b694da5de0213ea219004a9b2f24a5cf8ffbc9078e99063a2a3ce3b6e04"
+  },
+  {
+    "id": "ms-notification",
+    "sectionUrl": "https://motionsites.org/sections/notifications",
+    "promptUrl": "https://motionsites.org/prompts/alexruix-gentle-octopus-87",
+    "freeBadge": true,
+    "publicCardExcerpt": "e=\"aspect-ratio:1.333\"><a target=\"_blank\" rel=\"noopener\" class=\"catalog-preview-link relative block size-full\" aria-label=\"View notification\" aria-busy=\"false\" href=\"/prompts/alexruix-gentle-octopus-87\"><div class=\"absolute inset-0\"><div aria-hidden=\"true\" data-testid=\"uiverse-preview-pending\" class=\"absolute inset-0 bg-[var(--ms-fill)]\"></div></div></a><span class=\"ms-free-badge\">Free</span><div class=\"absolute right-3 top-3 opacity-100 transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100\"><a aria-label=\"Save notification\" title=\"Save notification\" class=\"inline-grid size-10 place-items-center rounded-[6px] border border-white/30 bg-black/70 text-white hover:bg-black\" href=\"/auth/sign-up?next=%2Fsections%2Fnotifications%3Ftype%3Dsections%26category%3Dnotifications%26group%3Dui\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=",
+    "sectionPageSha256": "fbccef06f993bcf735bcecbca8d5aede61b2b39c43f0f77e94dbab5e9654696b"
+  },
+  {
+    "id": "ms-switch",
+    "sectionUrl": "https://motionsites.org/sections/switches",
+    "promptUrl": "https://motionsites.org/prompts/aasisodiya-sour-horse-29",
+    "freeBadge": true,
+    "publicCardExcerpt": "ct-ratio:1.333\"><a target=\"_blank\" rel=\"noopener\" class=\"catalog-preview-link relative block size-full\" aria-label=\"View switch · minimalist\" aria-busy=\"false\" href=\"/prompts/aasisodiya-sour-horse-29\"><div class=\"absolute inset-0\"><div aria-hidden=\"true\" data-testid=\"uiverse-preview-pending\" class=\"absolute inset-0 bg-[var(--ms-fill)]\"></div></div></a><span class=\"ms-free-badge\">Free</span><div class=\"absolute right-3 top-3 opacity-100 transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100\"><a aria-label=\"Save switch · minimalist\" title=\"Save switch · minimalist\" class=\"inline-grid size-10 place-items-center rounded-[6px] border border-white/30 bg-black/70 text-white hover:bg-black\" href=\"/auth/sign-up?next=%2Fsections%2Fswitches%3Ftype%3Dsections%26category%3Dswitches%26group%3Dui\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-widt",
+    "sectionPageSha256": "c9a74ff998f64c0b19d9fcf51d64c0b21cf70d62081a306df8a888ea0fb387a0"
+  },
+  {
+    "id": "ms-card-focus",
+    "sectionUrl": "https://motionsites.org/sections/cards",
+    "promptUrl": "https://motionsites.org/prompts/david-mohseni-witty-kangaroo-75",
+    "freeBadge": true,
+    "publicCardExcerpt": "\"aspect-ratio:1.333\"><a target=\"_blank\" rel=\"noopener\" class=\"catalog-preview-link relative block size-full\" aria-label=\"View card · rounded\" aria-busy=\"false\" href=\"/prompts/david-mohseni-witty-kangaroo-75\"><div class=\"absolute inset-0\"><div aria-hidden=\"true\" data-testid=\"uiverse-preview-pending\" class=\"absolute inset-0 bg-[var(--ms-fill)]\"></div></div></a><span class=\"ms-free-badge\">Free</span><div class=\"absolute right-3 top-3 opacity-100 transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100\"><a aria-label=\"Save card · rounded\" title=\"Save card · rounded\" class=\"inline-grid size-10 place-items-center rounded-[6px] border border-white/30 bg-black/70 text-white hover:bg-black\" href=\"/auth/sign-up?next=%2Fsections%2Fcards%3Ftype%3Dsections%26category%3Dcards%26group%3Dui\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" str",
+    "sectionPageSha256": "d37864afaa965e3acb977626321e9cb2600936537edb82364cc71b145d6d09b2"
+  },
+  {
+    "id": "ms-card-fill",
+    "sectionUrl": "https://motionsites.org/sections/cards",
+    "promptUrl": "https://motionsites.org/prompts/rmdhnkhsn-strong-quail-100",
+    "freeBadge": true,
+    "publicCardExcerpt": "=\"aspect-ratio:1.333\"><a target=\"_blank\" rel=\"noopener\" class=\"catalog-preview-link relative block size-full\" aria-label=\"View card · simple\" aria-busy=\"false\" href=\"/prompts/rmdhnkhsn-strong-quail-100\"><div class=\"absolute inset-0\"><div aria-hidden=\"true\" data-testid=\"uiverse-preview-pending\" class=\"absolute inset-0 bg-[var(--ms-fill)]\"></div></div></a><span class=\"ms-free-badge\">Free</span><div class=\"absolute right-3 top-3 opacity-100 transition-opacity lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100\"><a aria-label=\"Save card · simple\" title=\"Save card · simple\" class=\"inline-grid size-10 place-items-center rounded-[6px] border border-white/30 bg-black/70 text-white hover:bg-black\" href=\"/auth/sign-up?next=%2Fsections%2Fcards%3Ftype%3Dsections%26category%3Dcards%26group%3Dui\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-lin",
+    "sectionPageSha256": "d37864afaa965e3acb977626321e9cb2600936537edb82364cc71b145d6d09b2"
+  }
+]

@@ -1,0 +1,66 @@
+---
+title: Flip Card
+description: A dynamic flip card featuring smooth 180-degree flip animations along both the X and Y axes.
+labels: ["requires interaction", "hover"]
+author: morphhyy
+---
+
+<ComponentPreview name="card-flip-card--primary" />
+
+## Installation
+
+### CLI
+
+<RegistryInstall category="card" name="flip-card" />
+
+### Manual
+
+<Steps>
+<Step>Run the following command</Step>
+
+It will create a new file called `flip-card.tsx` inside the `components/animata/card` directory.
+
+```bash
+mkdir -p components/animata/card && touch components/animata/card/flip-card.tsx
+```
+
+<Step>Paste the code</Step>
+
+Open the newly created file and paste the following code:
+
+```jsx file=<rootDir>/animata/card/flip-card.tsx
+
+```
+
+</Steps>
+
+## Usage
+
+`FlipCard` is bare bones: perspective, hover flip, and front/back faces. You bring the markup and styling.
+
+Pass `rotate="x"` or `rotate="y"` (default) on the root. Style each face with `className` on `FlipCard.Front` and `FlipCard.Back`.
+
+```tsx
+import FlipCard from "@/animata/card/flip-card";
+
+<FlipCard rotate="y" className="aspect-[3/4] w-72">
+  <FlipCard.Front>
+    <img src="/photo.jpg" alt="Programming" className="h-full w-full rounded-4xl [corner-shape:squircle] object-cover shadow-sm" />
+    <div className="absolute inset-x-6 bottom-6 text-lg font-semibold leading-tight text-white">Programming</div>
+  </FlipCard.Front>
+  <FlipCard.Back className="rounded-4xl [corner-shape:squircle] bg-black/80 p-6 text-white shadow-sm">
+    <h2 className="text-lg font-semibold leading-tight">What is programming?</h2>
+    <p className="mt-4 text-[15px] text-white/80">Your copy here.</p>
+  </FlipCard.Back>
+</FlipCard>
+```
+
+## Changelog
+
+- **2026-12**: Demo redesigned with clearer type and a back face that follows the theme.
+- **2026-11**: Moved onto the shared card recipe: portrait 288px card, 3:4 shape, theme radius and type.
+- **2026-06** — Replaced fixed `image` / `title` / `description` props with composable `FlipCard.Front` and `FlipCard.Back` faces.
+
+## Credits
+
+Built by [Bibek Bhattarai](https://github.com/morphhyy)

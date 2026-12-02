@@ -1,0 +1,54 @@
+{
+  "checkedOn": "2026-12-02",
+  "mode": "JSDOM using real local lottie-web SVG renderer",
+  "results": [
+    {
+      "id": "ring",
+      "passed": true,
+      "svgShapes": 6,
+      "sourceLayers": 5
+    },
+    {
+      "id": "dots",
+      "passed": true,
+      "svgShapes": 8,
+      "sourceLayers": 1
+    },
+    {
+      "id": "success",
+      "passed": true,
+      "svgShapes": 4,
+      "sourceLayers": 2
+    },
+    {
+      "id": "error",
+      "passed": true,
+      "svgShapes": 5,
+      "sourceLayers": 6
+    },
+    {
+      "id": "empty",
+      "passed": true,
+      "svgShapes": 27,
+      "sourceLayers": 14
+    },
+    {
+      "id": "badge",
+      "passed": true,
+      "svgShapes": 13,
+      "sourceLayers": 7
+    },
+    {
+      "id": "bell",
+      "passed": true,
+      "svgShapes": 9,
+      "sourceLayers": 7
+    },
+    {
+      "id": "toggle",
+      "passed": true,
+      "svgShapes": 4,
+      "sourceLayers": 2
+    }
+  ]
+}

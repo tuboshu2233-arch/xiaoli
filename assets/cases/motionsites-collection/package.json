@@ -1,0 +1,1 @@
+{"name":"motionsites-css-collection","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node smoke.mjs"}}

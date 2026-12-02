@@ -1,0 +1,1772 @@
+{
+  "source": "https://reactbits.dev/llms.txt",
+  "verifiedOn": "2026-12-02",
+  "scope": "官方免费目录 Text Animations / Animations / Components / Micro / Backgrounds；React Bits Pro 明确排除",
+  "counts": {
+    "adapted": 20,
+    "existing": 5,
+    "excluded": 195
+  },
+  "items": [
+    {
+      "component": "ASCIIText",
+      "name": "ASCII Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/ascii-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "BlurText",
+      "name": "Blur Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/blur-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "CircularText",
+      "name": "Circular Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/circular-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "CountUp",
+      "name": "Count Up",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/count-up",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "CurvedLoop",
+      "name": "Curved Loop",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/curved-loop",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "DecryptedText",
+      "name": "Decrypted Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/decrypted-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "DepthText",
+      "name": "Depth Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/depth-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "EchoText",
+      "name": "Echo Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/echo-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "FallingText",
+      "name": "Falling Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/falling-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "FoldText",
+      "name": "Fold Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/fold-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "FuzzyText",
+      "name": "Fuzzy Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/fuzzy-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "GlitchText",
+      "name": "Glitch Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/glitch-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "GradientText",
+      "name": "Gradient Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/gradient-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "MaskedHeading",
+      "name": "Masked Heading",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/masked-heading",
+      "status": "existing",
+      "reason": "本站已收录该官方组件，避免重复。"
+    },
+    {
+      "component": "ParticleText",
+      "name": "Particle Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/particle-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "RotatingText",
+      "name": "Rotating Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/rotating-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "ScrambledText",
+      "name": "Scrambled Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/scrambled-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "ScrollFloat",
+      "name": "Scroll Float",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/scroll-float",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "ScrollReveal",
+      "name": "Scroll Reveal",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/scroll-reveal",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "ScrollVelocity",
+      "name": "Scroll Velocity",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/scroll-velocity",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "ShinyText",
+      "name": "Shiny Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/shiny-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "Shuffle",
+      "name": "Shuffle",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/shuffle",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "SplitFlapText",
+      "name": "Split Flap Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/split-flap-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "SplitText",
+      "name": "Split Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/split-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "StrokeText",
+      "name": "Stroke Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/stroke-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "TechText",
+      "name": "Tech Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/tech-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "TextCursor",
+      "name": "Text Cursor",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/text-cursor",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "TextLoop",
+      "name": "Text Loop",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/text-loop",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "TextPressure",
+      "name": "Text Pressure",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/text-pressure",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "TextType",
+      "name": "Text Type",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/text-type",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "TrueFocus",
+      "name": "True Focus",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/true-focus",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "VariableProximity",
+      "name": "Variable Proximity",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/variable-proximity",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "WarpText",
+      "name": "Warp Text",
+      "section": "Text Animations",
+      "url": "https://www.reactbits.dev/text-animations/warp-text",
+      "status": "excluded",
+      "reason": "全文本动画/标题排版不属于本轮简洁组件范围；CountUp 按数值显示单独收录。"
+    },
+    {
+      "component": "AnimatedContent",
+      "name": "Animated Content",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/animated-content",
+      "status": "excluded",
+      "reason": "通用内容入场包装，需页面上下文；与已有滚动示例重复。"
+    },
+    {
+      "component": "BlobCursor",
+      "name": "Blob Cursor",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/blob-cursor",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "ClickSpark",
+      "name": "Click Spark",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/click-spark",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "Crosshair",
+      "name": "Crosshair",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/crosshair",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "CrystalizedBall",
+      "name": "Crystalized Ball",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/crystalized-ball",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "Cubes",
+      "name": "Cubes",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/cubes",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "CursorGrid",
+      "name": "Cursor Grid",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/cursor-grid",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "DitherVeil",
+      "name": "Dither Veil",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/dither-veil",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "ElasticMesh",
+      "name": "Elastic Mesh",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/elastic-mesh",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "ElectricBorder",
+      "name": "Electric Border",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/electric-border",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "ElectricLogo",
+      "name": "Electric Logo",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/electric-logo",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "FadeContent",
+      "name": "Fade Content",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/fade-content",
+      "status": "excluded",
+      "reason": "通用内容入场包装，需页面上下文；不独立作为新案例。"
+    },
+    {
+      "component": "GhostCursor",
+      "name": "Ghost Cursor",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/ghost-cursor",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "GlareHover",
+      "name": "Glare Hover",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/glare-hover",
+      "status": "excluded",
+      "reason": "纯装饰性扫光，与 SpotlightCard 的轻量悬停反馈重复。"
+    },
+    {
+      "component": "GlowCursor",
+      "name": "Glow Cursor",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/glow-cursor",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "GradualBlur",
+      "name": "Gradual Blur",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/gradual-blur",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "HalftoneReveal",
+      "name": "Halftone Reveal",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/halftone-reveal",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "ImageTrail",
+      "name": "Image Trail",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/image-trail",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "LaserFlow",
+      "name": "Laser Flow",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/laser-flow",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "LogoLoop",
+      "name": "Logo Loop",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/logo-loop",
+      "status": "excluded",
+      "reason": "品牌跑马灯多用于首页展示，当前暂不扩充首页。"
+    },
+    {
+      "component": "Magnet",
+      "name": "Magnet",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/magnet",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "MetaBalls",
+      "name": "Meta Balls",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/meta-balls",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "MetallicPaint",
+      "name": "Metallic Paint",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/metallic-paint",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "NeonLogo",
+      "name": "Neon Logo",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/neon-logo",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "Noise",
+      "name": "Noise",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/noise",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "OrbitImages",
+      "name": "Orbit Images",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/orbit-images",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "PixelSwap",
+      "name": "Pixel Swap",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/pixel-swap",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "PixelTrail",
+      "name": "Pixel Trail",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/pixel-trail",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "PixelTransition",
+      "name": "Pixel Transition",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/pixel-transition",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "Ribbons",
+      "name": "Ribbons",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/ribbons",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "RippleDistortion",
+      "name": "Ripple Distortion",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/ripple-distortion",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "ScrollExpand",
+      "name": "Scroll Expand",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/scroll-expand",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "ShapeBlur",
+      "name": "Shape Blur",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/shape-blur",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "SplashCursor",
+      "name": "Splash Cursor",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/splash-cursor",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "StarBorder",
+      "name": "Star Border",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/star-border",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "StickerPeel",
+      "name": "Sticker Peel",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/sticker-peel",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "Strands",
+      "name": "Strands",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/strands",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "SwarmCursor",
+      "name": "Swarm Cursor",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/swarm-cursor",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "TargetCursor",
+      "name": "Target Cursor",
+      "section": "Animations",
+      "url": "https://www.reactbits.dev/animations/target-cursor",
+      "status": "excluded",
+      "reason": "全局光效、指针尾迹、噪点或形变装饰较重；本轮保留轻量点击与磁吸反馈。"
+    },
+    {
+      "component": "AccordionGallery",
+      "name": "Accordion Gallery",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/accordion-gallery",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "AnimatedList",
+      "name": "Animated List",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/animated-list",
+      "status": "existing",
+      "reason": "本站已收录该官方组件，避免重复。"
+    },
+    {
+      "component": "BorderGlow",
+      "name": "Border Glow",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/border-glow",
+      "status": "excluded",
+      "reason": "多色发光边框偏装饰，已有低强度 SpotlightCard 提供边缘提示。"
+    },
+    {
+      "component": "BounceCards",
+      "name": "Bounce Cards",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/bounce-cards",
+      "status": "excluded",
+      "reason": "扇形图片散开偏展示装饰，与 Stack 的可操作卡片堆重复。"
+    },
+    {
+      "component": "BubbleMenu",
+      "name": "Bubble Menu",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/bubble-menu",
+      "status": "excluded",
+      "reason": "气泡展开导航偏活泼，PillNav 已覆盖更紧凑的菜单切换。"
+    },
+    {
+      "component": "CardNav",
+      "name": "Card Nav",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/card-nav",
+      "status": "existing",
+      "reason": "本站已收录该官方组件，避免重复。"
+    },
+    {
+      "component": "CardSwap",
+      "name": "Card Swap",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/card-swap",
+      "status": "excluded",
+      "reason": "带透视的自动换卡与 Stack/Carousel 重复，保留可手动控制的轻量方案。"
+    },
+    {
+      "component": "Carousel",
+      "name": "Carousel",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/carousel",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "ChromaGrid",
+      "name": "Chroma Grid",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/chroma-grid",
+      "status": "excluded",
+      "reason": "灰阶图卡与聚光色彩恢复偏图库氛围效果，SpotlightCard 更便于独立借用。"
+    },
+    {
+      "component": "CircularCarousel",
+      "name": "Circular Carousel",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/circular-carousel",
+      "status": "excluded",
+      "reason": "3D 环形卡片旋转较重，本站已存在 DepthCarousel。"
+    },
+    {
+      "component": "CircularGallery",
+      "name": "Circular Gallery",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/circular-gallery",
+      "status": "excluded",
+      "reason": "弧形画廊与已有轮播重叠，当前新增标准 Carousel 与 Stack。"
+    },
+    {
+      "component": "Counter",
+      "name": "Counter",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/counter",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "CurvedInput",
+      "name": "Curved Input",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/curved-input",
+      "status": "excluded",
+      "reason": "弯曲文字输入不属于简洁表单，当前也无表单目录。"
+    },
+    {
+      "component": "DecayCard",
+      "name": "Decay Card",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/decay-card",
+      "status": "excluded",
+      "reason": "撕裂融化图片偏炫技，与简洁图片展示目标不符。"
+    },
+    {
+      "component": "DepthCarousel",
+      "name": "Depth Carousel",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/depth-carousel",
+      "status": "existing",
+      "reason": "本站已收录该官方组件，避免重复。"
+    },
+    {
+      "component": "Dock",
+      "name": "Dock",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/dock",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "DomeGallery",
+      "name": "Dome Gallery",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/dome-gallery",
+      "status": "excluded",
+      "reason": "沉浸式3D穹顶画廊较重，不符合本轮筛选。"
+    },
+    {
+      "component": "DriftWall",
+      "name": "Drift Wall",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/drift-wall",
+      "status": "excluded",
+      "reason": "整面透视图片墙偏首页展示，用户暂不新增首页。"
+    },
+    {
+      "component": "ElasticSlider",
+      "name": "Elastic Slider",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/elastic-slider",
+      "status": "excluded",
+      "reason": "弹性超拉强调装饰，当前目录没有独立数值输入类别。"
+    },
+    {
+      "component": "FlexCarousel",
+      "name": "Flex Carousel",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/flex-carousel",
+      "status": "excluded",
+      "reason": "液态玻璃边缘和无限图片列偏装饰，标准 Carousel 更直接。"
+    },
+    {
+      "component": "FlowingMenu",
+      "name": "Flowing Menu",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/flowing-menu",
+      "status": "excluded",
+      "reason": "整屏图片跑马菜单较花哨；选择 Dock、PillNav 和 LineSidebar。"
+    },
+    {
+      "component": "FluidGlass",
+      "name": "Fluid Glass",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/fluid-glass",
+      "status": "excluded",
+      "reason": "需要3D折射玻璃渲染，超出轻量组件范围。"
+    },
+    {
+      "component": "FlyingPosters",
+      "name": "Flying Posters",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/flying-posters",
+      "status": "excluded",
+      "reason": "海报扭转翻面3D较重，不符合本轮简洁要求。"
+    },
+    {
+      "component": "Folder",
+      "name": "Folder",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/folder",
+      "status": "excluded",
+      "reason": "书页拾取和多形态较复杂，缺少当前目录下的必要业务操作。"
+    },
+    {
+      "component": "GlassIcons",
+      "name": "Glass Icons",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/glass-icons",
+      "status": "excluded",
+      "reason": "液态玻璃图标装饰较重；使用自绘线性图标的 Dock。"
+    },
+    {
+      "component": "GlassSurface",
+      "name": "Glass Surface",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/glass-surface",
+      "status": "excluded",
+      "reason": "折射玻璃面板偏视觉材质，现有深蓝面板无需重折射处理。"
+    },
+    {
+      "component": "GooeyNav",
+      "name": "Gooey Nav",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/gooey-nav",
+      "status": "excluded",
+      "reason": "粘液分裂过渡较醒目；PillNav 与 RubberSegment 更易直接用于业务导航。"
+    },
+    {
+      "component": "HoloCard",
+      "name": "Holo Card",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/holo-card",
+      "status": "excluded",
+      "reason": "全息收藏卡和闪粉材质较重，与简洁卡片目标不符。"
+    },
+    {
+      "component": "InfiniteMenu",
+      "name": "Infinite Menu",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/infinite-menu",
+      "status": "excluded",
+      "reason": "球面图片菜单属于3D全景导航，超出轻量独立组件范围。"
+    },
+    {
+      "component": "InfiniteSpiral",
+      "name": "Infinite Spiral",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/infinite-spiral",
+      "status": "excluded",
+      "reason": "无限3D螺旋图列较重，用户要求避免重3D。"
+    },
+    {
+      "component": "Lanyard",
+      "name": "Lanyard",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/lanyard",
+      "status": "excluded",
+      "reason": "物理吊牌摆动和翻面较复杂，不符合简洁借用目标。"
+    },
+    {
+      "component": "LineSidebar",
+      "name": "Line Sidebar",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/line-sidebar",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "MagicBento",
+      "name": "Magic Bento",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/magic-bento",
+      "status": "excluded",
+      "reason": "多卡片网格、实时图案和点击波纹组合偏首页功能展示。"
+    },
+    {
+      "component": "Masonry",
+      "name": "Masonry",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/masonry",
+      "status": "excluded",
+      "reason": "完整瀑布流和灯箱属于图库布局；本轮选取独立可借用动效，画廊已有 AccordionGallery。"
+    },
+    {
+      "component": "ModelViewer",
+      "name": "Model Viewer",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/model-viewer",
+      "status": "excluded",
+      "reason": "3D模型查看器依赖模型资产，超出本轮轻量交互范围。"
+    },
+    {
+      "component": "MorphSlider",
+      "name": "Morph Slider",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/morph-slider",
+      "status": "excluded",
+      "reason": "WebGL位移融化换图较重；PixelTransition 已提供更简单的图片过渡。"
+    },
+    {
+      "component": "OptionWheel",
+      "name": "Option Wheel",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/option-wheel",
+      "status": "excluded",
+      "reason": "弧形滚轮透视选择器偏特殊输入，当前无对应输入类别。"
+    },
+    {
+      "component": "PillNav",
+      "name": "Pill Nav",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/pill-nav",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "PixelCard",
+      "name": "Pixel Card",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/pixel-card",
+      "status": "excluded",
+      "reason": "悬停闪烁像素主要作为装饰；PixelTransition 提供实际换图交互。"
+    },
+    {
+      "component": "ProfileCard",
+      "name": "Profile Card",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/profile-card",
+      "status": "excluded",
+      "reason": "全息倾斜与图案高光较装饰；轻微卡片反馈已由 TiltedCard 覆盖。"
+    },
+    {
+      "component": "ReflectiveCard",
+      "name": "Reflective Card",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/reflective-card",
+      "status": "excluded",
+      "reason": "相机/视频反射材质偏特殊展示，缺少必要业务场景。"
+    },
+    {
+      "component": "ScrollStack",
+      "name": "Scroll Stack",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/scroll-stack",
+      "status": "existing",
+      "reason": "本站已收录该官方组件，避免重复。"
+    },
+    {
+      "component": "SpecularButton",
+      "name": "Specular Button",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/specular-button",
+      "status": "excluded",
+      "reason": "边光效果使用 WebGL shader，违反本轮避免重渲染装饰的筛选。"
+    },
+    {
+      "component": "SpotlightCard",
+      "name": "Spotlight Card",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/spotlight-card",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "Stack",
+      "name": "Stack",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/stack",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "StaggeredMenu",
+      "name": "Staggered Menu",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/staggered-menu",
+      "status": "excluded",
+      "reason": "层叠整面菜单较醒目，已有三种简洁导航与站内 CardNav。"
+    },
+    {
+      "component": "Stepper",
+      "name": "Stepper",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/stepper",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "TiltedCard",
+      "name": "Tilted Card",
+      "section": "Components",
+      "url": "https://www.reactbits.dev/components/tilted-card",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "BellToggle",
+      "name": "Bell Toggle",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/bell-toggle",
+      "status": "excluded",
+      "reason": "通知铃铛切换与现有点击切换图标重复。"
+    },
+    {
+      "component": "BranchedMenu",
+      "name": "Branched Menu",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/branched-menu",
+      "status": "excluded",
+      "reason": "树形分支展开较复杂，已有导航项覆盖简洁选择。"
+    },
+    {
+      "component": "CallChip",
+      "name": "Call Chip",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/call-chip",
+      "status": "excluded",
+      "reason": "工具调用专属状态行，任务状态已由 StatusMark 覆盖。"
+    },
+    {
+      "component": "CodeSlots",
+      "name": "Code Slots",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/code-slots",
+      "status": "excluded",
+      "reason": "验证码输入涉及输入表单，现有目录缺少表单类别。"
+    },
+    {
+      "component": "CometDial",
+      "name": "Comet Dial",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/comet-dial",
+      "status": "excluded",
+      "reason": "弧形惯性拨盘装饰较重，数值选择非本轮优先。"
+    },
+    {
+      "component": "DodgeField",
+      "name": "Dodge Field",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/dodge-field",
+      "status": "excluded",
+      "reason": "故意躲避指针不适合通用业务操作。"
+    },
+    {
+      "component": "FlipCard",
+      "name": "Flip Card",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/flip-card",
+      "status": "excluded",
+      "reason": "3D 翻面与 Stack/TiltedCard 重复，保留较轻的卡片案例。"
+    },
+    {
+      "component": "FolderFloat",
+      "name": "Folder Float",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/folder-float",
+      "status": "excluded",
+      "reason": "漂浮文件页较装饰，目录内无必要文件操作场景。"
+    },
+    {
+      "component": "FuseButton",
+      "name": "Fuse Button",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/fuse-button",
+      "status": "excluded",
+      "reason": "倒计时撤销按钮的状态较多，当前以 HoldButton 展示确认操作。"
+    },
+    {
+      "component": "GlideSelect",
+      "name": "Glide Select",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/glide-select",
+      "status": "excluded",
+      "reason": "选择器属于表单控件，现有目录缺少该类别。"
+    },
+    {
+      "component": "HoldButton",
+      "name": "Hold Button",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/hold-button",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "JellyRadio",
+      "name": "Jelly Radio",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/jelly-radio",
+      "status": "excluded",
+      "reason": "芯片之间挤压膨胀偏活泼，与 RubberSegment 的单选切换用途重复。"
+    },
+    {
+      "component": "LatticeLoader",
+      "name": "Lattice Loader",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/lattice-loader",
+      "status": "excluded",
+      "reason": "加载与计时组合重复现有加载分类，状态动画以 StatusMark 为主。"
+    },
+    {
+      "component": "PaperCrumple",
+      "name": "Paper Crumple",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/paper-crumple",
+      "status": "excluded",
+      "reason": "纸张揉皱的重度3D视觉不符合简洁要求。"
+    },
+    {
+      "component": "PeekRating",
+      "name": "Peek Rating",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/peek-rating",
+      "status": "excluded",
+      "reason": "评分属于表单交互，当前目录缺少评分/表单类别。"
+    },
+    {
+      "component": "PromptBar",
+      "name": "Prompt Bar",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/prompt-bar",
+      "status": "excluded",
+      "reason": "完整 AI 输入工具栏，不属于本轮独立简洁动效。"
+    },
+    {
+      "component": "PulseHeart",
+      "name": "Pulse Heart",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/pulse-heart",
+      "status": "excluded",
+      "reason": "点赞计数与站内图标切换重复。"
+    },
+    {
+      "component": "RefineFrame",
+      "name": "Refine Frame",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/refine-frame",
+      "status": "excluded",
+      "reason": "图像生成阶段展示，当前没有图像生成业务流程。"
+    },
+    {
+      "component": "RubberSegment",
+      "name": "Rubber Segment",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/rubber-segment",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "ScrubField",
+      "name": "Scrub Field",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/scrub-field",
+      "status": "excluded",
+      "reason": "数值输入属于表单控件，现有目录缺少该类别。"
+    },
+    {
+      "component": "Shredder",
+      "name": "Shredder",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/shredder",
+      "status": "excluded",
+      "reason": "碎纸视觉复杂，与业务删除结果相较装饰过重。"
+    },
+    {
+      "component": "SlideCommit",
+      "name": "Slide Commit",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/slide-commit",
+      "status": "excluded",
+      "reason": "滑动确认与 HoldButton 的确认反馈重复。"
+    },
+    {
+      "component": "SlingButton",
+      "name": "Sling Button",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/sling-button",
+      "status": "excluded",
+      "reason": "弹弓式发射交互较炫技，不适合日常操作。"
+    },
+    {
+      "component": "SloshGauge",
+      "name": "Slosh Gauge",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/slosh-gauge",
+      "status": "excluded",
+      "reason": "液体罐视觉较装饰，数值显示优先 CountUp 与 Counter。"
+    },
+    {
+      "component": "SpringCheck",
+      "name": "Spring Check",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/spring-check",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "SquishSwitch",
+      "name": "Squish Switch",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/squish-switch",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "StatusMark",
+      "name": "Status Mark",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/status-mark",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "SwipeRow",
+      "name": "Swipe Row",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/swipe-row",
+      "status": "excluded",
+      "reason": "复杂列表删除手势，当前列表已有完整交互案例。"
+    },
+    {
+      "component": "SwipeToast",
+      "name": "Swipe Toast",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/swipe-toast",
+      "status": "adapted",
+      "reason": "完整官方 JS-CSS 组件用于本地应用预览，保留交互结构，采用低幅度蓝青主题。"
+    },
+    {
+      "component": "TearTicket",
+      "name": "Tear Ticket",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/tear-ticket",
+      "status": "excluded",
+      "reason": "手撕票据视觉较复杂，非本轮简洁交互。"
+    },
+    {
+      "component": "ThoughtLine",
+      "name": "Thought Line",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/thought-line",
+      "status": "excluded",
+      "reason": "推理过程折叠行，缺少真实过程上下文。"
+    },
+    {
+      "component": "VoicePill",
+      "name": "Voice Pill",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/voice-pill",
+      "status": "excluded",
+      "reason": "语音录音场景控件，缺少真实录音流程与必要业务上下文。"
+    },
+    {
+      "component": "WakeSlider",
+      "name": "Wake Slider",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/wake-slider",
+      "status": "excluded",
+      "reason": "条形滑块属于表单输入，当前目录缺少该类别。"
+    },
+    {
+      "component": "WarmTooltip",
+      "name": "Warm Tooltip",
+      "section": "Micro",
+      "url": "https://www.reactbits.dev/micro/warm-tooltip",
+      "status": "excluded",
+      "reason": "主要体现提示触发时机，当前已有独立气泡卡片原始组件。"
+    },
+    {
+      "component": "AcidSquares",
+      "name": "Acid Squares",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/acid-squares",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "AeroShards",
+      "name": "Aero Shards",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/aero-shards",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Antigravity",
+      "name": "Antigravity",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/antigravity",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Aurora",
+      "name": "Aurora",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/aurora",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Balatro",
+      "name": "Balatro",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/balatro",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Ballpit",
+      "name": "Ballpit",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/ballpit",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Beams",
+      "name": "Beams",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/beams",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "ColorBends",
+      "name": "Color Bends",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/color-bends",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "CRTWarp",
+      "name": "CRT Warp",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/crt-warp",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "DarkVeil",
+      "name": "Dark Veil",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/dark-veil",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Dither",
+      "name": "Dither",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/dither",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "DotField",
+      "name": "Dot Field",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/dot-field",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "DotGrid",
+      "name": "Dot Grid",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/dot-grid",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "FaultyTerminal",
+      "name": "Faulty Terminal",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/faulty-terminal",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Ferrofluid",
+      "name": "Ferrofluid",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/ferrofluid",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "FloatingLines",
+      "name": "Floating Lines",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/floating-lines",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "FluxLines",
+      "name": "Flux Lines",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/flux-lines",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Galaxy",
+      "name": "Galaxy",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/galaxy",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "GhostFibers",
+      "name": "Ghost Fibers",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/ghost-fibers",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "GradientASCII",
+      "name": "Gradient ASCII",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/gradient-ascii",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "GradientBlinds",
+      "name": "Gradient Blinds",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/gradient-blinds",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "GradientWaves",
+      "name": "Gradient Waves",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/gradient-waves",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Grainient",
+      "name": "Grainient",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/grainient",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "GridDistortion",
+      "name": "Grid Distortion",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/grid-distortion",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "GridMotion",
+      "name": "Grid Motion",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/grid-motion",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "GridScan",
+      "name": "Grid Scan",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/grid-scan",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "HoloMosaic",
+      "name": "Holo Mosaic",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/holo-mosaic",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Hyperspeed",
+      "name": "Hyperspeed",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/hyperspeed",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Iridescence",
+      "name": "Iridescence",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/iridescence",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "LetterGlitch",
+      "name": "Letter Glitch",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/letter-glitch",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Lightfall",
+      "name": "Lightfall",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/lightfall",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Lightning",
+      "name": "Lightning",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/lightning",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "LightPillar",
+      "name": "Light Pillar",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/light-pillar",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "LightRays",
+      "name": "Light Rays",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/light-rays",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "LightTunnel",
+      "name": "Light Tunnel",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/light-tunnel",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "LineSpiral",
+      "name": "Line Spiral",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/line-spiral",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "LineWaves",
+      "name": "Line Waves",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/line-waves",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "LiquidChrome",
+      "name": "Liquid Chrome",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/liquid-chrome",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "LiquidEther",
+      "name": "Liquid Ether",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/liquid-ether",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "MagicRings",
+      "name": "Magic Rings",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/magic-rings",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "MagnetLines",
+      "name": "Magnet Lines",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/magnet-lines",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "MicroSlats",
+      "name": "Micro Slats",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/micro-slats",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "MoltenMetal",
+      "name": "Molten Metal",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/molten-metal",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "NeonGlyphs",
+      "name": "Neon Glyphs",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/neon-glyphs",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Orb",
+      "name": "Orb",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/orb",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Particles",
+      "name": "Particles",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/particles",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "PatternWaves",
+      "name": "Pattern Waves",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/pattern-waves",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "PixelBlast",
+      "name": "Pixel Blast",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/pixel-blast",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "PixelSnow",
+      "name": "Pixel Snow",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/pixel-snow",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Plasma",
+      "name": "Plasma",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/plasma",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "PlasmaWave",
+      "name": "Plasma Wave",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/plasma-wave",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Prism",
+      "name": "Prism",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/prism",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "PrismaticBurst",
+      "name": "Prismatic Burst",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/prismatic-burst",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Radar",
+      "name": "Radar",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/radar",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "RippleGrid",
+      "name": "Ripple Grid",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/ripple-grid",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Scanner",
+      "name": "Scanner",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/scanner",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "ShapeGrid",
+      "name": "Shape Grid",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/shape-grid",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "ShapeWaves",
+      "name": "Shape Waves",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/shape-waves",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "SideRays",
+      "name": "Side Rays",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/side-rays",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Silk",
+      "name": "Silk",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/silk",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "SlicedWaves",
+      "name": "Sliced Waves",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/sliced-waves",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "SoftAurora",
+      "name": "Soft Aurora",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/soft-aurora",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Threads",
+      "name": "Threads",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/threads",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Topography",
+      "name": "Topography",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/topography",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "Waves",
+      "name": "Waves",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/waves",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    },
+    {
+      "component": "WebThreads",
+      "name": "Web Threads",
+      "section": "Backgrounds",
+      "url": "https://www.reactbits.dev/backgrounds/web-threads",
+      "status": "excluded",
+      "reason": "全页背景、粒子或 shader，用户暂不扩充首页且要求避免复杂炫技。"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "fetchedOn": "2026-12-02",
+  "license": "MIT + Commons Clause License Condition v1.0",
+  "applicationComponents": 20,
+  "redistribution": "Raw component and registry cache is private and excluded from public delivery. Runtime application bundle is retained.",
+  "files": [
+    {
+      "path": ".cache/upstream/AccordionGallery-JS-CSS.json",
+      "url": "https://reactbits.dev/r/AccordionGallery-JS-CSS",
+      "sha256": "a176e546b9436774e3ac10a49e6c5c2dc3d0035c0dd723185cb9f9765ee19cec",
+      "bytes": 10909,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/AnimatedContent-JS-CSS.json",
+      "url": "https://reactbits.dev/r/AnimatedContent-JS-CSS",
+      "sha256": "2f07597b8ba28e90251607176d7eabd5fbb508c3876ddfda4bd9606cf70372e9",
+      "bytes": 6541,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/BounceCards-JS-CSS.json",
+      "url": "https://reactbits.dev/r/BounceCards-JS-CSS",
+      "sha256": "a52fe79d726ce1bad01b6efa7a6e7ea0ec39547191cde2906935e20e14a1c885",
+      "bytes": 12163,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/Carousel-JS-CSS.json",
+      "url": "https://reactbits.dev/r/Carousel-JS-CSS",
+      "sha256": "27c19102898d45a51d1b023d486b61e68a742be90b2cc15e7f76d3042c62062b",
+      "bytes": 36454,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/ClickSpark-JS-CSS.json",
+      "url": "https://reactbits.dev/r/ClickSpark-JS-CSS",
+      "sha256": "1e88798cd2334087b5640776ec1b30fefc002a6e8eb39aeb08cdfa112cd793bf",
+      "bytes": 15562,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/CountUp-JS-CSS.json",
+      "url": "https://reactbits.dev/r/CountUp-JS-CSS",
+      "sha256": "aad5fe28effd91ee282d08f5f4f0dfff044f2a621d473a52bd0ad764f39f5340",
+      "bytes": 16286,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/Counter-JS-CSS.json",
+      "url": "https://reactbits.dev/r/Counter-JS-CSS",
+      "sha256": "0c7c814b981f6f463c5db1d29b4df6c0d51f7fb785d6b51e9a29dda4bd4a54eb",
+      "bytes": 20974,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/Dock-JS-CSS.json",
+      "url": "https://reactbits.dev/r/Dock-JS-CSS",
+      "sha256": "3898bdc1e453f22f57939853cb299a9970af5aa1f3468ec622f15ce20677fdcc",
+      "bytes": 48191,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/ElasticSlider-JS-CSS.json",
+      "url": "https://reactbits.dev/r/ElasticSlider-JS-CSS",
+      "sha256": "8b35d708c4cfa796dd9841012c428e0209a2598a4ddad7f8fd1deb4d9fe2cf82",
+      "bytes": 27098,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/FadeContent-JS-CSS.json",
+      "url": "https://reactbits.dev/r/FadeContent-JS-CSS",
+      "sha256": "3e769633afec5b4ad217390f27c778ac87a05d0c54e4d46adf77d5e745ad490a",
+      "bytes": 13116,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/Folder-JS-CSS.json",
+      "url": "https://reactbits.dev/r/Folder-JS-CSS",
+      "sha256": "b3491ddcd1aaeb754b3b0a282cb4fec708d556c0b78b19e90a55f08f99a958b9",
+      "bytes": 79880,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/GlareHover-JS-CSS.json",
+      "url": "https://reactbits.dev/r/GlareHover-JS-CSS",
+      "sha256": "8bb09c07743680d4da8d22c2b7ed3218421d75a5e4da2f3617efe78102252f04",
+      "bytes": 11430,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/HoldButton-JS-CSS.json",
+      "url": "https://reactbits.dev/r/HoldButton-JS-CSS",
+      "sha256": "229f70485ce7996798db1e46999ee52f0fc05e59963d65502cf2a51f11fa6e7d",
+      "bytes": 16459,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/DavidHDev/react-bits/main/LICENSE.md",
+      "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02",
+      "bytes": 2060,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/LineSidebar-JS-CSS.json",
+      "url": "https://reactbits.dev/r/LineSidebar-JS-CSS",
+      "sha256": "9d8877a490ca089b5be70d3a1981d49ab32b7f30a61bedcd0d59e1f867324b1c",
+      "bytes": 8738,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/LogoLoop-JS-CSS.json",
+      "url": "https://reactbits.dev/r/LogoLoop-JS-CSS",
+      "sha256": "645e546513b31945c2aec0bb0623419280206bd1afd7767b1d3daab31a99473f",
+      "bytes": 42471,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/Magnet-JS-CSS.json",
+      "url": "https://reactbits.dev/r/Magnet-JS-CSS",
+      "sha256": "d63fcb2926f62e723af72148a9bf3b9ece3f28c06a1c017e77c352665476f964",
+      "bytes": 8354,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/Masonry-JS-CSS.json",
+      "url": "https://reactbits.dev/r/Masonry-JS-CSS",
+      "sha256": "2f0b0f492642626c32391dc4c91259b2df336dab8f52bb1e08eb92e18d99a1ac",
+      "bytes": 43095,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/PillNav-JS-CSS.json",
+      "url": "https://reactbits.dev/r/PillNav-JS-CSS",
+      "sha256": "cc0707933b652a0a194e6c8bc0e4c689cfa80ed0b920ab80f090fc6369091292",
+      "bytes": 39197,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/PixelTransition-JS-CSS.json",
+      "url": "https://reactbits.dev/r/PixelTransition-JS-CSS",
+      "sha256": "b66d1464a734e5d857a75b26859073784ef82dc91068e988f5fd596470b95fe8",
+      "bytes": 14928,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/ProfileCard-JS-CSS.json",
+      "url": "https://reactbits.dev/r/ProfileCard-JS-CSS",
+      "sha256": "a2cd4728e455f68a6a19fe337684999c614f0a93ffcfa8be356104a583d35273",
+      "bytes": 23051,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/RubberSegment-JS-CSS.json",
+      "url": "https://reactbits.dev/r/RubberSegment-JS-CSS",
+      "sha256": "dd938ada85600efc4584cba1f9b6dc15fd645dfc5d4fe134c1f53ed1fcf1049a",
+      "bytes": 14910,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/SpecularButton-JS-CSS.json",
+      "url": "https://reactbits.dev/r/SpecularButton-JS-CSS",
+      "sha256": "afcbd786acee4abeb560fed117ccbac01eaae9fb5033524e339d4f7ab74da544",
+      "bytes": 18079,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/SpotlightCard-JS-CSS.json",
+      "url": "https://reactbits.dev/r/SpotlightCard-JS-CSS",
+      "sha256": "c20166b02fa49e563b2b3d78abcb5e22d07c496fa31cf846697c8fedac1ba3f3",
+      "bytes": 12196,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/SpringCheck-JS-CSS.json",
+      "url": "https://reactbits.dev/r/SpringCheck-JS-CSS",
+      "sha256": "24b126702b5909ab961985ce25a26b1afbf5b44e165f2d819fd2227b935589af",
+      "bytes": 9049,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/SquishSwitch-JS-CSS.json",
+      "url": "https://reactbits.dev/r/SquishSwitch-JS-CSS",
+      "sha256": "402ed23b6b08261391188cb4bf267535089b853f2f0184ab8dda991a2f777910",
+      "bytes": 8707,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/Stack-JS-CSS.json",
+      "url": "https://reactbits.dev/r/Stack-JS-CSS",
+      "sha256": "5371e3eac061f4480f372a3939bb1800db365384a5b5134b906f970cf89366ec",
+      "bytes": 22050,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/StaggeredMenu-JS-CSS.json",
+      "url": "https://reactbits.dev/r/StaggeredMenu-JS-CSS",
+      "sha256": "11ad325ba75106fe4dddf696e73e7a075edb0f6105f885813c2117414404fd19",
+      "bytes": 22056,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/StatusMark-JS-CSS.json",
+      "url": "https://reactbits.dev/r/StatusMark-JS-CSS",
+      "sha256": "702ecb289c082431602f240173cd048c6e6b5e43c3835d776d094e5db5461075",
+      "bytes": 9929,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/Stepper-JS-CSS.json",
+      "url": "https://reactbits.dev/r/Stepper-JS-CSS",
+      "sha256": "2494fd764b356e605081f950e5c394cafe2c870eb42f845169594584ec2c65b7",
+      "bytes": 29286,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/SwipeToast-JS-CSS.json",
+      "url": "https://reactbits.dev/r/SwipeToast-JS-CSS",
+      "sha256": "236de0dc2a7f2f9e83c3601fb7181c2be52f20b9d7e530d38172ae6dc7072bff",
+      "bytes": 16986,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/TiltedCard-JS-CSS.json",
+      "url": "https://reactbits.dev/r/TiltedCard-JS-CSS",
+      "sha256": "748a7ebb6d16509ffae1fd8bf27771bfddb3cc2cefddf61b8360a41b3aaf462f",
+      "bytes": 25223,
+      "usedInApplication": true
+    },
+    {
+      "path": ".cache/upstream/index.html",
+      "url": "https://reactbits.dev/get-started/index",
+      "sha256": "751be7d85f1224364e5ab227d6afe69712d1d70ca9a52f10a302ce963fb0e66a",
+      "bytes": 48145,
+      "usedInApplication": false
+    },
+    {
+      "path": ".cache/upstream/llms.txt",
+      "url": "https://reactbits.dev/llms.txt",
+      "sha256": "e58e5218061592f31547b720d96a0bad9f4a41b5d4d341c1acbde839c8614893",
+      "bytes": 105352,
+      "usedInApplication": false
+    }
+  ],
+  "componentFiles": [
+    {
+      "component": "CountUp",
+      "originalPath": "CountUp/CountUp.jsx",
+      "privatePath": ".cache/components/CountUp/CountUp.jsx",
+      "sha256": "7c3d3b6cdbd6957484fd7f3a2149d9cd56ad3e4df11437e09dcfa84225b648e3",
+      "bytes": 15407
+    },
+    {
+      "component": "Counter",
+      "originalPath": "Counter.css",
+      "privatePath": ".cache/components/Counter/Counter.css",
+      "sha256": "9f224c728e16bb2b4137cd0e5a3ff370043bc9c838450fa8aaed89e190a8a6f8",
+      "bytes": 1850
+    },
+    {
+      "component": "Counter",
+      "originalPath": "Counter.jsx",
+      "privatePath": ".cache/components/Counter/Counter.jsx",
+      "sha256": "25e98c26331ef7b6b4326c48b7540feb1a2208b09160c7f2b96e4fbf146522f8",
+      "bytes": 17924
+    },
+    {
+      "component": "Stepper",
+      "originalPath": "Stepper.css",
+      "privatePath": ".cache/components/Stepper/Stepper.css",
+      "sha256": "417223c9c56157b27bae7d7214e3fb3a3c8da65e69c6935c6a199fc22b151436",
+      "bytes": 8424
+    },
+    {
+      "component": "Stepper",
+      "originalPath": "Stepper.jsx",
+      "privatePath": ".cache/components/Stepper/Stepper.jsx",
+      "sha256": "9df93b5e34b767652dccd0cd56341a66792db742278310958d38bd4700fb4225",
+      "bytes": 19254
+    },
+    {
+      "component": "Dock",
+      "originalPath": "Dock.css",
+      "privatePath": ".cache/components/Dock/Dock.css",
+      "sha256": "68914a58df742acacbe82341d930f6ae6d2e0720176e9428f5edcad4353f53e6",
+      "bytes": 9730
+    },
+    {
+      "component": "Dock",
+      "originalPath": "Dock.jsx",
+      "privatePath": ".cache/components/Dock/Dock.jsx",
+      "sha256": "f1eba9b158a023e78ff76242a0b17468ed733475918b1cb473158af19f59ebf9",
+      "bytes": 36302
+    },
+    {
+      "component": "PillNav",
+      "originalPath": "PillNav.css",
+      "privatePath": ".cache/components/PillNav/PillNav.css",
+      "sha256": "dd278611d6134fac392c87cc79594d258c0c1f7d45ea85c51ffaf7841501b7c6",
+      "bytes": 8703
+    },
+    {
+      "component": "PillNav",
+      "originalPath": "PillNav.jsx",
+      "privatePath": ".cache/components/PillNav/PillNav.jsx",
+      "sha256": "7c69d0ebff0128c8249af30c84f3fed63adf18f3b067beeb148dd4333883f7b2",
+      "bytes": 28610
+    },
+    {
+      "component": "LineSidebar",
+      "originalPath": "LineSidebar.css",
+      "privatePath": ".cache/components/LineSidebar/LineSidebar.css",
+      "sha256": "c54eb77aec1a1311c17cdf97fb69be8cc85b4e28e7749cd92e81dfe0aa3a2481",
+      "bytes": 2570
+    },
+    {
+      "component": "LineSidebar",
+      "originalPath": "LineSidebar.jsx",
+      "privatePath": ".cache/components/LineSidebar/LineSidebar.jsx",
+      "sha256": "1c7221928201ada1ab29047066d60d5fb8fb5b5f95dc794ed68f852b8a30a423",
+      "bytes": 5334
+    },
+    {
+      "component": "SpotlightCard",
+      "originalPath": "SpotlightCard.css",
+      "privatePath": ".cache/components/SpotlightCard/SpotlightCard.css",
+      "sha256": "b646b7da4bb46f0a4d819d0af275804c49a845a5c2dc848700aaf9282db13a92",
+      "bytes": 980
+    },
+    {
+      "component": "SpotlightCard",
+      "originalPath": "SpotlightCard.jsx",
+      "privatePath": ".cache/components/SpotlightCard/SpotlightCard.jsx",
+      "sha256": "e0b91ba07c173c98b87b44ec451d0243fe0a3edc67864e2779ad8507d455af67",
+      "bytes": 10294
+    },
+    {
+      "component": "Stack",
+      "originalPath": "Stack.css",
+      "privatePath": ".cache/components/Stack/Stack.css",
+      "sha256": "a399d752bfe72accf6cc10a264ef984e98d3109f358bd2a680aa6819e4698338",
+      "bytes": 826
+    },
+    {
+      "component": "Stack",
+      "originalPath": "Stack.jsx",
+      "privatePath": ".cache/components/Stack/Stack.jsx",
+      "sha256": "73e6550721575d44af4008a861b1d59e5c01a9030b703cba999e9480532f6fec",
+      "bytes": 20075
+    },
+    {
+      "component": "Carousel",
+      "originalPath": "Carousel.css",
+      "privatePath": ".cache/components/Carousel/Carousel.css",
+      "sha256": "507127fe2727b95592f95d448c8d40ba3c5d155f98bb6e86f01ac896290fa9e0",
+      "bytes": 7167
+    },
+    {
+      "component": "Carousel",
+      "originalPath": "Carousel.jsx",
+      "privatePath": ".cache/components/Carousel/Carousel.jsx",
+      "sha256": "8b21f3b9eaba6b69542efe024441e34d61c2cb8517a33bead6bff800e10c46a9",
+      "bytes": 27429
+    },
+    {
+      "component": "TiltedCard",
+      "originalPath": "TiltedCard.css",
+      "privatePath": ".cache/components/TiltedCard/TiltedCard.css",
+      "sha256": "6214acb092fd97b67af30712ae7d53590bd65ee695c79867410dbed68a042904",
+      "bytes": 4267
+    },
+    {
+      "component": "TiltedCard",
+      "originalPath": "TiltedCard.jsx",
+      "privatePath": ".cache/components/TiltedCard/TiltedCard.jsx",
+      "sha256": "c6883584dcae9752f8f72c04eacdd4ab085048d8b4b27490ea2e61090ec9704d",
+      "bytes": 19629
+    },
+    {
+      "component": "PixelTransition",
+      "originalPath": "PixelTransition.css",
+      "privatePath": ".cache/components/PixelTransition/PixelTransition.css",
+      "sha256": "29edb95482f1e3992d0ed2396133677b051bc45e1952528e5442f71425e79280",
+      "bytes": 548
+    },
+    {
+      "component": "PixelTransition",
+      "originalPath": "PixelTransition.jsx",
+      "privatePath": ".cache/components/PixelTransition/PixelTransition.jsx",
+      "sha256": "8a9a6479d528c275fd6f23e3973b8188c4d58691fb735ab7259b584c2fdc2b02",
+      "bytes": 13368
+    },
+    {
+      "component": "ClickSpark",
+      "originalPath": "ClickSpark/ClickSpark.jsx",
+      "privatePath": ".cache/components/ClickSpark/ClickSpark.jsx",
+      "sha256": "d826b10004a9ba67ee88c3692230055513491495fbdc149598310e77edef170f",
+      "bytes": 14707
+    },
+    {
+      "component": "Magnet",
+      "originalPath": "Magnet/Magnet.jsx",
+      "privatePath": ".cache/components/Magnet/Magnet.jsx",
+      "sha256": "f1651ba9a8470ba8f7ba9a90edd0fe3ad44d15016279203558a1e6e2672e5425",
+      "bytes": 7714
+    },
+    {
+      "component": "AccordionGallery",
+      "originalPath": "AccordionGallery.css",
+      "privatePath": ".cache/components/AccordionGallery/AccordionGallery.css",
+      "sha256": "ed6b800ed83052859f1f617ccc2a846db8389cb9580db440dbb97fc0ab39b5e6",
+      "bytes": 2879
+    },
+    {
+      "component": "AccordionGallery",
+      "originalPath": "AccordionGallery.jsx",
+      "privatePath": ".cache/components/AccordionGallery/AccordionGallery.jsx",
+      "sha256": "2ad0e840ee9c6b658f33d66aa9e28685491d24b79cdb792bd5322ad40aa39577",
+      "bytes": 7055
+    },
+    {
+      "component": "HoldButton",
+      "originalPath": "HoldButton.css",
+      "privatePath": ".cache/components/HoldButton/HoldButton.css",
+      "sha256": "f0f9075ad99c2599ef200aa681374c4802faa39bc851e5110f55c56c0a1ab712",
+      "bytes": 7303
+    },
+    {
+      "component": "HoldButton",
+      "originalPath": "HoldButton.jsx",
+      "privatePath": ".cache/components/HoldButton/HoldButton.jsx",
+      "sha256": "fb6f40e7fdb286f60c920d69173ca3e24608cd04f803bef7bf2dce9155cd7673",
+      "bytes": 8037
+    },
+    {
+      "component": "RubberSegment",
+      "originalPath": "RubberSegment.css",
+      "privatePath": ".cache/components/RubberSegment/RubberSegment.css",
+      "sha256": "8e27a0daf7c64dc09939020db11d0461b03368763bceaaa60b88accad1b06cb4",
+      "bytes": 2545
+    },
+    {
+      "component": "RubberSegment",
+      "originalPath": "RubberSegment.jsx",
+      "privatePath": ".cache/components/RubberSegment/RubberSegment.jsx",
+      "sha256": "35489f6c3c59dae1cd98d82c11e69f3ecee3cfb831bec70278365d07caac0bcf",
+      "bytes": 11297
+    },
+    {
+      "component": "SpringCheck",
+      "originalPath": "SpringCheck.css",
+      "privatePath": ".cache/components/SpringCheck/SpringCheck.css",
+      "sha256": "dc29047d805e99f439356880dda04240c1524693380059650e8188ce456c81c6",
+      "bytes": 2580
+    },
+    {
+      "component": "SpringCheck",
+      "originalPath": "SpringCheck.jsx",
+      "privatePath": ".cache/components/SpringCheck/SpringCheck.jsx",
+      "sha256": "6cadf8f9c798010ac481806a0c14d67d19778b555dba34aa1ac3186142d4cec0",
+      "bytes": 5536
+    },
+    {
+      "component": "SquishSwitch",
+      "originalPath": "SquishSwitch.css",
+      "privatePath": ".cache/components/SquishSwitch/SquishSwitch.css",
+      "sha256": "c05d751d50995b2683ea005098c8459694e03a2c2a3d532f4ab545aac5d5dfcb",
+      "bytes": 1723
+    },
+    {
+      "component": "SquishSwitch",
+      "originalPath": "SquishSwitch.jsx",
+      "privatePath": ".cache/components/SquishSwitch/SquishSwitch.jsx",
+      "sha256": "44402b851bbe4f82cabce067cf0b94eded19ad3e925bda3a8f0cb5781982a664",
+      "bytes": 6112
+    },
+    {
+      "component": "StatusMark",
+      "originalPath": "StatusMark.css",
+      "privatePath": ".cache/components/StatusMark/StatusMark.css",
+      "sha256": "9c46c47df3729a4e1d258d7a77521faa08fc445fd1ea8b8c4ade8bdb8c2e45c9",
+      "bytes": 3912
+    },
+    {
+      "component": "StatusMark",
+      "originalPath": "StatusMark.jsx",
+      "privatePath": ".cache/components/StatusMark/StatusMark.jsx",
+      "sha256": "113fa90cd02db3186d984967e76c9ede53f71b71d569e1a410bd78af2a20ecb0",
+      "bytes": 5087
+    },
+    {
+      "component": "SwipeToast",
+      "originalPath": "SwipeToast.css",
+      "privatePath": ".cache/components/SwipeToast/SwipeToast.css",
+      "sha256": "dcb13f804fa6c3012b48bfa3c2c3c2ca35369209c4fe0687283191b516db22be",
+      "bytes": 5475
+    },
+    {
+      "component": "SwipeToast",
+      "originalPath": "SwipeToast.jsx",
+      "privatePath": ".cache/components/SwipeToast/SwipeToast.jsx",
+      "sha256": "0d111d637b5ba6ec388d68ee3fca6ae9f60ecd632363381c7b20ec56a5300154",
+      "bytes": 10269
+    }
+  ],
+  "licenses": [
+    {
+      "path": "licenses/@hugeicons-core-free-icons-LICENSE.md",
+      "sha256": "1658d8213209df7b9b86dfc05d724ede48d00dbc27abc15976ec7adec9601cde"
+    },
+    {
+      "path": "licenses/@hugeicons-react-LICENSE.md",
+      "sha256": "1658d8213209df7b9b86dfc05d724ede48d00dbc27abc15976ec7adec9601cde"
+    },
+    {
+      "path": "licenses/GSAP-STANDARD-LICENSE.txt",
+      "sha256": "26e7a3a3364830cb21edc8758a22c2e602f44359c8893e5165df491d7e4758e4"
+    },
+    {
+      "path": "licenses/React-Bits-LICENSE.txt",
+      "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02"
+    },
+    {
+      "path": "licenses/framer-motion-LICENSE.md",
+      "sha256": "5ff46083b88563822b0560dd6221ab89d2f74bc97a52d4c97a75020fd62c6f32"
+    },
+    {
+      "path": "licenses/motion-LICENSE.md",
+      "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+    },
+    {
+      "path": "licenses/motion-dom-LICENSE.md",
+      "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+    },
+    {
+      "path": "licenses/motion-utils-LICENSE.md",
+      "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+    },
+    {
+      "path": "licenses/react-LICENSE",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "path": "licenses/react-dom-LICENSE",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "path": "licenses/scheduler-LICENSE",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "path": "licenses/tslib-CopyrightNotice.txt",
+      "sha256": "da16ddb65f8ca390998fb99223d0112498b56b45784d00afd77ff8ce1ac4de8b"
+    },
+    {
+      "path": "licenses/tslib-LICENSE.txt",
+      "sha256": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751"
+    }
+  ]
+}

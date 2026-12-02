@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ring",
+    "title": "Free Simple loading animation Animation by Jorge Andújar | LottieFiles",
+    "author": "Jorge Andújar",
+    "sourceUrl": "https://lottiefiles.com/free-animation/simple-loading-animation-Cg6Uhb5cw7",
+    "assetUrl": "https://assets-v2.lottiefiles.com/a/d3362956-1170-11ee-b175-c39c0a0724a5/FhZ1VAq8pb.lottie",
+    "license": "Lottie Simple License (FL 9.13.21)",
+    "licenseUrl": "https://lottiefiles.com/page/license",
+    "verifiedOn": "2026-12-02",
+    "freeEvidence": "Free to use under the Lottie Simple License",
+    "sha256DotLottie": "0f906f62ca17b17ce562ab84ecaa9d533783d80afc4f65b92818a57cb7ce03af",
+    "sha256OriginalJSON": "ebbeb0682e1189da3872d3515b332b0483cc29e5a9f8cd7ff1b50cf9ce79615a",
+    "size": 11655,
+    "composition": {
+      "v": "5.6.3",
+      "fr": 15,
+      "ip": 0,
+      "op": 50,
+      "w": 500,
+      "h": 500
+    },
+    "archiveFiles": [
+      "manifest.json",
+      "animations/12345.json"
+    ],
+    "sha256ThemedJSON": "049456e13983df871c05578638c86ab00d871e28a72cc0a262dda4c64edaa23f",
+    "adaptation": "Paint colors mapped to site blue/cyan; success green/error red. Error white background plate hidden. Paths and timing preserved."
+  },
+  {
+    "id": "dots",
+    "title": "Free Simple Dots Loading Animation by Daris Ali Mufti | LottieFiles",
+    "author": "Daris Ali Mufti",
+    "sourceUrl": "https://lottiefiles.com/free-animation/simple-dots-loading-8sCChrlOrf",
+    "assetUrl": "https://assets-v2.lottiefiles.com/a/c5304ea6-1150-11ee-9531-0778d3bd9c08/puQu41Gg6Y.lottie",
+    "license": "Lottie Simple License (FL 9.13.21)",
+    "licenseUrl": "https://lottiefiles.com/page/license",
+    "verifiedOn": "2026-12-02",
+    "freeEvidence": "Free to use under the Lottie Simple License",
+    "sha256DotLottie": "10c8e96fd15b9405c517d89ff634335f1090a8d87fe1f227dff625d2b374ba78",
+    "sha256OriginalJSON": "9e51686b0e8fa2ecf40dc9f32a991f7082ea26077b10bdbaaf5b22a67d4fda60",
+    "size": 9678,
+    "composition": {
+      "v": "5.1.8",
+      "fr": 29.9700012207031,
+      "ip": 0,
+      "op": 121.000004928431,
+      "w": 1200,
+      "h": 1200
+    },
+    "archiveFiles": [
+      "manifest.json",
+      "animations/12345.json"
+    ],
+    "sha256ThemedJSON": "a1bc2ce6a4ab076b6c14572d18e28a7941c0d97158173ec28a38b2be22bf9a73",
+    "adaptation": "Paint colors mapped to site blue/cyan; success green/error red. Error white background plate hidden. Paths and timing preserved."
+  },
+  {
+    "id": "success",
+    "title": "Free Checkmark Success Animation by Craig Betts | LottieFiles",
+    "author": "Craig Betts",
+    "sourceUrl": "https://lottiefiles.com/free-animation/checkmark-success-fjBcuUTVNf",
+    "assetUrl": "https://assets-v2.lottiefiles.com/a/0d87e684-1154-11ee-92cd-2bb38f8845e1/z1bhuTQ2e2.lottie",
+    "license": "Lottie Simple License (FL 9.13.21)",
+    "licenseUrl": "https://lottiefiles.com/page/license",
+    "verifiedOn": "2026-12-02",
+    "freeEvidence": "Free to use under the Lottie Simple License",
+    "sha256DotLottie": "4faa21cf5e88f3902e1b539e2b6f9426875fde63d79c6cce1eea6898a4eaf3cf",
+    "sha256OriginalJSON": "8b2f1ae16b5ccc171f77a322b16b43c9c1ae1c1445e2ca3f2a9aba420da55693",
+    "size": 2788,
+    "composition": {
+      "v": "5.6.6",
+      "fr": 60,
+      "ip": 0,
+      "op": 238,
+      "w": 800,
+      "h": 800
+    },
+    "archiveFiles": [
+      "manifest.json",
+      "animations/12345.json"
+    ],
+    "sha256ThemedJSON": "57bc59be9bd7ca3c57c07fabe16e09cc6b787da8a45ab4a325c2b0477127d237",
+    "adaptation": "Paint colors mapped to site blue/cyan; success green/error red. Error white background plate hidden. Paths and timing preserved."
+  },
+  {
+    "id": "error",
+    "title": "Free Error Animation by LottieFiles | LottieFiles",
+    "author": "LottieFiles",
+    "sourceUrl": "https://lottiefiles.com/free-animation/error-SuA0BGZV7m",
+    "assetUrl": "https://assets-v2.lottiefiles.com/a/fdfc0b1a-1152-11ee-b09c-b3c5d93c9cb2/9O7AXWqlHw.lottie",
+    "license": "Lottie Simple License (FL 9.13.21)",
+    "licenseUrl": "https://lottiefiles.com/page/license",
+    "verifiedOn": "2026-12-02",
+    "freeEvidence": "Free to use under the Lottie Simple License",
+    "sha256DotLottie": "a2164dcfbd1e2b574300f0b0e7bb35ba638b153549e00d724b0e0cebd31bc4cf",
+    "sha256OriginalJSON": "588046751d4c217701619b3e97b00455ef63f15cb5f04cfe083659ef52c6604c",
+    "size": 7886,
+    "composition": {
+      "v": "5.5.7",
+      "fr": 48,
+      "ip": 0,
+      "op": 144,
+      "w": 500,
+      "h": 500
+    },
+    "archiveFiles": [
+      "manifest.json",
+      "animations/12345.json"
+    ],
+    "sha256ThemedJSON": "a32c6683a19f3e656547b9c646387b884a7402d44cdc44f6c808e338c3f6d384",
+    "adaptation": "Paint colors mapped to site blue/cyan; success green/error red. Error white background plate hidden. Paths and timing preserved."
+  },
+  {
+    "id": "empty",
+    "title": "Free Empty State Animation by Pablo Gringas | LottieFiles",
+    "author": "Pablo Gringas",
+    "sourceUrl": "https://lottiefiles.com/free-animation/empty-state-kNTuoMjnXW",
+    "assetUrl": "https://assets-v2.lottiefiles.com/a/369c2a3e-1178-11ee-9f6c-33660aa3a1bc/zYU9tKnqhF.lottie",
+    "license": "Lottie Simple License (FL 9.13.21)",
+    "licenseUrl": "https://lottiefiles.com/page/license",
+    "verifiedOn": "2026-12-02",
+    "freeEvidence": "Free to use under the Lottie Simple License",
+    "sha256DotLottie": "b80c6cd2eda4ad1307ef1c61f325c678c7801b91cc2d0f68a0d8143f3887fd99",
+    "sha256OriginalJSON": "e08ca088d63c664e47ee24fc61c43319f305ddacaad71f94c96e7e319766afe4",
+    "size": 36589,
+    "composition": {
+      "v": "5.4.4",
+      "fr": 60,
+      "ip": 0,
+      "op": 316,
+      "w": 642,
+      "h": 642
+    },
+    "archiveFiles": [
+      "manifest.json",
+      "animations/12345.json"
+    ],
+    "sha256ThemedJSON": "507818aeebf43da80aedc44ec717d8ed19923672d8a392090e9f4032fff8fc4b",
+    "adaptation": "Paint colors mapped to site blue/cyan; success green/error red. Error white background plate hidden. Paths and timing preserved."
+  },
+  {
+    "id": "badge",
+    "title": "Free Badge Animation by sepaesleme | LottieFiles",
+    "author": "sepaesleme",
+    "sourceUrl": "https://lottiefiles.com/free-animation/badge-GzCvOz6w9y",
+    "assetUrl": "https://assets-v2.lottiefiles.com/a/d41071da-b0a8-4d88-98e5-bb0e4e5ebd28/GzCvOz6w9y.lottie",
+    "license": "Lottie Simple License (FL 9.13.21)",
+    "licenseUrl": "https://lottiefiles.com/page/license",
+    "verifiedOn": "2026-12-02",
+    "freeEvidence": "Free to use under the Lottie Simple License",
+    "sha256DotLottie": "577583ebacbcf7e4c70129d4fa7b3cfe4f0414e0ff7980be73a7b2dfb4f4542b",
+    "sha256OriginalJSON": "2a0f3b7b95498d5d4d830bc9e81d0bed19f0b4dc5281240091861f213a8f0c9f",
+    "size": 14579,
+    "composition": {
+      "v": "5.7.0",
+      "fr": 30,
+      "ip": 0,
+      "op": 61,
+      "w": 400,
+      "h": 400
+    },
+    "archiveFiles": [
+      "manifest.json",
+      "a/Main Scene.json"
+    ],
+    "sha256ThemedJSON": "95f76eb82e9280ffc3f9f94516e0dc9665ca469ac179480887c54c39dbf45bb9",
+    "adaptation": "Paint colors mapped to site blue/cyan; success green/error red. Error white background plate hidden. Paths and timing preserved."
+  },
+  {
+    "id": "bell",
+    "title": "Free Notification Bell Animation by Stu | LottieFiles",
+    "author": "Stu Kelly",
+    "sourceUrl": "https://lottiefiles.com/free-animation/notification-bell-AFRATDqmHe",
+    "assetUrl": "https://assets-v2.lottiefiles.com/a/d5da90e4-1151-11ee-b2c8-a377ee9ef0fe/SGG4buslPF.lottie",
+    "license": "Lottie Simple License (FL 9.13.21)",
+    "licenseUrl": "https://lottiefiles.com/page/license",
+    "verifiedOn": "2026-12-02",
+    "freeEvidence": "Free to use under the Lottie Simple License",
+    "sha256DotLottie": "b93648ccd44d18d3f45d0eb07080662c7f613a3694d019a3445f82f130354c6c",
+    "sha256OriginalJSON": "c7c52b0cc2db04258e3bd77a566c35797af2f22aff7f61ea5a38a69c14c3a197",
+    "size": 12495,
+    "composition": {
+      "v": "5.5.2",
+      "fr": 25,
+      "ip": 0,
+      "op": 100,
+      "w": 750,
+      "h": 750
+    },
+    "archiveFiles": [
+      "manifest.json",
+      "animations/12345.json"
+    ],
+    "sha256ThemedJSON": "c3c15c5a2cf1726efa52fb3aa16d7ae34eda485d626d31137f6cb77a479e32c3",
+    "adaptation": "Paint colors mapped to site blue/cyan; success green/error red. Error white background plate hidden. Paths and timing preserved."
+  },
+  {
+    "id": "toggle",
+    "title": "Free Toggle Button Animation by Yogesh Pal | LottieFiles",
+    "author": "Yogesh Pal",
+    "sourceUrl": "https://lottiefiles.com/free-animation/toggle-button-ia5VYsDEOP",
+    "assetUrl": "https://assets-v2.lottiefiles.com/a/069c9fa4-1177-11ee-ac9c-cbe23c052d39/9nHykDOQlR.lottie",
+    "license": "Lottie Simple License (FL 9.13.21)",
+    "licenseUrl": "https://lottiefiles.com/page/license",
+    "verifiedOn": "2026-12-02",
+    "freeEvidence": "Free to use under the Lottie Simple License",
+    "sha256DotLottie": "3091cb68b329a6f85477bc049f7bdb11f5e279ad47eba9d6e2829e7b3eae9774",
+    "sha256OriginalJSON": "46ddc577b1176420c1ff4e15488cdae69529364de0e743136cc7032c0e7ba5cc",
+    "size": 3492,
+    "composition": {
+      "v": "4.8.0",
+      "fr": 60,
+      "ip": 0,
+      "op": 177,
+      "w": 400,
+      "h": 400
+    },
+    "archiveFiles": [
+      "manifest.json",
+      "animations/12345.json"
+    ],
+    "sha256ThemedJSON": "9a34f8be0bf962c6533e7309d77a751ab61d470416291717ea6acb5fb456fe18",
+    "adaptation": "Paint colors mapped to site blue/cyan; success green/error red. Error white background plate hidden. Paths and timing preserved."
+  }
+]

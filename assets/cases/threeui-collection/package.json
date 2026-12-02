@@ -1,0 +1,1 @@
+{"name":"collection-threeui-community","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"react":"19.2.6","react-dom":"19.2.6","three128":"npm:three@0.128.0"},"devDependencies":{"esbuild":"0.28.2","tailwindcss":"4.2.1","@tailwindcss/node":"4.2.1"}}

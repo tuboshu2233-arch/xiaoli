@@ -1,0 +1,44 @@
+{
+  "scope": "已核验8个相关免费Community候选；未声称逐一收录全站所有变体",
+  "included": [
+    {
+      "id": "threeui-circle-controls",
+      "source": "circle-buttons"
+    },
+    {
+      "id": "threeui-modern-toggle",
+      "source": "skeuomorphic-toggle"
+    },
+    {
+      "id": "threeui-top-dock",
+      "source": "animated-top-dock"
+    },
+    {
+      "id": "threeui-sliding-text",
+      "source": "sliding-text-cta"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "tactile-button",
+      "status": "excluded",
+      "reason": "原始页面含WebGL背景与完整装饰界面，不符合简洁小组件筛选"
+    },
+    {
+      "id": "thinking-button",
+      "status": "excluded",
+      "reason": "Canvas绘制的高光进度按钮，选用更轻量的状态按钮替代"
+    },
+    {
+      "id": "diagnostics-panel",
+      "status": "excluded",
+      "reason": "包含背景素材和复杂面板，当前不收整页装饰效果"
+    },
+    {
+      "id": "get-started-button",
+      "status": "excluded",
+      "reason": "笔尖和材质使用WebGL，当前排除复杂光学材质"
+    }
+  ],
+  "homepageAdded": 0
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "number",
+    "title": "翻牌器",
+    "sourceUrl": "https://easyv.cloud/help/docs/hou10wokm3s4awr4.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "sourceType": "官方公开行为文档；未发现本组件可免费复制的原版源码或开源许可",
+    "implementation": "易知微公开交互思路参考 · 本地实现",
+    "verifiedOn": "2026-12-02",
+    "sourceDocId": 201519528,
+    "updatedAt": "2025-10-30T02:36:04.000Z",
+    "officialDocumentTextSha256": "aba61879ab40dbc68c39844634ff4a63e34847a3912c8815914ff146dee0e9d6",
+    "referenceSummarySha256": "00b6c9af5f9e5ddb3a1eee6cdb8a62ff3d2204dcd5a5edb40c3ab0dfb0e7436b"
+  },
+  {
+    "id": "table",
+    "title": "点击表格行出现详情数据",
+    "sourceUrl": "https://easyv.cloud/help/docs/xp5yf11msbe62sn2.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "sourceType": "官方公开行为文档；未发现本组件可免费复制的原版源码或开源许可",
+    "implementation": "易知微公开交互思路参考 · 本地实现",
+    "verifiedOn": "2026-12-02",
+    "sourceDocId": 201519731,
+    "updatedAt": "2025-09-11T06:05:31.000Z",
+    "officialDocumentTextSha256": "962922aeadfe4b95f1d91686c5efeb6290dff2a2fead9b4cb42247b7ea8faf7d",
+    "referenceSummarySha256": "dc2c9c26cac28664586c9a17054e3d7fe97c08a58a9bd6e4447f7a1a9ba41ccb"
+  },
+  {
+    "id": "tabs",
+    "title": "选项卡",
+    "sourceUrl": "https://easyv.cloud/help/docs/sdkozvm2gg0vuaa3.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "sourceType": "官方公开行为文档；未发现本组件可免费复制的原版源码或开源许可",
+    "implementation": "易知微公开交互思路参考 · 本地实现",
+    "verifiedOn": "2026-12-02",
+    "sourceDocId": 201519545,
+    "updatedAt": "2025-09-11T03:32:19.000Z",
+    "officialDocumentTextSha256": "4a304b3fdd6cf333b121cdfa6ea7e94289acf2a1534a47078cb6358ee7272a5e",
+    "referenceSummarySha256": "eda60a47cb3f894a45968242d661faba04f2ed27d25f369a392592e94e8442c5"
+  },
+  {
+    "id": "drill",
+    "title": "交互组件实现数据下钻",
+    "sourceUrl": "https://easyv.cloud/help/docs/rhbpk4h5zov6n11z.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "sourceType": "官方公开行为文档；未发现本组件可免费复制的原版源码或开源许可",
+    "implementation": "易知微公开交互思路参考 · 本地实现",
+    "verifiedOn": "2026-12-02",
+    "sourceDocId": 201519712,
+    "updatedAt": "2025-10-30T06:44:52.000Z",
+    "officialDocumentTextSha256": "31ff0a3b5d6f49737dc3c53bbe3346ce20494550bea7b3a7e78521eece9dd633",
+    "referenceSummarySha256": "324223280d3a87b42759852c814350cb5b92141476263581bc47bd01cbb2bcf4"
+  },
+  {
+    "id": "timeline",
+    "title": "时间轴",
+    "sourceUrl": "https://easyv.cloud/help/docs/pbskxzaroiqge6ao.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "sourceType": "官方公开行为文档；未发现本组件可免费复制的原版源码或开源许可",
+    "implementation": "易知微公开交互思路参考 · 本地实现",
+    "verifiedOn": "2026-12-02",
+    "sourceDocId": 201519498,
+    "updatedAt": "2025-09-11T03:23:04.000Z",
+    "officialDocumentTextSha256": "d329131c87ff16fb15455ab487a81f1136ecda5f53c74450032bbe8d4b3f9dfa",
+    "referenceSummarySha256": "1d76733dbe315d7b54ceb99426e86b17283183f06d7996e492ce245f236d6350"
+  },
+  {
+    "id": "range",
+    "title": "滑动条",
+    "sourceUrl": "https://easyv.cloud/help/docs/fwonbekludhksfne.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "sourceType": "官方公开行为文档；未发现本组件可免费复制的原版源码或开源许可",
+    "implementation": "易知微公开交互思路参考 · 本地实现",
+    "verifiedOn": "2026-12-02",
+    "sourceDocId": 201519494,
+    "updatedAt": "2025-09-11T03:22:43.000Z",
+    "officialDocumentTextSha256": "304dee2b5e0713f31e1b058322dd8d448bf3461a4e78c12bd506911d3fb352af",
+    "referenceSummarySha256": "e0f90e3b236bab1e7ab89086feb7ea6e10295170e3c16d9eac237d7cf2154705"
+  },
+  {
+    "id": "panel",
+    "title": "动态面板",
+    "sourceUrl": "https://easyv.cloud/help/docs/rhauqqluv0k2s705.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "sourceType": "官方公开行为文档；未发现本组件可免费复制的原版源码或开源许可",
+    "implementation": "易知微公开交互思路参考 · 本地实现",
+    "verifiedOn": "2026-12-02",
+    "sourceDocId": 201519630,
+    "updatedAt": "2025-10-29T02:46:18.000Z",
+    "officialDocumentTextSha256": "a965cb260bfdbc1919611653cf6c5d8fb2293e59927b5dd645d09d1813822fdb",
+    "referenceSummarySha256": "acc7c6e26df8d535751ce878831a75db46fc9246e5a2b4fed9e5eae4c1dc52c7"
+  },
+  {
+    "id": "cascade",
+    "title": "下拉菜单",
+    "sourceUrl": "https://easyv.cloud/help/docs/tloep2xg9tmhr9gt.html",
+    "officialEntry": "https://easyv.cloud/help",
+    "sourceType": "官方公开行为文档；未发现本组件可免费复制的原版源码或开源许可",
+    "implementation": "易知微公开交互思路参考 · 本地实现",
+    "verifiedOn": "2026-12-02",
+    "sourceDocId": 201519546,
+    "updatedAt": "2025-09-11T03:32:54.000Z",
+    "officialDocumentTextSha256": "bdad1742c612640f5f11b38505edd4b295d1705d87b139e3e9ac11ee67ac53f1",
+    "referenceSummarySha256": "bf3d558d7aa6ce9d53de96ffc05d7bf7c05cf8911528de37365084e7c722a2de",
+    "additionalSourceUrls": [
+      "https://easyv.cloud/help/docs/hh41bgnwupfvckv4.html"
+    ]
+  }
+]

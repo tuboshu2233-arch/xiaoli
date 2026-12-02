@@ -1,0 +1,11 @@
+Animata code: MIT, Copyright (c) Animata. Full license: Animata-MIT.txt.
+Fixed upstream commit and SHA-256: ../source-manifest.json.
+
+Runtime dependencies and their complete license texts are listed in dependency-manifest.json.
+The esbuild bundle also retains linked legal comments in ../app.bundle.js.LEGAL.txt.
+
+Photographs: local copies of the Unsplash image URLs embedded in the official Animata examples.
+The image URLs, content hashes and file sizes are recorded in ../media-manifest.json.
+The photographs have separate licensing from the MIT component code.
+Unsplash license: https://unsplash.com/license (checked 2026-12-02).
+They are used solely as sample content for these interaction previews.

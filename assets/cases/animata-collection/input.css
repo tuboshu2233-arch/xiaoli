@@ -1,0 +1,39 @@
+@import "tailwindcss" source(none);
+@import "tw-animate-css";
+@source "./main.jsx";
+@source "./sources/animata";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme inline {
+  --color-background: var(--preview-panel);
+  --color-foreground: var(--preview-ink);
+  --color-card: var(--preview-panel);
+  --color-card-foreground: var(--preview-ink);
+  --color-muted: #102b40;
+  --color-muted-foreground: var(--preview-muted);
+  --color-primary: var(--preview-blue);
+  --color-primary-foreground: #fff;
+  --color-accent: var(--preview-cyan);
+  --color-border: var(--preview-border);
+  --color-ring: var(--preview-cyan);
+  --color-teal-500: var(--preview-blue);
+  --color-teal-600: #2256d5;
+  --color-violet-500: var(--preview-blue);
+  --color-violet-600: var(--preview-blue);
+  --color-violet-200: #0e3f67;
+  --color-amber-200: #0c414b;
+  --color-amber-900: var(--preview-cyan);
+  --color-sky-500: var(--preview-blue);
+  --color-sky-600: #1745ba;
+  --color-cyan-400: var(--preview-cyan);
+  --color-cyan-500: var(--preview-cyan);
+  --color-cyan-600: var(--preview-cyan);
+  --color-emerald-500: var(--preview-cyan);
+  --color-emerald-600: var(--preview-cyan);
+  --color-rose-500: var(--preview-cyan);
+  --color-lime-300: var(--preview-panel);
+  --color-emerald-950: var(--preview-ink);
+  --ease-slow: cubic-bezier(0.405, 0, 0.025, 1);
+  --transition-duration-mid: 3s;
+  --animate-bg-position: bg-position 3s infinite alternate;
+}
+@keyframes bg-position {0%{background-position:0% 50%}100%{background-position:100% 50%}}

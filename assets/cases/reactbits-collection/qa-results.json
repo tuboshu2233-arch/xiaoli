@@ -1,0 +1,149 @@
+{
+  "checkedOn": "2026-12-02",
+  "method": "真实 app.bundle.js 在 JSDOM 运行。Resize/Intersection/尺寸、Web Animations、Canvas API 使用测试桩；未启动浏览器自动化。",
+  "scope": "验证路由、DOM状态、点击/键盘事件、回调和重置。Canvas只验证绘制调用与换图时序，不能据此判定真实像素、布局、拖拽手感或光照。",
+  "passed": 20,
+  "total": 20,
+  "results": [
+    {
+      "id": "rb-count-up",
+      "pass": true,
+      "detail": "数字到达 12,840",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-counter",
+      "pass": true,
+      "detail": "增加后可访问数值更新为 1,405",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-stepper",
+      "pass": true,
+      "detail": "三步推进及完成状态",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-dock",
+      "pass": true,
+      "detail": "点击入口更新选中内容",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-pill-nav",
+      "pass": true,
+      "detail": "标签点击更新当前页",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-line-sidebar",
+      "pass": true,
+      "detail": "侧栏当前条目更新",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-spotlight-card",
+      "pass": true,
+      "detail": "卡片操作反馈；光斑视觉待真实浏览器确认",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-stack",
+      "pass": true,
+      "detail": "方向键切换前景卡片",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-carousel",
+      "pass": true,
+      "detail": "下一张与当前索引同步",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-tilted-card",
+      "pass": true,
+      "detail": "图片/跟随结构挂载；透视视觉未渲染验证",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-pixel-transition",
+      "pass": true,
+      "detail": "点击换图回调、可见内容切换、Canvas绘制调用（绘制桩，非像素渲染）",
+      "networkCalls": 0,
+      "canvasDraws": 424
+    },
+    {
+      "id": "rb-click-spark",
+      "pass": true,
+      "detail": "点击计数、Canvas火花节点与绘制调用（绘制桩，非像素渲染）",
+      "networkCalls": 0,
+      "canvasDraws": 30
+    },
+    {
+      "id": "rb-magnet",
+      "pass": true,
+      "detail": "磁吸包装与按钮事件，运动视觉待真实浏览器",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-accordion-gallery",
+      "pass": true,
+      "detail": "聚焦改变展开项与当前语义；尺寸展开视觉未渲染验证",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-hold-button",
+      "pass": true,
+      "detail": "键盘按住完成后确认回调",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-rubber-segment",
+      "pass": true,
+      "detail": "分段选中与结果同步",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-spring-check",
+      "pass": true,
+      "detail": "复选状态与清单回调",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-squish-switch",
+      "pass": true,
+      "detail": "开关语义与状态文本同步",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-status-mark",
+      "pass": true,
+      "detail": "完成/失败状态与标签更新",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    },
+    {
+      "id": "rb-swipe-toast",
+      "pass": true,
+      "detail": "通知显示与操作回调；倒计时Web Animations使用桩",
+      "networkCalls": 0,
+      "canvasDraws": 0
+    }
+  ]
+}

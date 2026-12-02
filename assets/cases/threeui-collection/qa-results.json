@@ -1,0 +1,33 @@
+{
+  "runner": "JSDOM actual production bundle; ResizeObserver/matchMedia stubbed; no browser visual QA",
+  "results": [
+    {
+      "id": "threeui-circle-controls",
+      "render": true,
+      "interaction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "id": "threeui-modern-toggle",
+      "render": true,
+      "interaction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "id": "threeui-top-dock",
+      "render": true,
+      "interaction": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "id": "threeui-sliding-text",
+      "render": true,
+      "interaction": true,
+      "reset": true,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "checkedOn": "2026-12-02",
+  "mode": "JSDOM actual DOM interactions and timed state changes",
+  "results": [
+    {
+      "id": "number",
+      "passed": true,
+      "interactiveControls": 3
+    },
+    {
+      "id": "table",
+      "passed": true,
+      "interactiveControls": 4
+    },
+    {
+      "id": "tabs",
+      "passed": true,
+      "interactiveControls": 4
+    },
+    {
+      "id": "drill",
+      "passed": true,
+      "interactiveControls": 5
+    },
+    {
+      "id": "timeline",
+      "passed": true,
+      "interactiveControls": 8
+    },
+    {
+      "id": "range",
+      "passed": true,
+      "interactiveControls": 4
+    },
+    {
+      "id": "panel",
+      "passed": true,
+      "interactiveControls": 6
+    },
+    {
+      "id": "cascade",
+      "passed": true,
+      "interactiveControls": 4
+    }
+  ]
+}

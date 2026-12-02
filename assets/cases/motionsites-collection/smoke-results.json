@@ -1,0 +1,84 @@
+{
+  "testedOn": "2026-12-02",
+  "environment": "JSDOM real native input/click/keyboard events; ShadowRoot DOM. CSS animation appearance needs browser review.",
+  "results": [
+    {
+      "key": "callout",
+      "pass": true,
+      "sourceStylePreserved": true,
+      "realDOMEvents": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "icon-label",
+      "pass": true,
+      "sourceStylePreserved": true,
+      "realDOMEvents": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "lock",
+      "pass": true,
+      "sourceStylePreserved": true,
+      "realDOMEvents": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "pin",
+      "pass": true,
+      "sourceStylePreserved": true,
+      "realDOMEvents": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "search",
+      "pass": true,
+      "sourceStylePreserved": true,
+      "realDOMEvents": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "notification",
+      "pass": true,
+      "sourceStylePreserved": true,
+      "realDOMEvents": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "switch",
+      "pass": true,
+      "sourceStylePreserved": true,
+      "realDOMEvents": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "card-focus",
+      "pass": true,
+      "sourceStylePreserved": true,
+      "realDOMEvents": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "key": "card-fill",
+      "pass": true,
+      "sourceStylePreserved": true,
+      "realDOMEvents": true,
+      "reset": true,
+      "errors": []
+    }
+  ],
+  "upstreamHashesVerified": 9,
+  "licenseHashVerified": true,
+  "publicFreeEvidence": 9,
+  "noRuntimeCDN": true,
+  "passed": 9,
+  "total": 9
+}

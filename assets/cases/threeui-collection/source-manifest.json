@@ -1,0 +1,158 @@
+{
+  "retrievedOn": "2026-12-02",
+  "license": "ThreeUI Community / MIT",
+  "termsUrl": "https://threeui.com/terms",
+  "npmVersion": "1.2.0",
+  "records": [
+    {
+      "item": "circle-buttons",
+      "path": "src/shaders/circle-buttons/CircleButtons.tsx",
+      "sha256": "33740d76203baa7bf038cd6ab3feee21b2909693db84f246ba8e6a98024bd330",
+      "source": "https://threeui.com/source-code/circle-buttons.json"
+    },
+    {
+      "item": "circle-buttons",
+      "path": "src/shaders/circle-buttons/circle-buttons.css",
+      "sha256": "13e5206c37dc1cb389b4fd6125729b95e65cb5ad69561a9115168747efe6ccd4",
+      "source": "https://threeui.com/source-code/circle-buttons.json"
+    },
+    {
+      "item": "circle-buttons",
+      "path": "src/shaders/threeui.css",
+      "sha256": "efe4447139f1358dd8e9be68edf6fa46cbefbd1de423a4d6c439ca61d2c8eccf",
+      "source": "https://threeui.com/source-code/circle-buttons.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/SkeuomorphicToggleCollection.tsx",
+      "sha256": "944ee582c2578e470e98f83ea7931018a85b87e44198ef2819613d1a76643150",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/ModernToggle.tsx",
+      "sha256": "d6545c319a3123ac573756d0d3725e73c279143ea470a48256101222cb37fa16",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/modern-toggle.css",
+      "sha256": "2748dc81ffd1f8506c56f6cd316a522df8f5f7bbeda751017a88efb2fc892674",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/GlassToggle.tsx",
+      "sha256": "406eda34475c2d87b699690097ae50e9e3064dedcacda4cabb3dd8c282122a9b",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/glassToggleScene.ts",
+      "sha256": "a708e388eaec0a1feab2b97b59e523eda92c5083202bf0015d7554d9928c4895",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/glass-toggle.css",
+      "sha256": "d87d193e981e191dbab386f1dc7dbcfbe46fb709bcc7085305455acd217765f3",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/ShaderToggle.tsx",
+      "sha256": "69bfab67ebe67b1e886c66c69451a64db9241267d922bfe774dc491df1f592ef",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/shaderToggleScene.ts",
+      "sha256": "6eadd83c7abeaadb2bb4a9c44624234050f7faf6a36af6ace8738b36f9dfb673",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/shaderToggleGlsl.ts",
+      "sha256": "12eef096246b9fe460ab256e0369b846266a3e87fe5869760dc4e67c9bfa0b57",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/shader-toggle.css",
+      "sha256": "c57012bddaaa4bfe1e18d19c23188f43d79e44fccf9d9e1e15454cd57e4f34cd",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/skeuomorphic-toggle/toggleMode.ts",
+      "sha256": "2ed0a1183b05b22c990f385d6e457bf6b3a11bf5749c84aae44ee9b1d0e406b8",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "sha256": "dc68c51bea26b922965de44b4fb8d6c432607508fb2b61e16ed60d245da1a69f",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/neuform-isolated/sources/skeuomorphic-toggle.html",
+      "sha256": "3e19e7fec9ac3339f29c888341aad1f6f4009d1c1d76f0231c3ad24a6ce49b5a",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "skeuomorphic-toggle",
+      "path": "src/shaders/threeui.css",
+      "sha256": "efe4447139f1358dd8e9be68edf6fa46cbefbd1de423a4d6c439ca61d2c8eccf",
+      "source": "https://threeui.com/source-code/skeuomorphic-toggle.json"
+    },
+    {
+      "item": "animated-top-dock",
+      "path": "src/shaders/animated-top-dock/AnimatedTopDock.tsx",
+      "sha256": "50ddbba7ebc81565f42bd14dda34efb45e7b18c1aa47e97f196256ffedb4478f",
+      "source": "https://threeui.com/source-code/animated-top-dock.json"
+    },
+    {
+      "item": "animated-top-dock",
+      "path": "src/shaders/animated-top-dock/topDockController.ts",
+      "sha256": "506ab23d4d42cf1b5bc89131e7714586ee107381bb18d9b0302766e9a1dee2bd",
+      "source": "https://threeui.com/source-code/animated-top-dock.json"
+    },
+    {
+      "item": "animated-top-dock",
+      "path": "src/shaders/animated-top-dock/retroPixelField.ts",
+      "sha256": "54f0469be51dfce2da7ce37c952d42c583cc7996794bf96d1ea0b2bb35d94115",
+      "source": "https://threeui.com/source-code/animated-top-dock.json"
+    },
+    {
+      "item": "animated-top-dock",
+      "path": "src/shaders/animated-top-dock/glassParticleField.ts",
+      "sha256": "bc9f07ae6da33b28f82303ea937095806f8e3a2ab08bd1301ae8457aaf0c3464",
+      "source": "https://threeui.com/source-code/animated-top-dock.json"
+    },
+    {
+      "item": "animated-top-dock",
+      "path": "src/shaders/threeui.css",
+      "sha256": "efe4447139f1358dd8e9be68edf6fa46cbefbd1de423a4d6c439ca61d2c8eccf",
+      "source": "https://threeui.com/source-code/animated-top-dock.json"
+    },
+    {
+      "item": "sliding-text-cta",
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "sha256": "fe9856234253bc3c1a13b3afb84f3d84644dfa6d578e7203bb3e1dd5eced1b75",
+      "source": "https://threeui.com/source-code/sliding-text-cta.json"
+    },
+    {
+      "item": "sliding-text-cta",
+      "path": "src/shaders/neuform-isolated/sources/sliding-text-cta.html",
+      "sha256": "e24ce6a519cfbafe082deb6eedb801b97b36ba6b8ccea9a81166c9b6edb6e770",
+      "source": "https://threeui.com/source-code/sliding-text-cta.json"
+    },
+    {
+      "item": "sliding-text-cta",
+      "path": "src/shaders/threeui.css",
+      "sha256": "efe4447139f1358dd8e9be68edf6fa46cbefbd1de423a4d6c439ca61d2c8eccf",
+      "source": "https://threeui.com/source-code/sliding-text-cta.json"
+    }
+  ]
+}

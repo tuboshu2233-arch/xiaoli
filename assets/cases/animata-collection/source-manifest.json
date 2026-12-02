@@ -1,0 +1,453 @@
+{
+  "repository": "https://github.com/codse/animata",
+  "commit": "0634d50a6ed464f7e4e41c2dc48e68858e5b115e",
+  "upstreamVersion": "4.0.0",
+  "fetchedOn": "2026-12-02",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "sources/LICENSE.md",
+      "upstreamPath": "LICENSE.md",
+      "sha256": "ff78804659cbc28380d087cae79c494f243f8ef22b1e2ac5ec119b5de9314f05",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/LICENSE.md"
+    },
+    {
+      "path": "sources/README.md",
+      "upstreamPath": "README.md",
+      "sha256": "da0c81f0824f0b4658994182c78b953334b918dfb214c0834cf46f4a08358a1e",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/README.md"
+    },
+    {
+      "path": "sources/animata/button/animated-follow-button.stories.tsx",
+      "upstreamPath": "animata/button/animated-follow-button.stories.tsx",
+      "sha256": "941586f52de01ed0a6af0358a68ae97f73a95f5516a25b1efeb8935d922fdd8f",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/animated-follow-button.stories.tsx"
+    },
+    {
+      "path": "sources/animata/button/animated-follow-button.tsx",
+      "upstreamPath": "animata/button/animated-follow-button.tsx",
+      "sha256": "449df5615a953e717f3c2ca1d6d40854e2ebee4b7c770f28b45f6c9263ef17ef",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/animated-follow-button.tsx"
+    },
+    {
+      "path": "sources/animata/button/duolingo.stories.tsx",
+      "upstreamPath": "animata/button/duolingo.stories.tsx",
+      "sha256": "e87ca1dc12ce783df9f379bb614d6b7c14e77343198b3826e7514eb81e1ab542",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/duolingo.stories.tsx"
+    },
+    {
+      "path": "sources/animata/button/duolingo.tsx",
+      "upstreamPath": "animata/button/duolingo.tsx",
+      "sha256": "84464597067bb5cd4b78ca680bfdd1a0abadcac607db6e10df0d3f739d4351f2",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/duolingo.tsx"
+    },
+    {
+      "path": "sources/animata/button/hover-interaction.stories.tsx",
+      "upstreamPath": "animata/button/hover-interaction.stories.tsx",
+      "sha256": "ba59b67397aec9765ada162d2b44e3e1eeb6f4097149b3ac41d3cd4290e01ea3",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/hover-interaction.stories.tsx"
+    },
+    {
+      "path": "sources/animata/button/hover-interaction.tsx",
+      "upstreamPath": "animata/button/hover-interaction.tsx",
+      "sha256": "9417c575d17515554a67e5a0091c605b6a2eb256200dccedc721af4db049b4cf",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/hover-interaction.tsx"
+    },
+    {
+      "path": "sources/animata/button/ripple-button.css",
+      "upstreamPath": "animata/button/ripple-button.css",
+      "sha256": "c6f3fa942c7b2fe477e4e8a560a353021cab909b731cf26f6629b374918f0863",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/ripple-button.css"
+    },
+    {
+      "path": "sources/animata/button/ripple-button.stories.tsx",
+      "upstreamPath": "animata/button/ripple-button.stories.tsx",
+      "sha256": "7c33c3435e4ca2b1a158eff9818eb45c8696e7b7cf94843676cd4e9085aa4b87",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/ripple-button.stories.tsx"
+    },
+    {
+      "path": "sources/animata/button/ripple-button.tsx",
+      "upstreamPath": "animata/button/ripple-button.tsx",
+      "sha256": "2b71220fb4cf4ac79f9ec4b2102f374ee4e00b681ba1365e446f395bd63b3342",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/ripple-button.tsx"
+    },
+    {
+      "path": "sources/animata/button/slide-arrow-button.stories.tsx",
+      "upstreamPath": "animata/button/slide-arrow-button.stories.tsx",
+      "sha256": "da1491d4b6562abc8f2d9f2654893d2c1197010135c86b5dff19e3dfbec8980b",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/slide-arrow-button.stories.tsx"
+    },
+    {
+      "path": "sources/animata/button/slide-arrow-button.tsx",
+      "upstreamPath": "animata/button/slide-arrow-button.tsx",
+      "sha256": "7bc00fbc63fce55d39144d3dbac752aca0285d97a865687230198d91d3db2582",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/slide-arrow-button.tsx"
+    },
+    {
+      "path": "sources/animata/button/status-button.stories.tsx",
+      "upstreamPath": "animata/button/status-button.stories.tsx",
+      "sha256": "b9322838ddd2da3b722e9afe0c9b7be300a5ebdce6e49609218fd1e45aa4d340",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/status-button.stories.tsx"
+    },
+    {
+      "path": "sources/animata/button/status-button.tsx",
+      "upstreamPath": "animata/button/status-button.tsx",
+      "sha256": "c6b3e769baf9ce7e880c3915656633ac711c80aae013f048649b16e3d6b7b5e1",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/button/status-button.tsx"
+    },
+    {
+      "path": "sources/animata/card/card-comment.stories.tsx",
+      "upstreamPath": "animata/card/card-comment.stories.tsx",
+      "sha256": "11f2b460648f52353c650c9dda5c015511927ecdda9de5853d304a27e9ae7de0",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/card/card-comment.stories.tsx"
+    },
+    {
+      "path": "sources/animata/card/card-comment.tsx",
+      "upstreamPath": "animata/card/card-comment.tsx",
+      "sha256": "901e0e4eb17827f9162191d41521409d998182b269e74ad32836d1ccc18a32c6",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/card/card-comment.tsx"
+    },
+    {
+      "path": "sources/animata/card/flip-card.stories.tsx",
+      "upstreamPath": "animata/card/flip-card.stories.tsx",
+      "sha256": "450070eda91378660e7dc11069aafa982f86492673ff1fe166898b2459db40aa",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/card/flip-card.stories.tsx"
+    },
+    {
+      "path": "sources/animata/card/flip-card.tsx",
+      "upstreamPath": "animata/card/flip-card.tsx",
+      "sha256": "a5f2b68357e7717e3983f0448272f5a08d7ec2fc45baa3e13205a153bdf14ddf",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/card/flip-card.tsx"
+    },
+    {
+      "path": "sources/animata/graphs/progress.stories.tsx",
+      "upstreamPath": "animata/graphs/progress.stories.tsx",
+      "sha256": "2e83e1eb6e7addd03bdcfedf8f56e7790671a6a8217209faece81bc15f055455",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/graphs/progress.stories.tsx"
+    },
+    {
+      "path": "sources/animata/graphs/progress.tsx",
+      "upstreamPath": "animata/graphs/progress.tsx",
+      "sha256": "9fdcb9ccbfbc4e00388c7404e75a6eea0bb27b2cf04e8b2146f777716d7ae68e",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/graphs/progress.tsx"
+    },
+    {
+      "path": "sources/animata/image/disclose-image.stories.tsx",
+      "upstreamPath": "animata/image/disclose-image.stories.tsx",
+      "sha256": "f88ae4b882b9ab3b630dea0c9e7a7e75c53265c0643024f6239bb1db310f3aab",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/image/disclose-image.stories.tsx"
+    },
+    {
+      "path": "sources/animata/image/disclose-image.tsx",
+      "upstreamPath": "animata/image/disclose-image.tsx",
+      "sha256": "998c9ccdcea2278842c0a0a0021aa1dec30adf5f76fd7fb5e3fdec28f2dffba5",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/image/disclose-image.tsx"
+    },
+    {
+      "path": "sources/animata/image/images-reveal.stories.tsx",
+      "upstreamPath": "animata/image/images-reveal.stories.tsx",
+      "sha256": "a85ffa947f329596977afe83a6083c6e5316745a4d688ae13cc0634854678342",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/image/images-reveal.stories.tsx"
+    },
+    {
+      "path": "sources/animata/image/images-reveal.tsx",
+      "upstreamPath": "animata/image/images-reveal.tsx",
+      "sha256": "302b4e8ee4512b7ef763d9e0bac58f630edf81a62147d06e065bc25de2eea799",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/image/images-reveal.tsx"
+    },
+    {
+      "path": "sources/animata/inputs/swipe-button.stories.tsx",
+      "upstreamPath": "animata/inputs/swipe-button.stories.tsx",
+      "sha256": "1ec515575d8561057725164bb924ed020c5260488a40757c1c91cfd3630273ea",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/inputs/swipe-button.stories.tsx"
+    },
+    {
+      "path": "sources/animata/inputs/swipe-button.tsx",
+      "upstreamPath": "animata/inputs/swipe-button.tsx",
+      "sha256": "2cc0b1f014a5f232bded7b5585c4e6d2cd2fb6363c90ed9608c1c024dd49d121",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/inputs/swipe-button.tsx"
+    },
+    {
+      "path": "sources/animata/inputs/toggle-switch.stories.tsx",
+      "upstreamPath": "animata/inputs/toggle-switch.stories.tsx",
+      "sha256": "bb7b5fd690bb53ac3b53625bb84a9f5a0d382bfad6632b89e67f52c4cc106fbe",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/inputs/toggle-switch.stories.tsx"
+    },
+    {
+      "path": "sources/animata/inputs/toggle-switch.tsx",
+      "upstreamPath": "animata/inputs/toggle-switch.tsx",
+      "sha256": "826a0f6be0ba866298aee23aa48006f0c367141529e901afe4010c61236f86f0",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/inputs/toggle-switch.tsx"
+    },
+    {
+      "path": "sources/animata/list/animatedtimeline.stories.tsx",
+      "upstreamPath": "animata/list/animatedtimeline.stories.tsx",
+      "sha256": "0afc5f0ac5727058a1aaf8bc636321055bab00636c34adfbd69180a14b3fe1cd",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/list/animatedtimeline.stories.tsx"
+    },
+    {
+      "path": "sources/animata/list/animatedtimeline.tsx",
+      "upstreamPath": "animata/list/animatedtimeline.tsx",
+      "sha256": "3ed309754060ccbd0ec3d19f6b16f0813d7c0d4f6053953f5f72196ddbe2bcb4",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/list/animatedtimeline.tsx"
+    },
+    {
+      "path": "sources/animata/list/avatar-list.stories.tsx",
+      "upstreamPath": "animata/list/avatar-list.stories.tsx",
+      "sha256": "19d787b10fdedf2c521f0b102113e5679c2ee92e9c8b20ab3f0bd06ac140b4f9",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/list/avatar-list.stories.tsx"
+    },
+    {
+      "path": "sources/animata/list/avatar-list.tsx",
+      "upstreamPath": "animata/list/avatar-list.tsx",
+      "sha256": "8730aef116549f26318458f77116a78800f7e72218dd27c859087e17460b8898",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/list/avatar-list.tsx"
+    },
+    {
+      "path": "sources/animata/loading/spinner.stories.tsx",
+      "upstreamPath": "animata/loading/spinner.stories.tsx",
+      "sha256": "433af86a956190bcf9f81b43538e34066c2c082137121239228e2464870bed41",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/loading/spinner.stories.tsx"
+    },
+    {
+      "path": "sources/animata/loading/spinner.tsx",
+      "upstreamPath": "animata/loading/spinner.tsx",
+      "sha256": "aaec00ff48dd0896c9332822c2fe05ef3789b3889f496567578662c8d6ac5b09",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/loading/spinner.tsx"
+    },
+    {
+      "path": "sources/animata/navigation/fluid-tabs.stories.tsx",
+      "upstreamPath": "animata/navigation/fluid-tabs.stories.tsx",
+      "sha256": "d43812dd62caf4be67fe472a7ad0bb3e439d6b86eb411466b629678b090b0af3",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/navigation/fluid-tabs.stories.tsx"
+    },
+    {
+      "path": "sources/animata/navigation/fluid-tabs.tsx",
+      "upstreamPath": "animata/navigation/fluid-tabs.tsx",
+      "sha256": "663f34a2ae56fefb9d3250cb872c6fa13c6d6347aabc21bcf283a9fb4e4efcea",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/navigation/fluid-tabs.tsx"
+    },
+    {
+      "path": "sources/animata/navigation/shared.ts",
+      "upstreamPath": "animata/navigation/shared.ts",
+      "sha256": "559c00eceda65e0c79bc3b3f0ded1f04cd21352eaa60f932ca3a81186e3f9ef7",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/navigation/shared.ts"
+    },
+    {
+      "path": "sources/animata/navigation/shift-tabs.stories.tsx",
+      "upstreamPath": "animata/navigation/shift-tabs.stories.tsx",
+      "sha256": "95d2dbb6645098b5cc1d2530550e2cf5ef720cb359b5245eb2b128fbb0aee183",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/navigation/shift-tabs.stories.tsx"
+    },
+    {
+      "path": "sources/animata/navigation/shift-tabs.tsx",
+      "upstreamPath": "animata/navigation/shift-tabs.tsx",
+      "sha256": "add09f69222b1a71919d37ef9c75262ae38680a479099c0bd66981e58c519f40",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/navigation/shift-tabs.tsx"
+    },
+    {
+      "path": "sources/animata/navigation/speed-dial.css",
+      "upstreamPath": "animata/navigation/speed-dial.css",
+      "sha256": "07c0d55fe4f5dd4dd58d486edc6fead5c0ac66c1f39d9ae2ae1330bdae5dc565",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/navigation/speed-dial.css"
+    },
+    {
+      "path": "sources/animata/navigation/speed-dial.stories.tsx",
+      "upstreamPath": "animata/navigation/speed-dial.stories.tsx",
+      "sha256": "4009e4fb2276414c9cbe95ffe0f7ef27f01116784da85f0e3a68026d9b6b30df",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/navigation/speed-dial.stories.tsx"
+    },
+    {
+      "path": "sources/animata/navigation/speed-dial.tsx",
+      "upstreamPath": "animata/navigation/speed-dial.tsx",
+      "sha256": "7ac6a99a0af48d95fc5a5d6d861d885c9021ad932d3b6c0958d2240d2bc00ea0",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/navigation/speed-dial.tsx"
+    },
+    {
+      "path": "sources/animata/text/counter.stories.tsx",
+      "upstreamPath": "animata/text/counter.stories.tsx",
+      "sha256": "bb8affd266a432b410b774f57ddded8d495b82d402a46860e5e2f5f287fa9c09",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/text/counter.stories.tsx"
+    },
+    {
+      "path": "sources/animata/text/counter.tsx",
+      "upstreamPath": "animata/text/counter.tsx",
+      "sha256": "740bb9804531a644c5bd5f6a45d7ff5b85a7948145183948265bbb513f36032a",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/text/counter.tsx"
+    },
+    {
+      "path": "sources/animata/widget/calendar-event.stories.tsx",
+      "upstreamPath": "animata/widget/calendar-event.stories.tsx",
+      "sha256": "ff475438140bd4b66e16226fa870e4b986a6ef2eab5e2347c3c9a5527752c9db",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/widget/calendar-event.stories.tsx"
+    },
+    {
+      "path": "sources/animata/widget/calendar-event.tsx",
+      "upstreamPath": "animata/widget/calendar-event.tsx",
+      "sha256": "f1b081c6f9edbf319ecbb38dd451eca4f4a6b3a2cffbb601bf341e3a15d4fd97",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/widget/calendar-event.tsx"
+    },
+    {
+      "path": "sources/animata/widget/shopping-list.stories.tsx",
+      "upstreamPath": "animata/widget/shopping-list.stories.tsx",
+      "sha256": "7fe68ed6d19e072c7f8fa0bbc04c45ecdaf2155428c76e795f52c787c7650536",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/widget/shopping-list.stories.tsx"
+    },
+    {
+      "path": "sources/animata/widget/shopping-list.tsx",
+      "upstreamPath": "animata/widget/shopping-list.tsx",
+      "sha256": "65ef164c26c0d3b92309629af1ecde4f413a1d41d1b348d30cf70344b9d2997c",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/animata/widget/shopping-list.tsx"
+    },
+    {
+      "path": "sources/content/docs/button/animated-follow-button.mdx",
+      "upstreamPath": "content/docs/button/animated-follow-button.mdx",
+      "sha256": "feaebb84782aaeaba636c7a4e699844892397bc91f896baec29fe24a40c69680",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/button/animated-follow-button.mdx"
+    },
+    {
+      "path": "sources/content/docs/button/duolingo.mdx",
+      "upstreamPath": "content/docs/button/duolingo.mdx",
+      "sha256": "801a289124e5ea182dbc94ebd793cca45f71daf24d1449db5f046cabe1f374c6",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/button/duolingo.mdx"
+    },
+    {
+      "path": "sources/content/docs/button/hover-interaction.mdx",
+      "upstreamPath": "content/docs/button/hover-interaction.mdx",
+      "sha256": "d0607787eba1814e9eeed88dc6c869845f0677a9250e21e22c4a5d062f960a62",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/button/hover-interaction.mdx"
+    },
+    {
+      "path": "sources/content/docs/button/ripple-button.mdx",
+      "upstreamPath": "content/docs/button/ripple-button.mdx",
+      "sha256": "3c9369c3bf8dfaa3c2907aadf5114f08a2e9bbf1fe8073e9e63e0cceb2ef73f2",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/button/ripple-button.mdx"
+    },
+    {
+      "path": "sources/content/docs/button/slide-arrow-button.mdx",
+      "upstreamPath": "content/docs/button/slide-arrow-button.mdx",
+      "sha256": "23df75778d6b7aa794af5dbab3ca0b82399a202ebd03318f246b2aefa0758129",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/button/slide-arrow-button.mdx"
+    },
+    {
+      "path": "sources/content/docs/button/status-button.mdx",
+      "upstreamPath": "content/docs/button/status-button.mdx",
+      "sha256": "deca0d0bc7982a73c489e72b53a38acd4fddf8ad01ac040578663c892ab2f040",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/button/status-button.mdx"
+    },
+    {
+      "path": "sources/content/docs/card/card-comment.mdx",
+      "upstreamPath": "content/docs/card/card-comment.mdx",
+      "sha256": "3727ba1cbd68bc53c2441cb5660659b56b1e4391f46b471c02bb19884e91f753",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/card/card-comment.mdx"
+    },
+    {
+      "path": "sources/content/docs/card/flip-card.mdx",
+      "upstreamPath": "content/docs/card/flip-card.mdx",
+      "sha256": "47417578bb94d639c4e51d6bd1bc6641181136d6b8ceca10a80a877d08df5b71",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/card/flip-card.mdx"
+    },
+    {
+      "path": "sources/content/docs/graphs/progress.mdx",
+      "upstreamPath": "content/docs/graphs/progress.mdx",
+      "sha256": "687ca1b5eae7c1345ad6c881bfdb9451961fb57fb607c21b5345242338c6d794",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/graphs/progress.mdx"
+    },
+    {
+      "path": "sources/content/docs/image/disclose-image.mdx",
+      "upstreamPath": "content/docs/image/disclose-image.mdx",
+      "sha256": "cb0394c13e0f11866e143f47d84030fada7ce7247a42343c8e37e433a6bb8c9f",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/image/disclose-image.mdx"
+    },
+    {
+      "path": "sources/content/docs/image/images-reveal.mdx",
+      "upstreamPath": "content/docs/image/images-reveal.mdx",
+      "sha256": "eeed2cef3731524ce403d851df3f8176c08698ab4e16250405257ca1d0095fe0",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/image/images-reveal.mdx"
+    },
+    {
+      "path": "sources/content/docs/inputs/swipe-button.mdx",
+      "upstreamPath": "content/docs/inputs/swipe-button.mdx",
+      "sha256": "36a4561515b23d977667cb820f9cfdbdff0a8971090b0b6d1a36494a57f4f156",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/inputs/swipe-button.mdx"
+    },
+    {
+      "path": "sources/content/docs/inputs/toggle-switch.mdx",
+      "upstreamPath": "content/docs/inputs/toggle-switch.mdx",
+      "sha256": "57760cd530bc35f10ccc3ed56cd60fb92c811f443902343ca629f35dba65d76c",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/inputs/toggle-switch.mdx"
+    },
+    {
+      "path": "sources/content/docs/list/animatedtimeline.mdx",
+      "upstreamPath": "content/docs/list/animatedtimeline.mdx",
+      "sha256": "94f764cb5fad324ca9fcb90db8dcbdafe9af035dad050aee04855a3ca8dd8887",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/list/animatedtimeline.mdx"
+    },
+    {
+      "path": "sources/content/docs/list/avatar-list.mdx",
+      "upstreamPath": "content/docs/list/avatar-list.mdx",
+      "sha256": "d57238c60c9384970a9d06503f16106d3d7dab8d3703df6a0bb8e8e5e04068f0",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/list/avatar-list.mdx"
+    },
+    {
+      "path": "sources/content/docs/loading/spinner.mdx",
+      "upstreamPath": "content/docs/loading/spinner.mdx",
+      "sha256": "3bb2bcc5143ec5948ff86208973fb56d8e477251341f2a2bfdf7e27204c09ec3",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/loading/spinner.mdx"
+    },
+    {
+      "path": "sources/content/docs/navigation/fluid-tabs.mdx",
+      "upstreamPath": "content/docs/navigation/fluid-tabs.mdx",
+      "sha256": "c9e4562c2a5e1fdfdc67dd261b62345db416d70220a9bc7253c0fbad71557c3b",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/navigation/fluid-tabs.mdx"
+    },
+    {
+      "path": "sources/content/docs/navigation/shift-tabs.mdx",
+      "upstreamPath": "content/docs/navigation/shift-tabs.mdx",
+      "sha256": "a9656eea18e1ea2d73711d33fa9f5f23c4bb1d3c013f632f2f7c6147280a654b",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/navigation/shift-tabs.mdx"
+    },
+    {
+      "path": "sources/content/docs/navigation/speed-dial.mdx",
+      "upstreamPath": "content/docs/navigation/speed-dial.mdx",
+      "sha256": "8b8ece5a3a65cf020fa02c4036fd04f9b6555b741c99545d444f8efb0b8da030",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/navigation/speed-dial.mdx"
+    },
+    {
+      "path": "sources/content/docs/text/counter.mdx",
+      "upstreamPath": "content/docs/text/counter.mdx",
+      "sha256": "ec9c3e1262c89d10db92f429cfcc0ee910056c264225feffbd86c913cbf8c464",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/text/counter.mdx"
+    },
+    {
+      "path": "sources/content/docs/widget/calendar-event.mdx",
+      "upstreamPath": "content/docs/widget/calendar-event.mdx",
+      "sha256": "7884a9598e746836b81fb9e10878435017ba675ff5c15bca8c88e5ca49a3a817",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/widget/calendar-event.mdx"
+    },
+    {
+      "path": "sources/content/docs/widget/shopping-list.mdx",
+      "upstreamPath": "content/docs/widget/shopping-list.mdx",
+      "sha256": "a04236ce0df581a9450e3ab451fdc9b5838cf4ff291fa679959c8f3fcb24c277",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/content/docs/widget/shopping-list.mdx"
+    },
+    {
+      "path": "sources/lib/component-taxonomy.ts",
+      "upstreamPath": "lib/component-taxonomy.ts",
+      "sha256": "04786432b140b358ef5b77cc925166eefdc001efe8ec27fdfd0eb7b05f014988",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/lib/component-taxonomy.ts"
+    },
+    {
+      "path": "sources/lib/utils.ts",
+      "upstreamPath": "lib/utils.ts",
+      "sha256": "5110cb256546ec57496878e69c7e8f338a0ba9caf3ac75eed9babb51dad06ecd",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/lib/utils.ts"
+    },
+    {
+      "path": "sources/styles/globals.css",
+      "upstreamPath": "styles/globals.css",
+      "sha256": "6dd11187ec5e4bb1e48a6f63b4e91ebb5c3b5e44a4df75145e9948f3f19dab39",
+      "sourceUrl": "https://github.com/codse/animata/blob/0634d50a6ed464f7e4e41c2dc48e68858e5b115e/styles/globals.css"
+    }
+  ]
+}

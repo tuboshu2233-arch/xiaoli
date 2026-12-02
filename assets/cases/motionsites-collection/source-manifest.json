@@ -1,0 +1,104 @@
+{
+  "provider": "MotionSites free Sections; original source Uiverse Galaxy",
+  "repository": "https://github.com/uiverse-io/galaxy",
+  "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+  "license": "MIT",
+  "fetchedOn": "2026-12-02",
+  "files": [
+    {
+      "id": "ms-callout",
+      "path": "upstream/Tooltips/vnuny_stale-mouse-74.html",
+      "upstreamPath": "Tooltips/vnuny_stale-mouse-74.html",
+      "author": "vnuny",
+      "sourceUrl": "https://motionsites.org/prompts/vnuny-stale-mouse-74",
+      "originalSourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/vnuny_stale-mouse-74.html",
+      "sha256": "498792093d8c7c32099aa50c5e7024e628d9fd0c6db372492b716d9c9210f024",
+      "bytes": 2758
+    },
+    {
+      "id": "ms-icon-label",
+      "path": "upstream/Tooltips/csemszepp_ordinary-owl-54.html",
+      "upstreamPath": "Tooltips/csemszepp_ordinary-owl-54.html",
+      "author": "csemszepp",
+      "sourceUrl": "https://motionsites.org/prompts/csemszepp-ordinary-owl-54",
+      "originalSourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Tooltips/csemszepp_ordinary-owl-54.html",
+      "sha256": "ccf1362ef87030f25ca89f793e69f7ccbb07809c324519ad8438af933e17bf9d",
+      "bytes": 4541
+    },
+    {
+      "id": "ms-lock",
+      "path": "upstream/Checkboxes/ahmed150up_dull-owl-87.html",
+      "upstreamPath": "Checkboxes/ahmed150up_dull-owl-87.html",
+      "author": "ahmed150up",
+      "sourceUrl": "https://motionsites.org/prompts/ahmed150up-dull-owl-87",
+      "originalSourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/ahmed150up_dull-owl-87.html",
+      "sha256": "7d70928f31d443d3a73a7b053d032cd170cd53041b90da98209b68289f02c08b",
+      "bytes": 946
+    },
+    {
+      "id": "ms-pin",
+      "path": "upstream/Checkboxes/vinodjangid07_sour-rabbit-84.html",
+      "upstreamPath": "Checkboxes/vinodjangid07_sour-rabbit-84.html",
+      "author": "vinodjangid07",
+      "sourceUrl": "https://motionsites.org/prompts/vinodjangid07-sour-rabbit-84",
+      "originalSourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Checkboxes/vinodjangid07_sour-rabbit-84.html",
+      "sha256": "4602d1156ba368e49061285149ec50165d17fff0a3c2ff0dcd0401c47e4cfae6",
+      "bytes": 1297
+    },
+    {
+      "id": "ms-search",
+      "path": "upstream/Inputs/vnuny_moody-swan-60.html",
+      "upstreamPath": "Inputs/vnuny_moody-swan-60.html",
+      "author": "vnuny",
+      "sourceUrl": "https://motionsites.org/prompts/vnuny-moody-swan-60",
+      "originalSourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Inputs/vnuny_moody-swan-60.html",
+      "sha256": "3f6e3cdc47b21eac267db222438e88350245a5089c85063202d067ebcfd68f04",
+      "bytes": 2212
+    },
+    {
+      "id": "ms-notification",
+      "path": "upstream/Notifications/alexruix_gentle-octopus-87.html",
+      "upstreamPath": "Notifications/alexruix_gentle-octopus-87.html",
+      "author": "alexruix",
+      "sourceUrl": "https://motionsites.org/prompts/alexruix-gentle-octopus-87",
+      "originalSourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Notifications/alexruix_gentle-octopus-87.html",
+      "sha256": "14d5db1cac22fb6e02e36f0a688e0f20e8acafc14ebba2731c25cc130f615a5b",
+      "bytes": 1901
+    },
+    {
+      "id": "ms-switch",
+      "path": "upstream/Toggle-switches/aasisodiya_sour-horse-29.html",
+      "upstreamPath": "Toggle-switches/aasisodiya_sour-horse-29.html",
+      "author": "aasisodiya",
+      "sourceUrl": "https://motionsites.org/prompts/aasisodiya-sour-horse-29",
+      "originalSourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Toggle-switches/aasisodiya_sour-horse-29.html",
+      "sha256": "fec4dd27118027591b851a396f4222d78c8e78bc7ddfa1feead53c6ba406a8da",
+      "bytes": 962
+    },
+    {
+      "id": "ms-card-focus",
+      "path": "upstream/Cards/david-mohseni_witty-kangaroo-75.html",
+      "upstreamPath": "Cards/david-mohseni_witty-kangaroo-75.html",
+      "author": "david-mohseni",
+      "sourceUrl": "https://motionsites.org/prompts/david-mohseni-witty-kangaroo-75",
+      "originalSourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/david-mohseni_witty-kangaroo-75.html",
+      "sha256": "55e6974a233316044457f1fb4cbd78d3e7ff2e7f30c2734d7f3f29d32798dec4",
+      "bytes": 1030
+    },
+    {
+      "id": "ms-card-fill",
+      "path": "upstream/Cards/rmdhnkhsn_strong-quail-100.html",
+      "upstreamPath": "Cards/rmdhnkhsn_strong-quail-100.html",
+      "author": "rmdhnkhsn",
+      "sourceUrl": "https://motionsites.org/prompts/rmdhnkhsn-strong-quail-100",
+      "originalSourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Cards/rmdhnkhsn_strong-quail-100.html",
+      "sha256": "999352848987b29248623682713057583d509f0f4742979078768e40ca418d0c",
+      "bytes": 3479
+    }
+  ],
+  "licenseFile": {
+    "path": "licenses/Uiverse-MIT.txt",
+    "sha256": "7feadcd7a611d37a4546c99f63a162bdf65656137828ebcba92e57dccfa368a4",
+    "sourceUrl": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/LICENSE"
+  }
+}

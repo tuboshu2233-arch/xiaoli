@@ -1,0 +1,9 @@
+{
+  "name": "interaction-library-reactbits-collection",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "smoke": "node smoke.mjs" },
+  "dependencies": { "motion": "12.23.12" },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,10 @@
+The nine component fragments in upstream/ are by their respective Uiverse authors.
+Complete original author comments remain in each fragment and in cases.js.
+They are distributed under the Uiverse Galaxy repository's MIT license:
+Copyright (c) 2023 Uiverse.io. See Uiverse-MIT.txt.
+Pinned source: https://github.com/uiverse-io/galaxy/tree/adbd2adde0a299a3956ea288fb444ec01891ca41
+
+MotionSites is the discovery/catalog source, with publicly visible Free badges.
+MotionSites prompt URLs and matching public listing excerpts are retained in
+../catalog.json and ../motionsites-evidence.json. The original fragments were
+obtained from the public MIT Galaxy repository, not a MotionSites download.
