@@ -1,0 +1,34 @@
+[
+  {
+    "id": "sticky-top",
+    "title": "吸顶悬浮 · Sticky Header",
+    "category": "交互",
+    "kind": "embed",
+    "asset": "assets/cases/sticky-navigation/index.html?position=top&v=20261202-sticky-1",
+    "url": "assets/cases/sticky-navigation/index.html?position=top&v=20261202-sticky-1",
+    "previewLayout": "component",
+    "animated": true,
+    "source": "本站本地交互案例 · Card Nav 样式参考",
+    "collectionType": "本地交互案例",
+    "caption": "滚动吸顶 · 悬浮收拢 · 菜单展开 · 页内定位",
+    "note": "按本站 Card Nav 的近黑画布、深灰紫玻璃导航、18px 圆角与浅色按钮制作的本地吸顶案例。\n- 交互：在预览内向下滚动，导航从原位吸附到顶部并轻微收拢；回到开头恢复。\n- 操作：Menu 向下展开，可跳转 About、Projects、Contact；Get started 展示本地反馈，回到开头可重置滚动。\n- 实现：CSS sticky 与原生 JavaScript，独立滚动容器、阅读进度和减少动态效果适配。样式参考 Card Nav，不是 React Bits 官方吸顶组件。",
+    "provenance": "本地制作；视觉参考本站 Card Nav 案例",
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "id": "sticky-bottom",
+    "title": "吸底悬浮 · Floating Dock",
+    "category": "交互",
+    "kind": "embed",
+    "asset": "assets/cases/sticky-navigation/index.html?position=bottom&v=20261202-sticky-1",
+    "url": "assets/cases/sticky-navigation/index.html?position=bottom&v=20261202-sticky-1",
+    "previewLayout": "component",
+    "animated": true,
+    "source": "本站本地交互案例 · Card Nav 样式参考",
+    "collectionType": "本地交互案例",
+    "caption": "底部常驻悬浮 · 向上展开 · 页内定位 · 阅读进度",
+    "note": "与吸顶案例成对的本地底部悬浮导航，配色、玻璃底、圆角与按钮沿用本站 Card Nav。\n- 交互：导航固定于预览视口底部，滚动浏览内容时始终可见；页面尾部保留空间，避免挡住内容。\n- 操作：Menu 向上展开，可跳转 About、Projects、Contact；Get started 展示本地反馈，回到开头可重置滚动。\n- 实现：iframe 内固定定位与原生 JavaScript，附阅读进度、键盘关闭与减少动态效果适配。样式参考 Card Nav，不是 React Bits 官方吸底组件。",
+    "provenance": "本地制作；视觉参考本站 Card Nav 案例",
+    "verifiedOn": "2026-12-02"
+  }
+]

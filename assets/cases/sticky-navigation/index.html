@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>吸顶悬浮 · 拾动</title>
+  <link rel="stylesheet" href="style.css?v=20261202-sticky-1">
+  <script src="demo.js?v=20261202-sticky-1" defer></script>
+</head>
+<body>
+  <main class="demo-frame">
+    <header class="demo-header"><span>WEBSITE INTERACTION</span><h1 id="demo-title">吸顶悬浮</h1></header>
+    <div class="viewport" id="viewport" tabindex="0" aria-label="可滚动的网站预览">
+      <div class="scroll-progress" aria-hidden="true"><span id="progress-fill"></span></div>
+      <div class="page" id="page">
+        <div id="nav-origin" aria-hidden="true"></div>
+        <div class="floating-shell" id="floating-shell">
+          <nav class="floating-nav" aria-label="示例网站导航">
+            <div class="nav-bar">
+              <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu"><span class="burger" aria-hidden="true"><i></i><i></i></span><span id="menu-word">Menu</span></button>
+              <button class="brand" data-target="home" aria-label="回到首页"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#18181b"/><path d="M12 10h10a8 8 0 0 1 0 16H12V10Zm7 7 8 8-8 8M7 17h9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <button class="cta" id="get-started">Get started</button>
+            </div>
+            <div class="nav-menu" id="nav-menu" hidden>
+              <button class="menu-card" data-target="about"><strong>About</strong><span>Ideas, thoughtfully made.</span><small>Our approach</small></button>
+              <button class="menu-card" data-target="projects"><strong>Projects</strong><span>A few things we love.</span><small>Selected work</small></button>
+              <button class="menu-card" data-target="contact"><strong>Contact</strong><span>A new story starts here.</span><small>Say hello</small></button>
+            </div>
+          </nav>
+          <span class="floating-label" id="floating-label">向下滚动，导航将吸附顶部</span>
+        </div>
+        <section class="hero page-section" id="home" aria-labelledby="hero-title"><div><h2 id="hero-title">Website<br>Home Style</h2><p>A place for ideas to unfold.</p><button class="scroll-cue" data-target="about"><span>Scroll to explore</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-5-5 5 5 5-5"/></svg></button></div></section>
+        <section class="story page-section" id="about"><span class="section-eyebrow">ABOUT THE STUDIO</span><h2>Small details.<br>A lasting impression.</h2><p>We make thoughtful digital experiences. Clear stories, quiet confidence, and details that feel right.</p><div class="principles"><article><span class="shape shape-orbit" aria-hidden="true"></span><h3>Simple by design</h3><p>Give every idea room to breathe.</p></article><article><span class="shape shape-square" aria-hidden="true"></span><h3>Made to move</h3><p>Useful motion, with a natural rhythm.</p></article></div></section>
+        <section class="work page-section" id="projects"><span class="section-eyebrow">SELECTED PROJECTS</span><h2>Ideas become<br>something real.</h2><div class="project-grid"><article class="project-card"><div class="project-art art-window" aria-hidden="true"><i></i><i></i><i></i></div><div><h3>Form & Function</h3><p>Digital experience / 2026</p></div></article><article class="project-card"><div class="project-art art-orbit" aria-hidden="true"><i></i><i></i><i></i></div><div><h3>A different perspective</h3><p>Visual identity / 2026</p></div></article></div></section>
+        <section class="contact page-section" id="contact"><span class="section-eyebrow">LET’S MAKE SOMETHING</span><h2>A good conversation<br>changes everything.</h2><p>Have an idea in mind? Let’s give it a place to begin.</p><button class="contact-button" id="say-hello">Say hello</button><span class="end-note">You’ve reached the end. The navigation stays close.</span></section>
+      </div>
+    </div>
+    <footer class="demo-footer"><span id="hint">在预览内向下滚动，体验吸顶悬浮</span><div><span id="read-progress">0%</span><button id="reset">回到开头</button></div></footer>
+  </main>
+  <dialog id="hello-dialog" aria-labelledby="hello-title"><form method="dialog"><button class="dialog-close" aria-label="关闭">×</button><span class="section-eyebrow">A NEW BEGINNING</span><h2 id="hello-title">Let’s make<br>something good.</h2><p>感谢你的关注。这里是本地交互演示，点击下方按钮继续浏览。</p><button class="cta dialog-confirm">继续浏览</button></form></dialog>
+</body>
+</html>

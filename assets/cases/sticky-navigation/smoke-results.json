@@ -1,0 +1,25 @@
+{
+  "runner": "JSDOM 31.0.1 functional/CSS smoke; scroll geometry and native dialog methods stubbed; not browser visual QA",
+  "results": [
+    {
+      "mode": "top",
+      "cssPosition": "sticky",
+      "menu": true,
+      "navigation": true,
+      "progress": true,
+      "dialog": true,
+      "reset": true,
+      "errors": []
+    },
+    {
+      "mode": "bottom",
+      "cssPosition": "fixed",
+      "menu": true,
+      "navigation": true,
+      "progress": true,
+      "dialog": true,
+      "reset": true,
+      "errors": []
+    }
+  ]
+}
