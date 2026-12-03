@@ -43,18 +43,6 @@
 
 其余首页案例包括 Gallery Heading、Masked Heading、述职首页画廊、玻璃折射与 Nouver 时尚影像首页。
 
-## 本地预览
-
-在仓库根目录运行：
-
-```sh
-python3 -m http.server 4317 --bind 127.0.0.1
-```
-
-然后打开 [http://127.0.0.1:4317/](http://127.0.0.1:4317/)。macOS 也可以双击根目录的 `启动预览.command`；保持终端窗口打开，按 Control+C 停止服务。
-
-现有静态产物可直接通过 HTTP 服务预览。修改 React、Three.js 等子案例源码时，按对应目录的 README 和 `package.json` 安装依赖、重新构建。
-
 ## 来源与素材
 
 收录来源包括 React Bits、ThreeUI、Animata、LottieFiles、UI Ball、UseAnimations、Apache ECharts、Ant Design、DataV，以及 MotionSites / Uiverse 等。案例级作者、来源地址、实现类型和核验信息见 [sources.json](assets/cases/sources.json)，具体源码、依赖及许可证保留在对应案例目录。
