@@ -201,10 +201,6 @@ for(const id of ['sticky-top','sticky-bottom']){
   record.sections.splice(1,0,{label:'交互',text:actions.text});output[id]=record;
 }
 {
-  const record=structured('datav-construction-official');
-  record.sections=[record.sections[0],{label:'实现',text:record.sections.filter(s=>['来源','适配'].includes(s.label)).map(s=>s.text).join(' ')},{label:'注意',text:record.sections.find(s=>s.label==='说明').text}];output['datav-construction-official']=record;
-}
-{
   const record=structured('portfolio-orbit-home');
   const main=record.sections.find(s=>s.label==='主交互'),actions=record.sections.find(s=>s.label==='操作');
   main.label='动效';actions.label='交互';output['portfolio-orbit-home']=record;

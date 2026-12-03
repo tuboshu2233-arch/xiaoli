@@ -1,14 +1,14 @@
 {
   "checkedOn": "2026-12-02",
   "status": "passed",
-  "cases": 140,
-  "sections": 479,
-  "summaryParagraphs": 140,
+  "cases": 139,
+  "sections": 476,
+  "summaryParagraphs": 139,
   "emptySummaries": 0,
   "emptySections": 0,
   "missingIDs": [],
   "missingKnownFactTokens": [],
-  "factTokenCount": 679,
+  "factTokenCount": 673,
   "structuredOriginalsPreserved": "Established records retained; labels regrouped only where needed; Gallery Heading verified verbatim.",
   "intentionalSectionExceptions": {
     "echarts-bar-race": {
@@ -22,12 +22,6 @@
         "交互"
       ],
       "reason": "原说明只明确连续涟漪与普通散点对照；不编造手动操作。"
-    },
-    "datav-construction-official": {
-      "missing": [
-        "交互"
-      ],
-      "reason": "完整官方大屏自动演示；原说明没有明确用户输入动作。"
     },
     "antd-calendar-events": {
       "missing": [

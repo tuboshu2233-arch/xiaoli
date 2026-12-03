@@ -17,7 +17,6 @@ const grams=text=>{const chars=[...text];return new Set(chars.slice(0,-2).map((_
 const exceptions={
   'echarts-bar-race':{missing:['交互'],reason:'原说明只明确每 3 秒自动排序演示；不编造额外按钮或输入。'},
   'echarts-scatter-effect':{missing:['交互'],reason:'原说明只明确连续涟漪与普通散点对照；不编造手动操作。'},
-  'datav-construction-official':{missing:['交互'],reason:'完整官方大屏自动演示；原说明没有明确用户输入动作。'},
   'antd-calendar-events':{missing:['动效'],reason:'原说明明确日历选择和视图切换，未承诺独立过渡动画。'},
   'antd-descriptions-density':{missing:['动效'],reason:'原说明明确字号密度与边框排版对照，未承诺平滑动画。'},
   'ant-empty-states':{missing:['动效'],reason:'原说明明确共用占位状态切换，未承诺独立动画。'}

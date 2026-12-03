@@ -1,1 +1,0 @@
-{"name":"gallery-datav-construction","private":true,"type":"module","scripts":{"build":"vite build"},"dependencies":{"@jiaminghi/data-view":"2.10.0","vue":"2.7.16"},"devDependencies":{"@vitejs/plugin-vue2":"2.3.4","less":"4.2.2","vite":"5.4.21"}}

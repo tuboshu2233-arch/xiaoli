@@ -21,13 +21,13 @@ node verification/description-format/generate.mjs
 node verification/description-format/verify.mjs
 ```
 
-- `manual-overrides.json`：85 条人工复核的分组。
+- `manual-overrides.json`：84 条人工复核的分组。
 - `rb-lottie-overrides.json`：20 条 React Bits 与 8 条 Lottie 人工复核的分组。
 - 其余 27 条直接保留现有简介与标签事实。
 - `validation.json`：覆盖数、标签数及需要解释的缺项。
 - `fact-audit.json`：所有 ID、单段简介、非空分项、数字/API/版本、来源与许可关键事实、明确缺项理由的检查结果。
 - `review.txt`：原说明与新分组逐条对照，便于人工复查。
 
-6 条案例有意少一类标签：两条 ECharts 自动演示和 DataV 整页自动大屏没有已知手动交互；Ant Design 日历、描述列表与全局空状态没有承诺独立动画。它们保留已知内容，不用「暂无」补齐。
+5 条案例有意少一类标签：两条 ECharts 自动演示没有已知手动交互；Ant Design 日历、描述列表与全局空状态没有承诺独立动画。它们保留已知内容，不用「暂无」补齐。
 
 事实检查是对已有说明和元数据的核对，不代表再次审计每个上游组件源码或完成浏览器视觉检查。页面如何渲染加粗标签与列表由主应用负责。

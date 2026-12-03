@@ -18,13 +18,13 @@ w.eval(fs.readFileSync(path.join(root, 'app.js'), 'utf8') + '\nwindow.collection
 const {seed, taxonomy, navigationGroups, state, render, caseNote} = w.collectionCheck;
 const descriptions = w.SHIDONG_CASE_EXPLANATIONS;
 const sources = JSON.parse(fs.readFileSync(path.join(root, 'assets/cases/sources.json')));
-assert.equal(seed.length, 140);
-assert.equal(new Set(seed.map(item => item.id)).size, 140);
+assert.equal(seed.length, 139);
+assert.equal(new Set(seed.map(item => item.id)).size, 139);
 assert.equal(seed.filter(item => item.category === '首页').length, 8);
 assert.equal(Object.keys(taxonomy).length, 32);
 assert.equal(navigationGroups.length, 7);
-assert.equal(Object.keys(descriptions).length, 140);
-assert.equal(sources.length, 140);
+assert.equal(Object.keys(descriptions).length, 139);
+assert.equal(sources.length, 139);
 assert.equal(seed.some(item => item.id === 'numbers'), false);
 const counts = {cases: 0, rows: 0, keyboard: 0, parameters: 0};
 for (const item of seed) {

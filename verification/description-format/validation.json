@@ -1,22 +1,22 @@
 {
-  "total": 140,
-  "seed": 140,
+  "total": 139,
+  "seed": 139,
   "newHomeCatalogs": [],
-  "reviewedOverrides": 113,
-  "structuredOriginal": 47,
+  "reviewedOverrides": 112,
+  "structuredOriginal": 46,
   "labels": {
-    "动效": 136,
+    "动效": 135,
     "交互": 137,
-    "实现": 140,
-    "注意": 17,
+    "实现": 139,
+    "注意": 16,
     "结构": 3,
     "参数": 28,
+    "素材": 1,
+    "验证": 1,
     "按键": 8,
     "范围": 1,
     "内容": 1,
     "底图": 1,
-    "素材": 1,
-    "验证": 1,
     "视角": 1,
     "材质": 2,
     "相机": 2
@@ -50,12 +50,6 @@
       "id": "ant-empty-states",
       "missing": [
         "动效"
-      ]
-    },
-    {
-      "id": "datav-construction-official",
-      "missing": [
-        "交互"
       ]
     }
   ]
