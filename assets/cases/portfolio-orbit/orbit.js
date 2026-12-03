@@ -27,6 +27,10 @@
     const width = stage.clientWidth || window.innerWidth || 1100;
     const height = stage.clientHeight || 616;
     const compact = width <= 750;
+    const dimensions = categories.map(card => ({
+      width: card.offsetWidth || (compact ? 176 : width >= 1400 ? 237 : 222),
+      height: card.offsetHeight || (compact ? 252 : width >= 1400 ? 319 : 302)
+    }));
     const layoutScale = Math.min(1, height / (compact ? 552 : 616));
     const radius = compact ? Math.max(92, Math.min(238, width * .30)) : Math.min(400, width * .23);
     const backY = height * (compact ? .40 : .365);
@@ -51,14 +55,34 @@
       const amount = clamp((progress - stagger) / (1 - stagger));
       const hover = hovered === index && target === 1 ? 1 : 0;
       const openY = backY + Math.pow(depth, 3.6) * (coverY - backY);
-      const x = lerp((offset - 1.5) * 3, sin * radius, amount);
-      const y = lerp(coverY - (8 + offset * 2) * layoutScale, openY, amount) - hover * 11 * layoutScale;
+      let x = lerp((offset - 1.5) * 3, sin * radius, amount);
+      let y = lerp(coverY - (8 + offset * 2) * layoutScale, openY, amount) - hover * 24 * layoutScale;
       const openScale = (compact ? .76 : .86) + depth * (compact ? .23 : .16);
-      const scale = (lerp(compact ? .57 : .64, openScale, amount) + hover * .025) * layoutScale;
-      card.style.transform = `translate(-50%, -50%) translate3d(${x.toFixed(3)}px, ${(y - groupTop).toFixed(3)}px, ${(depth * 25 * amount).toFixed(3)}px) rotateY(${(-sin * 19 * amount).toFixed(3)}deg) rotateZ(${(sin * 6.8 * amount).toFixed(3)}deg) scale(${scale.toFixed(4)})`;
+      let scale = (lerp(compact ? .57 : .64, openScale, amount) + hover * .06) * layoutScale;
+      const z = depth * 25 * amount + hover * 96;
+      const perspective = 1350 / (1350 - z);
+      if (hover) {
+        const cardSize = dimensions[offset];
+        const headroom = compact ? 20 : 24;
+        const topSpace = Math.min(80, height * .2);
+        scale = Math.min(scale, (width - 24) / (cardSize.width * perspective), (height - topSpace - 16) / ((cardSize.height + headroom) * perspective));
+        const halfWidth = cardSize.width * scale / 2;
+        const halfHeight = cardSize.height * scale / 2;
+        // Keep the complete, front-facing paper inside the preview after perspective.
+        const limitX = Math.max(0, (width / 2 - 12) / perspective - halfWidth);
+        x = Math.max(-limitX, Math.min(limitX, x));
+        const minY = height / 2 + (topSpace - height / 2) / perspective + halfHeight + headroom * scale;
+        const maxY = height / 2 + (height / 2 - 12) / perspective - halfHeight;
+        y = Math.max(minY, Math.min(maxY, y));
+      }
+      // Project each complete card independently; shared 3D planes must never intersect.
+      const screenX = x * perspective;
+      const screenY = height / 2 + (y - height / 2) * perspective;
+      card.style.transform = `translate(-50%, -50%) translate(${screenX.toFixed(3)}px, ${(screenY - groupTop).toFixed(3)}px) perspective(1350px) rotateY(${(-sin * 19 * amount * (1 - hover)).toFixed(3)}deg) rotateZ(${(sin * 6.8 * amount * (1 - hover)).toFixed(3)}deg) scale(${(scale * perspective).toFixed(4)})`;
       card.style.opacity = String(clamp(amount * 2));
       card.style.pointerEvents = target === 1 && amount > .55 ? 'auto' : 'none';
-      card.style.zIndex = String(Math.round(depth * 70) + 10 + hover * 3);
+      card.style.zIndex = hover ? '300' : String(Math.round(depth * 70) + 10);
+      card.classList.toggle('is-focused', Boolean(hover));
       card.dataset.depth = depth.toFixed(4);
       card.dataset.orbitX = x.toFixed(3);
       card.dataset.orbitY = y.toFixed(3);
@@ -82,6 +106,7 @@
   }
   function setOpen(open) {
     target = open ? 1 : 0;
+    if (!open) hovered = -1;
     pack.classList.toggle('is-open', open);
     cover.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-expanded', String(open));
@@ -164,7 +189,8 @@
   categories.forEach((card, offset) => {
     const index = offset + 1;
     card.addEventListener('pointerenter', () => { hovered = index; render(); });
-    card.addEventListener('pointerleave', () => { hovered = -1; render(); });
+    // Keep the lifted card stable until another card is entered or the whole pack is left.
+    // Otherwise moving its lower edge away from the pointer repeatedly toggles the pose.
     card.addEventListener('focus', () => { hovered = index; if (!silenceFocus) setOpen(true); render(); });
     card.addEventListener('blur', () => { hovered = -1; render(); });
     card.addEventListener('click', () => openWork(index));

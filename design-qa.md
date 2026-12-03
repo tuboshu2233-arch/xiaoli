@@ -240,3 +240,10 @@ Added three locally implemented homepage interactions from the supplied video, b
 final result: blocked
 
 Removed the pale masthead from the depth gallery and retained working motion/reset controls in the footer. Replaced the arc collection’s image-only dialog crop with a complete, front-facing static card including all original card content. The full book focus outline removal remains in place. Current source/DOM checks and deployment verification are reported separately; native browser discovery timed out again after 20 seconds, so no current rendered screenshot or visual acceptance is claimed. Case-specific records are in each homepage directory.
+
+
+## Arc card paper planes — 2026-12-03
+
+final result: blocked
+
+Corrected the expanded arc scene itself: flattened and isolated each complete paper card, removed cross-card shared 3D sorting, raised the focused card above the cover and made it front-facing, and constrained the full rectangular edge and index to the preview. Pointer leave on the lifted edge no longer toggles the pose repeatedly. DOM and projected boundary checks passed at nine sizes; existing full-card dialog checks passed. Chrome preview connection timed out after 20 seconds, so browser compositing and screenshot comparison remain unverified. See the case-level design-qa.md.
