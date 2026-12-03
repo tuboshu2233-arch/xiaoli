@@ -233,3 +233,10 @@ User requested larger cube corner radii. Increased radius from 0.11 to 0.28 and 
 final result: blocked
 
 Added three locally implemented homepage interactions from the supplied video, bringing the catalog to 140 and homepage category to 8. Structured descriptions now render one summary and labeled bullet list for every built-in example. DOM integration, source-fact preservation, local assets and deterministic interaction/geometry checks passed. Native browser connection timed out, so no current prototype screenshots, visual comparison or CSS 3D compositing acceptance could be completed. This status supersedes no earlier case-specific result and applies to the current three examples and description presentation. See `verification/home-video-20261202/design-qa.md` for the current scope and evidence.
+
+
+## Homepage header and complete card preview — 2026-12-03
+
+final result: blocked
+
+Removed the pale masthead from the depth gallery and retained working motion/reset controls in the footer. Replaced the arc collection’s image-only dialog crop with a complete, front-facing static card including all original card content. The full book focus outline removal remains in place. Current source/DOM checks and deployment verification are reported separately; native browser discovery timed out again after 20 seconds, so no current rendered screenshot or visual acceptance is claimed. Case-specific records are in each homepage directory.

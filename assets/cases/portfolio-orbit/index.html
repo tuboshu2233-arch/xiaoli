@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Portfolio · 弧形卡包展开</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="orbit.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261203-home-revision-1">
+  <script src="orbit.js?v=20261203-home-revision-1" defer></script>
 </head>
 <body>
   <main class="portfolio" id="portfolio">
@@ -70,7 +70,7 @@
 
   <dialog id="workDialog" class="work-dialog" aria-labelledby="dialogTitle">
     <button type="button" class="dialog-close" id="closeDialog" aria-label="关闭作品详情">×</button>
-    <div id="dialogArt" class="dialog-art"></div>
+    <div id="dialogArt" class="dialog-art" aria-label="完整分类卡片"></div>
     <div class="dialog-copy"><span class="tiny-label" id="dialogEyebrow"></span><h2 id="dialogTitle"></h2><p id="dialogDescription"></p><div class="dialog-tags" id="dialogTags"></div><button type="button" id="returnToOrbit">返回作品卡包 <span aria-hidden="true">↗</span></button></div>
   </dialog>
 </body>

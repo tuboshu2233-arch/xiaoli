@@ -5,20 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Website · Home Style</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="demo.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261203-home-revision-1">
+  <script src="demo.js?v=20261203-home-revision-1" defer></script>
 </head>
 <body>
   <main class="homepage" id="homepage">
-    <header class="masthead">
-      <a class="wordmark" href="#" id="homeLink" aria-label="回到初始位置">WEBSITE / HOME STYLE</a>
-      <span class="nav-note">INDEPENDENT VISUAL COLLECTION</span>
-      <div class="nav-actions">
-        <button type="button" id="motionToggle" aria-pressed="false">减少动态</button>
-        <button type="button" id="reset">重置 ↗</button>
-      </div>
-    </header>
-
     <div class="title-block">
       <p class="eyebrow">SELECTED WORKS — 2026</p>
       <h1><span>WEBSITE</span><span class="outline">HOME STYLE</span></h1>
@@ -31,7 +22,13 @@
     </section>
 
     <footer class="scene-footer">
-      <p id="sceneHelp">拖动 / 滚轮穿梭 <span>·</span> 点击查看</p>
+      <div class="footer-help">
+        <p id="sceneHelp">拖动 / 滚轮穿梭 <span>·</span> 点击查看</p>
+        <div class="utility-actions" role="group" aria-label="预览设置">
+          <button type="button" id="motionToggle" aria-pressed="false">减少动态</button>
+          <button type="button" id="reset">重置 ↗</button>
+        </div>
+      </div>
       <div class="work-label"><span class="work-index" id="workIndex">01 / 14</span><span id="workName">NIGHT STUDY</span></div>
       <div class="direction-controls" aria-label="作品切换">
         <button type="button" id="previous" aria-label="上一张作品">←</button>

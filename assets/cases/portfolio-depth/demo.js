@@ -154,7 +154,7 @@
   $('motionToggle').addEventListener('click',()=>{state.manualMotion=true;state.reduced=!state.reduced;updateMotion();});
   motionMedia.addEventListener?.('change',event=>{if(!state.manualMotion){state.reduced=event.matches;updateMotion();}});
   $('previous').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
-  $('reset').addEventListener('click',reset);$('homeLink').addEventListener('click',event=>{event.preventDefault();reset();});
+  $('reset').addEventListener('click',reset);
   function showWork(index) {
     state.viewerIndex=wrap(index,works.length);const work=works[state.viewerIndex];
     $('viewerArt').innerHTML=posterMarkup(work);$('viewerTitle').textContent=work.title.toUpperCase();$('viewerDescription').textContent=work.description;$('viewerNumber').textContent=`${String(state.viewerIndex+1).padStart(2,'0')} / ${works.length}`;

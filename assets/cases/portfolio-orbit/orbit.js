@@ -99,6 +99,33 @@
     cancelReplay(); latched = false; hovered = -1; setOpen(false);
     if (focusCover) { silenceFocus = true; cover.focus(); silenceFocus = false; }
   }
+  function fitDetailCard() {
+    if (!dialog.open) return;
+    const art = document.getElementById('dialogArt');
+    const frame = art.querySelector('.detail-card-frame');
+    const card = frame?.querySelector('.detail-card');
+    if (!card) return;
+    const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
+    const viewportHeight = document.documentElement.clientHeight || window.innerHeight;
+    const mobile = viewportWidth <= 560;
+    const cardStyle = getComputedStyle(card);
+    const width = card.offsetWidth || parseFloat(cardStyle.width) || (viewportWidth <= 750 ? 176 : viewportWidth >= 1400 ? 237 : 222);
+    const height = card.offsetHeight || parseFloat(cardStyle.height) || (viewportWidth <= 750 ? 252 : viewportWidth >= 1400 ? 319 : 302);
+    const indexTop = parseFloat(getComputedStyle(card.querySelector('.card-index')).top) || (viewportWidth <= 750 ? -18 : -22);
+    const headroom = Math.max(0, -indexTop) + 2;
+    const artStyle = getComputedStyle(art);
+    const horizontalPadding = (parseFloat(artStyle.paddingLeft) || (mobile ? 20 : 24)) + (parseFloat(artStyle.paddingRight) || (mobile ? 20 : 24));
+    const verticalPadding = (parseFloat(artStyle.paddingTop) || (mobile ? 44 : 36)) + (parseFloat(artStyle.paddingBottom) || 24);
+    const dialogWidth = mobile ? viewportWidth - 28 : Math.min(760, viewportWidth - 32);
+    const dialogHeight = mobile ? viewportHeight - 28 : Math.min(520, viewportHeight - 32);
+    const availableWidth = Math.max(1, (art.clientWidth || (mobile ? dialogWidth : dialogWidth * .55)) - horizontalPadding);
+    const availableHeight = Math.max(1, (art.clientHeight || dialogHeight) - verticalPadding);
+    const scale = Math.min(1.75, availableWidth / width, availableHeight / (height + headroom));
+    frame.style.setProperty('--detail-scale', scale.toFixed(5));
+    frame.style.setProperty('--card-headroom', `${headroom}px`);
+    frame.style.width = `${width * scale}px`;
+    frame.style.height = `${(height + headroom) * scale}px`;
+  }
   function openWork(index) {
     if (!target || dialog.open) return;
     cancelReplay();
@@ -109,9 +136,17 @@
     document.getElementById('dialogTags').replaceChildren(...work.tags.map(text => {
       const tag = document.createElement('span'); tag.textContent = text; return tag;
     }));
-    document.getElementById('dialogArt').replaceChildren(cards[index].querySelector('.card-art').cloneNode(true));
+    const fullCard = document.createElement('article');
+    fullCard.className = 'work-card detail-card';
+    fullCard.setAttribute('aria-label', `${work.title} · 完整卡片`);
+    fullCard.append(...[...cards[index].childNodes].map(node => node.cloneNode(true)));
+    const cardFrame = document.createElement('div');
+    cardFrame.className = 'detail-card-frame';
+    cardFrame.append(fullCard);
+    document.getElementById('dialogArt').replaceChildren(cardFrame);
     returnFocus = cards[index];
     if (typeof dialog.showModal === 'function') dialog.showModal(); else dialog.setAttribute('open', '');
+    fitDetailCard();
     document.getElementById('closeDialog').focus();
   }
   function closeWork() {
@@ -166,10 +201,13 @@
     if (event.key !== 'Escape') return;
     if (dialog.open) closeWork(); else collapse(pack.contains(document.activeElement));
   });
-  window.addEventListener('resize', render);
+  window.addEventListener('resize', () => { render(); fitDetailCard(); });
   if (typeof reduced.addEventListener === 'function') reduced.addEventListener('change', () => {
     cancelReplay(); stop(); progress = target; render();
   });
-  if ('ResizeObserver' in window) new ResizeObserver(render).observe(stage);
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(render).observe(stage);
+    new ResizeObserver(fitDetailCard).observe(document.getElementById('dialogArt'));
+  }
   render();
 })();

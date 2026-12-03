@@ -1,8 +1,16 @@
 {
-  "checkedOn": "2026-12-02",
+  "checkedOn": "2026-12-03",
   "testType": "jsdom DOM events and deterministic geometry; not browser rendering",
-  "passed": 12,
+  "passed": 14,
   "checks": [
+    {
+      "name": "removed masthead leaves no header or homeLink and initializes safely",
+      "status": "passed"
+    },
+    {
+      "name": "motion and reset controls remain functional accessible footer utilities",
+      "status": "passed"
+    },
     {
       "name": "14 semantic poster buttons with valid local image paths",
       "status": "passed"
@@ -52,5 +60,5 @@
       "status": "passed"
     }
   ],
-  "visualQA": "blocked: native browser connection unavailable; no substitute browser automation used"
+  "visualQA": "blocked: no new browser-rendered evidence; browser verification coordinated separately"
 }

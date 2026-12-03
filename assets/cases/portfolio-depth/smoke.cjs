@@ -6,6 +6,7 @@ const {JSDOM} = require('jsdom');
 const directory = __dirname;
 const html = fs.readFileSync(path.join(directory,'index.html'),'utf8');
 const source = fs.readFileSync(path.join(directory,'demo.js'),'utf8');
+const css = fs.readFileSync(path.join(directory,'style.css'),'utf8');
 const checks=[];
 function setup(width=1280,height=780,reduced=false) {
   const dom=new JSDOM(html,{url:'http://local.test/assets/cases/portfolio-depth/index.html',runScripts:'outside-only',pretendToBeVisual:true});
@@ -24,6 +25,18 @@ function setup(width=1280,height=780,reduced=false) {
 }
 function check(name,fn) {fn();checks.push({name,status:'passed'});}
 const app=setup();const {doc,w,scene,api,drain,dispatch}=app;
+check('removed masthead leaves no header or homeLink and initializes safely',()=>{
+  assert(!doc.querySelector('.masthead'));assert(!doc.querySelector('header'));assert(!doc.getElementById('homeLink'));
+  assert(!doc.body.textContent.includes('INDEPENDENT VISUAL COLLECTION'));assert(api);assert.equal(api.count,14);
+  assert(!source.includes("$('homeLink')"));assert(!css.includes('.masthead'));assert(doc.querySelector('.homepage').firstElementChild.classList.contains('title-block'));
+});
+check('motion and reset controls remain functional accessible footer utilities',()=>{
+  const motion=doc.getElementById('motionToggle'),reset=doc.getElementById('reset');
+  assert(motion.closest('.scene-footer'));assert(reset.closest('.scene-footer'));assert.equal(motion.type,'button');assert.equal(reset.type,'button');
+  assert.equal(motion.getAttribute('aria-pressed'),'false');motion.click();drain();assert.equal(motion.getAttribute('aria-pressed'),'true');assert(api.getState().reduced);
+  motion.click();drain();assert.equal(motion.getAttribute('aria-pressed'),'false');assert(!api.getState().reduced);
+  doc.getElementById('next').click();drain();assert.equal(api.getState().selected,1);reset.click();drain();assert.equal(api.getState().selected,0);
+});
 check('14 semantic poster buttons with valid local image paths',()=>{
   assert.equal(doc.querySelectorAll('.poster-card').length,14);
   for(const card of doc.querySelectorAll('.poster-card')){assert(card.getAttribute('aria-label'));assert(fs.existsSync(path.resolve(directory,card.querySelector('img').getAttribute('src'))));}
@@ -94,6 +107,6 @@ check('catalog is standalone, honest about local implementation, and contains no
   for(const filename of ['index.html','demo.js','style.css','catalog.json'])assert(!fs.readFileSync(path.join(directory,filename),'utf8').includes('/Users/'));
 });
 w.close();
-const result={checkedOn:'2026-12-02',testType:'jsdom DOM events and deterministic geometry; not browser rendering',passed:checks.length,checks,visualQA:'blocked: native browser connection unavailable; no substitute browser automation used'};
-fs.writeFileSync(path.join(directory,'smoke-results.json'),JSON.stringify(result,null,2)+'\n');
+const result={checkedOn:'2026-12-03',testType:'jsdom DOM events and deterministic geometry; not browser rendering',passed:checks.length,checks,visualQA:'blocked: no new browser-rendered evidence; browser verification coordinated separately'};
+if(!process.argv.includes('--no-write'))fs.writeFileSync(path.join(directory,'smoke-results.json'),JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify(result,null,2));
